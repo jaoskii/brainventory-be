@@ -1,20 +1,35 @@
 <?php
 
+use App\Http\Controllers\Api\V1\Admin\UserAccessController;
+use App\Http\Controllers\Api\V1\Admin\UserController;
 use App\Http\Controllers\Api\V1\Auth\AuthController;
 use App\Http\Controllers\Api\V1\Coa\CoaController;
 use App\Http\Controllers\Api\V1\Codegen\CodegenController;
 use App\Http\Controllers\Api\V1\Dashboard\DashboardController;
+use App\Http\Controllers\Api\V1\Ledger\ApLedgerController;
+use App\Http\Controllers\Api\V1\Ledger\ArLedgerController;
+use App\Http\Controllers\Api\V1\Ledger\CollectionController;
+use App\Http\Controllers\Api\V1\Ledger\GeneralJournalController;
+use App\Http\Controllers\Api\V1\Ledger\PostdatedCheckController;
+use App\Http\Controllers\Api\V1\Masterfile\BranchController;
 use App\Http\Controllers\Api\V1\Masterfile\CustomerController;
+use App\Http\Controllers\Api\V1\Masterfile\EmployeeController;
 use App\Http\Controllers\Api\V1\Masterfile\SupplierController;
+use App\Http\Controllers\Api\V1\Masterfile\TermsController;
 use App\Http\Controllers\Api\V1\Masterfile\WarehouseController;
+use App\Http\Controllers\Api\V1\Report\ReportController;
 use App\Http\Controllers\Api\V1\Stockcard\StockcardController;
 use App\Http\Controllers\Api\V1\Stockcard\StockcardPriceController;
 use App\Http\Controllers\Api\V1\Stockcard\StockcardUomController;
 use App\Http\Controllers\Api\V1\Stockcard\SubfieldController;
+use App\Http\Controllers\Api\V1\Transaction\InventoryAdjustmentController;
+use App\Http\Controllers\Api\V1\Transaction\InvoiceController;
 use App\Http\Controllers\Api\V1\Transaction\PurchaseOrderController;
+use App\Http\Controllers\Api\V1\Transaction\QuotationController;
 use App\Http\Controllers\Api\V1\Transaction\ReceivingOrderController;
 use App\Http\Controllers\Api\V1\Transaction\SalesJournalController;
 use App\Http\Controllers\Api\V1\Transaction\SalesOrderController;
+use App\Http\Controllers\Api\V1\Transaction\StockTransferController;
 use Illuminate\Support\Facades\Route;
 
 /*
@@ -94,6 +109,39 @@ Route::prefix('v1')->group(function () {
     Route::apiResource('customers', CustomerController::class);
     Route::apiResource('suppliers', SupplierController::class);
     Route::apiResource('warehouses', WarehouseController::class);
+    Route::apiResource('terms', TermsController::class);
+    Route::apiResource('employees', EmployeeController::class);
+    Route::apiResource('branches', BranchController::class);
+
+    // ---- Admin (legacy: users/useraccess modules) ----
+    Route::apiResource('users', UserController::class);
+    Route::get('users/{user}/access', [UserAccessController::class, 'show'])->whereNumber('user');
+    Route::put('users/{user}/access', [UserAccessController::class, 'update'])->whereNumber('user');
+
+    // ---- Ledgers (legacy: AR/AP modules, lahead/ladetail vs coa alias) ----
+    Route::prefix('ar-ledger')->group(function () {
+        Route::get('/', [ArLedgerController::class, 'index']);
+        Route::get('aging', [ArLedgerController::class, 'aging']);
+        Route::get('{client}', [ArLedgerController::class, 'byClient']);
+    });
+    Route::prefix('ap-ledger')->group(function () {
+        Route::get('/', [ApLedgerController::class, 'index']);
+        Route::get('aging', [ApLedgerController::class, 'aging']);
+        Route::get('{supplier}', [ApLedgerController::class, 'bySupplier']);
+    });
+
+    // ---- Postdated checks ----
+    Route::apiResource('postdated-checks', PostdatedCheckController::class)
+        ->parameters(['postdated-checks' => 'id']);
+    Route::patch('postdated-checks/{id}/clear', [PostdatedCheckController::class, 'clear'])
+        ->whereNumber('id');
+
+    // ---- Reports (legacy: reports/reportlist registry) ----
+    Route::prefix('reports')->group(function () {
+        Route::get('/', [ReportController::class, 'index']);
+        Route::get('{key}', [ReportController::class, 'show']);
+        Route::post('{key}/run', [ReportController::class, 'run']);
+    });
 
     // ---- Transactions (head/detail docs with post/unpost workflow) ----
     foreach ([
@@ -101,6 +149,12 @@ Route::prefix('v1')->group(function () {
         'receiving-orders' => ReceivingOrderController::class,
         'sales-orders' => SalesOrderController::class,
         'sales-journals' => SalesJournalController::class,
+        'quotations' => QuotationController::class,
+        'invoices' => InvoiceController::class,
+        'stock-transfers' => StockTransferController::class,
+        'inventory-adjustments' => InventoryAdjustmentController::class,
+        'general-journals' => GeneralJournalController::class,
+        'collections' => CollectionController::class,
     ] as $uri => $controller) {
         Route::apiResource($uri, $controller)->parameters([$uri => 'id']);
         Route::post("{$uri}/{id}/post", [$controller, 'post'])->whereNumber('id');

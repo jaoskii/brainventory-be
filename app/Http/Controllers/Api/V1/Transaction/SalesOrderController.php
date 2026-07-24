@@ -2,20 +2,9 @@
 
 namespace App\Http\Controllers\Api\V1\Transaction;
 
-use App\Http\Controllers\Api\V1\CrudStubController;
-use Illuminate\Http\JsonResponse;
+use App\Http\Controllers\Api\V1\TransactionStubController;
 
-class SalesOrderController extends CrudStubController
+class SalesOrderController extends TransactionStubController
 {
     protected string $feature = 'Sales order';
-
-    public function post(int $id): JsonResponse
-    {
-        return $this->notImplemented("{$this->feature} post ({$id})");
-    }
-
-    public function unpost(int $id): JsonResponse
-    {
-        return $this->notImplemented("{$this->feature} unpost ({$id})");
-    }
 }

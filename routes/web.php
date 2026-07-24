@@ -105,6 +105,61 @@ Route::get('/', function () {
                 ['POST', '/api/v1/sales-journals/{id}/post'], ['POST', '/api/v1/sales-journals/{id}/unpost'],
             ],
         ],
+        [
+            'name' => 'Terms / Employees / Branches', 'fe' => '(masterfiles — FE pages pending)', 'ready' => false,
+            'routes' => [
+                ['GET', '/api/v1/terms'], ['GET', '/api/v1/employees'], ['GET', '/api/v1/branches'],
+                ['POST', '/api/v1/{terms|employees|branches}'], ['PATCH', '/api/v1/{...}/{id}'], ['DELETE', '/api/v1/{...}/{id}'],
+            ],
+        ],
+        [
+            'name' => 'Users & Access', 'fe' => '(admin — FE pages pending)', 'ready' => false,
+            'routes' => [
+                ['GET', '/api/v1/users'], ['POST', '/api/v1/users'], ['PATCH', '/api/v1/users/{id}'],
+                ['GET', '/api/v1/users/{id}/access'], ['PUT', '/api/v1/users/{id}/access'],
+            ],
+        ],
+        [
+            'name' => 'AR / AP Ledger', 'fe' => '(legacy AR/AP modules)', 'ready' => false,
+            'routes' => [
+                ['GET', '/api/v1/ar-ledger'], ['GET', '/api/v1/ar-ledger/aging'], ['GET', '/api/v1/ar-ledger/{client}'],
+                ['GET', '/api/v1/ap-ledger'], ['GET', '/api/v1/ap-ledger/aging'], ['GET', '/api/v1/ap-ledger/{supplier}'],
+            ],
+        ],
+        [
+            'name' => 'Collections & PDC', 'fe' => '(legacy collection/quickcollect)', 'ready' => false,
+            'routes' => [
+                ['GET', '/api/v1/collections'], ['POST', '/api/v1/collections/{id}/post'],
+                ['GET', '/api/v1/postdated-checks'], ['PATCH', '/api/v1/postdated-checks/{id}/clear'],
+            ],
+        ],
+        [
+            'name' => 'General Journal', 'fe' => '(legacy GJ module)', 'ready' => false,
+            'routes' => [
+                ['GET', '/api/v1/general-journals'], ['POST', '/api/v1/general-journals'],
+                ['POST', '/api/v1/general-journals/{id}/post'], ['POST', '/api/v1/general-journals/{id}/unpost'],
+            ],
+        ],
+        [
+            'name' => 'Quotations / Invoices', 'fe' => '(legacy quotation + IS modules)', 'ready' => false,
+            'routes' => [
+                ['GET', '/api/v1/quotations'], ['POST', '/api/v1/quotations/{id}/post'],
+                ['GET', '/api/v1/invoices'], ['POST', '/api/v1/invoices/{id}/post'],
+            ],
+        ],
+        [
+            'name' => 'Stock Transfers / Adjustments', 'fe' => '(legacy TR/inout modules)', 'ready' => false,
+            'routes' => [
+                ['GET', '/api/v1/stock-transfers'], ['POST', '/api/v1/stock-transfers/{id}/post'],
+                ['GET', '/api/v1/inventory-adjustments'], ['POST', '/api/v1/inventory-adjustments/{id}/post'],
+            ],
+        ],
+        [
+            'name' => 'Reports', 'fe' => '(legacy reports/reportlist registry)', 'ready' => false,
+            'routes' => [
+                ['GET', '/api/v1/reports'], ['GET', '/api/v1/reports/{key}'], ['POST', '/api/v1/reports/{key}/run'],
+            ],
+        ],
     ];
 
     return view('welcome', ['modules' => $modules]);
