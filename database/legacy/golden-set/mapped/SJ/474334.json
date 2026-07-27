@@ -1,0 +1,210 @@
+{
+    "id": "SJ-474334",
+    "doc": "SJ",
+    "trno": 474334,
+    "mapped": {
+        "document": {
+            "document_type_code": "SJ",
+            "number": "SJ0000100301958",
+            "doc_date": "2024-09-02",
+            "due_date": null,
+            "status": "posted",
+            "party_legacy_id": 18080,
+            "party_snapshot": {
+                "name": "WALK-IN",
+                "address": "",
+                "shipto": ""
+            },
+            "warehouse_legacy_id": 8803,
+            "currency_code": "PHP",
+            "fx_rate": 0,
+            "vat_type": "",
+            "remarks": "WALK-IN Payment Type: CASH   Total: 128.86   Payment: 200.00   Change: 71.14   Discount: 0.00",
+            "refs": {
+                "ourref": "UPPos1",
+                "yourref": "SI0000000301909",
+                "waybill": ""
+            },
+            "legacy_trno": 474334
+        },
+        "document_lines": [
+            {
+                "line_no": 1,
+                "item_legacy_id": 8490,
+                "description": "Betadine Sol`n 15ml (1+1 Promo) w",
+                "uom_code": "Bot",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 74.36,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": "2028-08-01",
+                "source_legacy": {
+                    "refx": 0,
+                    "linex": 0
+                }
+            },
+            {
+                "line_no": 2,
+                "item_legacy_id": 3371,
+                "description": "Leukoplast Plaster 1.25cmx1m (1\/2`x1`)",
+                "uom_code": "Roll",
+                "qty": 0,
+                "unit_price": 42.91875,
+                "net_amount": 54.5,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": "2025-08-01",
+                "source_legacy": {
+                    "refx": 0,
+                    "linex": 0
+                }
+            }
+        ],
+        "journal_lines": [
+            {
+                "line_no": 1,
+                "account_legacy_id": 4899,
+                "account_name": "Merchandise Inventory",
+                "party_legacy_id": 8803,
+                "debit": 0,
+                "credit": 42.91875,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": ""
+            },
+            {
+                "line_no": 2,
+                "account_legacy_id": 4940,
+                "account_name": "Purchases - Cost Of Goods",
+                "party_legacy_id": 8803,
+                "debit": 42.91875,
+                "credit": 0,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": ""
+            },
+            {
+                "line_no": 3,
+                "account_legacy_id": 4879,
+                "account_name": "Cash For Deposit",
+                "party_legacy_id": 18080,
+                "debit": 128.86,
+                "credit": 0,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": "Regular"
+            },
+            {
+                "line_no": 4,
+                "account_legacy_id": 4930,
+                "account_name": "SALES ",
+                "party_legacy_id": 18080,
+                "debit": 0,
+                "credit": 147.26,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": "Regular"
+            },
+            {
+                "line_no": 5,
+                "account_legacy_id": 4936,
+                "account_name": "Sales Discount",
+                "party_legacy_id": 18080,
+                "debit": 32.21,
+                "credit": 0,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": "Regular"
+            },
+            {
+                "line_no": 6,
+                "account_legacy_id": 4921,
+                "account_name": "Output Value Added Tax",
+                "party_legacy_id": 18080,
+                "debit": 0,
+                "credit": 13.81,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": "Regular"
+            }
+        ],
+        "stock_moves": [
+            {
+                "line_no": 1,
+                "item_legacy_id": 8490,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "qty_in": 0,
+                "qty_out": 0,
+                "unit_cost": 0,
+                "expiry_date": "2028-08-01",
+                "transfer_incomplete": false
+            },
+            {
+                "line_no": 2,
+                "item_legacy_id": 3371,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "qty_in": 0,
+                "qty_out": 0,
+                "unit_cost": 0,
+                "expiry_date": "2025-08-01",
+                "transfer_incomplete": false
+            }
+        ],
+        "cost_layers": [],
+        "cost_consumptions": [
+            {
+                "outbound_legacy_trno": 474334,
+                "outbound_line": 1,
+                "layer_legacy_trno": 466660,
+                "layer_legacy_line": 16,
+                "qty": 1,
+                "item_legacy_id": 8490,
+                "warehouse_legacy_id": 8803
+            },
+            {
+                "outbound_legacy_trno": 474334,
+                "outbound_line": 2,
+                "layer_legacy_trno": 386225,
+                "layer_legacy_line": 9,
+                "qty": 1,
+                "item_legacy_id": 3371,
+                "warehouse_legacy_id": 8803
+            }
+        ],
+        "consumed_layers_snapshot": [
+            {
+                "legacy_trno": 466660,
+                "legacy_line": 16,
+                "qty_remaining_at_extract": 0,
+                "unit_cost": 0
+            },
+            {
+                "legacy_trno": 386225,
+                "legacy_line": 9,
+                "qty_remaining_at_extract": 47,
+                "unit_cost": 42.91875
+            }
+        ]
+    },
+    "expectations": {
+        "has_gl_lines": true,
+        "has_stock_moves": true,
+        "line_count": 2,
+        "gl_line_count": 6,
+        "costing_row_count": 2,
+        "gl_debit_sum": 203.98875,
+        "gl_credit_sum": 203.98875,
+        "gl_balanced": true,
+        "stock_qty_sum": 0,
+        "costing_qty_sum": 2
+    }
+}

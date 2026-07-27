@@ -1,0 +1,63 @@
+{
+    "id": "SO-34592",
+    "doc": "SO",
+    "trno": 34592,
+    "mapped": {
+        "document": {
+            "document_type_code": "SO",
+            "number": "SO0000000032309",
+            "doc_date": "2024-09-02",
+            "due_date": null,
+            "status": "posted",
+            "party_snapshot": {
+                "name": "NORMA U. ABANID   ",
+                "address": "262-Executive Village, Labangon, Cebu City",
+                "shipto": ""
+            },
+            "remarks": "",
+            "legacy_trno": 34592,
+            "has_gl_lines": false,
+            "stock_direction": "none"
+        },
+        "document_lines": [
+            {
+                "line_no": 1,
+                "item_legacy_id": null,
+                "description": "Vexdopa 250mg\/25mg Tab",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 29
+            },
+            {
+                "line_no": 2,
+                "item_legacy_id": null,
+                "description": "Akidin 2mg Tab w",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 14.4
+            },
+            {
+                "line_no": 3,
+                "item_legacy_id": null,
+                "description": "Biogesic 500mg Tab (8+2 Promo) w",
+                "uom_code": "Pack",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 36
+            }
+        ],
+        "journal_lines": [],
+        "stock_moves": [],
+        "cost_layers": [],
+        "cost_consumptions": []
+    },
+    "expectations": {
+        "has_gl_lines": false,
+        "has_stock_moves": false,
+        "line_count": 3,
+        "gl_balanced": true,
+        "stock_qty_sum": 0
+    }
+}

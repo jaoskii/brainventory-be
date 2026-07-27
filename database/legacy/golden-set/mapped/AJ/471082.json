@@ -1,0 +1,105 @@
+{
+    "id": "AJ-471082",
+    "doc": "AJ",
+    "trno": 471082,
+    "mapped": {
+        "document": {
+            "document_type_code": "AJ",
+            "number": "AJ0000000002540",
+            "doc_date": "2024-08-23",
+            "due_date": "1900-01-01",
+            "status": "posted",
+            "party_legacy_id": 8803,
+            "party_snapshot": {
+                "name": "STORE AREA",
+                "address": "",
+                "shipto": ""
+            },
+            "warehouse_legacy_id": 18214,
+            "currency_code": "PHP",
+            "fx_rate": 1,
+            "vat_type": "",
+            "remarks": "Purchase - Mizpah - Danessa",
+            "refs": {
+                "ourref": "",
+                "yourref": "",
+                "waybill": ""
+            },
+            "legacy_trno": 471082
+        },
+        "document_lines": [
+            {
+                "line_no": 1,
+                "item_legacy_id": 2491,
+                "description": "Generic Mebendazole 500mg Tab w",
+                "uom_code": "Box",
+                "qty": 600,
+                "unit_price": 0,
+                "net_amount": 0,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": "2026-06-01",
+                "source_legacy": {
+                    "refx": 0,
+                    "linex": 0
+                }
+            }
+        ],
+        "journal_lines": [
+            {
+                "line_no": 1,
+                "account_legacy_id": 4926,
+                "account_name": "Capital Stock",
+                "party_legacy_id": 8803,
+                "debit": 0,
+                "credit": 0,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": ""
+            }
+        ],
+        "stock_moves": [
+            {
+                "line_no": 1,
+                "item_legacy_id": 2491,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "qty_in": 600,
+                "qty_out": 0,
+                "unit_cost": 0,
+                "expiry_date": "2026-06-01",
+                "transfer_incomplete": false
+            }
+        ],
+        "cost_layers": [
+            {
+                "legacy_trno": 471082,
+                "legacy_line": 1,
+                "item_legacy_id": 2491,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": "2026-06-01",
+                "uom_code": "Box",
+                "qty_original": 600,
+                "qty_remaining": 100,
+                "unit_cost": 0,
+                "acquired_at": "2024-08-23 00:00:00"
+            }
+        ],
+        "cost_consumptions": [],
+        "consumed_layers_snapshot": []
+    },
+    "expectations": {
+        "has_gl_lines": true,
+        "has_stock_moves": true,
+        "line_count": 1,
+        "gl_line_count": 1,
+        "costing_row_count": 0,
+        "gl_debit_sum": 0,
+        "gl_credit_sum": 0,
+        "gl_balanced": true,
+        "stock_qty_sum": 600,
+        "costing_qty_sum": 0
+    }
+}

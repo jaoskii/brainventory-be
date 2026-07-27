@@ -1,0 +1,45 @@
+{
+    "id": "SO-34558",
+    "doc": "SO",
+    "trno": 34558,
+    "mapped": {
+        "document": {
+            "document_type_code": "SO",
+            "number": "SO0000000032277",
+            "doc_date": "2024-08-31",
+            "due_date": null,
+            "status": "posted",
+            "party_snapshot": {
+                "name": "VICTOR SACMAR #",
+                "address": "Tabada St., Basak San Nicolas Cebu City",
+                "shipto": ""
+            },
+            "remarks": "",
+            "legacy_trno": 34558,
+            "has_gl_lines": false,
+            "stock_direction": "none"
+        },
+        "document_lines": [
+            {
+                "line_no": 1,
+                "item_legacy_id": null,
+                "description": "Casino 70% Ethyl Mild Alcohol 1Gallon",
+                "uom_code": "Gal",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 495
+            }
+        ],
+        "journal_lines": [],
+        "stock_moves": [],
+        "cost_layers": [],
+        "cost_consumptions": []
+    },
+    "expectations": {
+        "has_gl_lines": false,
+        "has_stock_moves": false,
+        "line_count": 1,
+        "gl_balanced": true,
+        "stock_qty_sum": 0
+    }
+}

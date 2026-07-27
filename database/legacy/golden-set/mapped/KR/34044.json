@@ -1,0 +1,35 @@
+{
+    "id": "KR-34044",
+    "doc": "KR",
+    "trno": 34044,
+    "mapped": {
+        "document": {
+            "document_type_code": "KR",
+            "number": "KR0000000000444",
+            "doc_date": "2024-08-07",
+            "due_date": "1900-01-01",
+            "status": "posted",
+            "party_snapshot": {
+                "name": "COLEGIO DEL STO. NINO  (",
+                "address": "Osmena Blvd., Cebu City",
+                "shipto": ""
+            },
+            "remarks": "JULY01-JULY31,2024",
+            "legacy_trno": 34044,
+            "has_gl_lines": false,
+            "stock_direction": "none"
+        },
+        "document_lines": [],
+        "journal_lines": [],
+        "stock_moves": [],
+        "cost_layers": [],
+        "cost_consumptions": []
+    },
+    "expectations": {
+        "has_gl_lines": false,
+        "has_stock_moves": false,
+        "line_count": 0,
+        "gl_balanced": true,
+        "stock_qty_sum": 0
+    }
+}

@@ -1,0 +1,45 @@
+{
+    "id": "SO-34571",
+    "doc": "SO",
+    "trno": 34571,
+    "mapped": {
+        "document": {
+            "document_type_code": "SO",
+            "number": "SO0000000032289",
+            "doc_date": "2024-08-31",
+            "due_date": null,
+            "status": "posted",
+            "party_snapshot": {
+                "name": "SUSA MORALES  #",
+                "address": "1104 Bulacao, Talisay City, cebu",
+                "shipto": ""
+            },
+            "remarks": "",
+            "legacy_trno": 34571,
+            "has_gl_lines": false,
+            "stock_direction": "none"
+        },
+        "document_lines": [
+            {
+                "line_no": 1,
+                "item_legacy_id": null,
+                "description": "Ramipro 10mg Tab (E) w",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 22.764
+            }
+        ],
+        "journal_lines": [],
+        "stock_moves": [],
+        "cost_layers": [],
+        "cost_consumptions": []
+    },
+    "expectations": {
+        "has_gl_lines": false,
+        "has_stock_moves": false,
+        "line_count": 1,
+        "gl_balanced": true,
+        "stock_qty_sum": 0
+    }
+}

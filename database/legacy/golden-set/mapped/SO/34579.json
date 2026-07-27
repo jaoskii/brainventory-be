@@ -1,0 +1,81 @@
+{
+    "id": "SO-34579",
+    "doc": "SO",
+    "trno": 34579,
+    "mapped": {
+        "document": {
+            "document_type_code": "SO",
+            "number": "SO0000000032296",
+            "doc_date": "2024-09-02",
+            "due_date": null,
+            "status": "posted",
+            "party_snapshot": {
+                "name": "DMD  #",
+                "address": "266 Manalili St., Cebu City",
+                "shipto": ""
+            },
+            "remarks": "",
+            "legacy_trno": 34579,
+            "has_gl_lines": false,
+            "stock_direction": "none"
+        },
+        "document_lines": [
+            {
+                "line_no": 1,
+                "item_legacy_id": null,
+                "description": "Godex DS Cap",
+                "uom_code": "Cap",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 75.504
+            },
+            {
+                "line_no": 2,
+                "item_legacy_id": null,
+                "description": "Micardis 40mg Tab ^10.71 (E) ",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 25.724449
+            },
+            {
+                "line_no": 3,
+                "item_legacy_id": null,
+                "description": "Vigor-Ace Softgel Cap w",
+                "uom_code": "Cap",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 19.68
+            },
+            {
+                "line_no": 4,
+                "item_legacy_id": null,
+                "description": "Rovista 10mg FCTab (E) w",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 25.494
+            },
+            {
+                "line_no": 5,
+                "item_legacy_id": null,
+                "description": "Fenoflex 160mg Cap (E) w",
+                "uom_code": "Cap",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 39.69
+            }
+        ],
+        "journal_lines": [],
+        "stock_moves": [],
+        "cost_layers": [],
+        "cost_consumptions": []
+    },
+    "expectations": {
+        "has_gl_lines": false,
+        "has_stock_moves": false,
+        "line_count": 5,
+        "gl_balanced": true,
+        "stock_qty_sum": 0
+    }
+}

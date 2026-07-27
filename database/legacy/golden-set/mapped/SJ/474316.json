@@ -1,0 +1,294 @@
+{
+    "id": "SJ-474316",
+    "doc": "SJ",
+    "trno": 474316,
+    "mapped": {
+        "document": {
+            "document_type_code": "SJ",
+            "number": "SJ0000100301940",
+            "doc_date": "2024-09-02",
+            "due_date": null,
+            "status": "posted",
+            "party_legacy_id": 16697,
+            "party_snapshot": {
+                "name": "PEREGRINA P. VIVAS   ",
+                "address": "Tisa, Cebu City",
+                "shipto": ""
+            },
+            "warehouse_legacy_id": 8803,
+            "currency_code": "PHP",
+            "fx_rate": 0,
+            "vat_type": "",
+            "remarks": "PEREGRINA P. VIVAS    Payment Type: CASH   Total: 1,077.00   Payment: 1,500.00   Change: 423.00   Discount: 0.00",
+            "refs": {
+                "ourref": "UPPos1",
+                "yourref": "SI0000000301891",
+                "waybill": ""
+            },
+            "legacy_trno": 474316
+        },
+        "document_lines": [
+            {
+                "line_no": 1,
+                "item_legacy_id": 7174,
+                "description": "Yasee Glucose Test Strips 50`s + Free Lancet",
+                "uom_code": "Box",
+                "qty": 0,
+                "unit_price": 535.714286,
+                "net_amount": 900,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": "2026-01-01",
+                "source_legacy": {
+                    "refx": 0,
+                    "linex": 0
+                }
+            },
+            {
+                "line_no": 2,
+                "item_legacy_id": 654,
+                "description": "BD Insulin Syringe 30Gx0.5ml w",
+                "uom_code": "Pc",
+                "qty": 0,
+                "unit_price": 7.133929,
+                "net_amount": 11,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": "2028-06-01",
+                "source_legacy": {
+                    "refx": 0,
+                    "linex": 0
+                }
+            },
+            {
+                "line_no": 3,
+                "item_legacy_id": 7087,
+                "description": "Po Ho Ping Menthol Cone 2.7g",
+                "uom_code": "Pc",
+                "qty": 0,
+                "unit_price": 40.178571,
+                "net_amount": 50,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": "2028-05-01",
+                "source_legacy": {
+                    "refx": 0,
+                    "linex": 0
+                }
+            },
+            {
+                "line_no": 4,
+                "item_legacy_id": 858,
+                "description": "Biogesic 500mg Tab (8+2 Promo) w",
+                "uom_code": "Pack",
+                "qty": 0,
+                "unit_price": 27.772905,
+                "net_amount": 36,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": "2027-11-01",
+                "source_legacy": {
+                    "refx": 0,
+                    "linex": 0
+                }
+            }
+        ],
+        "journal_lines": [
+            {
+                "line_no": 1,
+                "account_legacy_id": 4899,
+                "account_name": "Merchandise Inventory",
+                "party_legacy_id": 8803,
+                "debit": 0,
+                "credit": 667.108312,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": ""
+            },
+            {
+                "line_no": 2,
+                "account_legacy_id": 4940,
+                "account_name": "Purchases - Cost Of Goods",
+                "party_legacy_id": 8803,
+                "debit": 667.108312,
+                "credit": 0,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": ""
+            },
+            {
+                "line_no": 3,
+                "account_legacy_id": 4879,
+                "account_name": "Cash For Deposit",
+                "party_legacy_id": 16697,
+                "debit": 1077,
+                "credit": 0,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": "Regular"
+            },
+            {
+                "line_no": 4,
+                "account_legacy_id": 4930,
+                "account_name": "SALES ",
+                "party_legacy_id": 16697,
+                "debit": 0,
+                "credit": 1230.86,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": "Regular"
+            },
+            {
+                "line_no": 5,
+                "account_legacy_id": 4936,
+                "account_name": "Sales Discount",
+                "party_legacy_id": 16697,
+                "debit": 269.25,
+                "credit": 0,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": "Regular"
+            },
+            {
+                "line_no": 6,
+                "account_legacy_id": 4921,
+                "account_name": "Output Value Added Tax",
+                "party_legacy_id": 16697,
+                "debit": 0,
+                "credit": 115.39,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": "Regular"
+            }
+        ],
+        "stock_moves": [
+            {
+                "line_no": 1,
+                "item_legacy_id": 7174,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "qty_in": 0,
+                "qty_out": 0,
+                "unit_cost": 0,
+                "expiry_date": "2026-01-01",
+                "transfer_incomplete": false
+            },
+            {
+                "line_no": 2,
+                "item_legacy_id": 654,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "qty_in": 0,
+                "qty_out": 0,
+                "unit_cost": 0,
+                "expiry_date": "2028-06-01",
+                "transfer_incomplete": false
+            },
+            {
+                "line_no": 3,
+                "item_legacy_id": 7087,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "qty_in": 0,
+                "qty_out": 0,
+                "unit_cost": 0,
+                "expiry_date": "2028-05-01",
+                "transfer_incomplete": false
+            },
+            {
+                "line_no": 4,
+                "item_legacy_id": 858,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "qty_in": 0,
+                "qty_out": 0,
+                "unit_cost": 0,
+                "expiry_date": "2027-11-01",
+                "transfer_incomplete": false
+            }
+        ],
+        "cost_layers": [],
+        "cost_consumptions": [
+            {
+                "outbound_legacy_trno": 474316,
+                "outbound_line": 1,
+                "layer_legacy_trno": 472556,
+                "layer_legacy_line": 220,
+                "qty": 1,
+                "item_legacy_id": 7174,
+                "warehouse_legacy_id": 8803
+            },
+            {
+                "outbound_legacy_trno": 474316,
+                "outbound_line": 2,
+                "layer_legacy_trno": 461050,
+                "layer_legacy_line": 241,
+                "qty": 5,
+                "item_legacy_id": 654,
+                "warehouse_legacy_id": 8803
+            },
+            {
+                "outbound_legacy_trno": 474316,
+                "outbound_line": 3,
+                "layer_legacy_trno": 462026,
+                "layer_legacy_line": 2,
+                "qty": 1,
+                "item_legacy_id": 7087,
+                "warehouse_legacy_id": 8803
+            },
+            {
+                "outbound_legacy_trno": 474316,
+                "outbound_line": 4,
+                "layer_legacy_trno": 472556,
+                "layer_legacy_line": 374,
+                "qty": 2,
+                "item_legacy_id": 858,
+                "warehouse_legacy_id": 8803
+            }
+        ],
+        "consumed_layers_snapshot": [
+            {
+                "legacy_trno": 472556,
+                "legacy_line": 220,
+                "qty_remaining_at_extract": 1,
+                "unit_cost": 535.714286
+            },
+            {
+                "legacy_trno": 461050,
+                "legacy_line": 241,
+                "qty_remaining_at_extract": 208,
+                "unit_cost": 7.133929
+            },
+            {
+                "legacy_trno": 462026,
+                "legacy_line": 2,
+                "qty_remaining_at_extract": 137,
+                "unit_cost": 40.178571
+            },
+            {
+                "legacy_trno": 472556,
+                "legacy_line": 374,
+                "qty_remaining_at_extract": 235,
+                "unit_cost": 27.772905
+            }
+        ]
+    },
+    "expectations": {
+        "has_gl_lines": true,
+        "has_stock_moves": true,
+        "line_count": 4,
+        "gl_line_count": 6,
+        "costing_row_count": 4,
+        "gl_debit_sum": 2013.358312,
+        "gl_credit_sum": 2013.358312,
+        "gl_balanced": true,
+        "stock_qty_sum": 0,
+        "costing_qty_sum": 9
+    }
+}

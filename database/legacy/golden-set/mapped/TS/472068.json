@@ -1,0 +1,643 @@
+{
+    "id": "TS-472068",
+    "doc": "TS",
+    "trno": 472068,
+    "mapped": {
+        "document": {
+            "document_type_code": "TS",
+            "number": "TS0000000005430",
+            "doc_date": "2024-08-27",
+            "due_date": null,
+            "status": "posted",
+            "party_legacy_id": 8803,
+            "party_snapshot": {
+                "name": "STORE AREA",
+                "address": "",
+                "shipto": ""
+            },
+            "warehouse_legacy_id": 8802,
+            "currency_code": "PHP",
+            "fx_rate": 1,
+            "vat_type": "",
+            "remarks": "",
+            "refs": {
+                "ourref": "",
+                "yourref": "",
+                "waybill": ""
+            },
+            "legacy_trno": 472068
+        },
+        "document_lines": [
+            {
+                "line_no": 1,
+                "item_legacy_id": 5258,
+                "description": "RM Cefuroxime 500mg Tab w",
+                "uom_code": "Box",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 0,
+                "warehouse_legacy_id": 8802,
+                "location_code": "",
+                "expiry_date": "2026-03-01",
+                "source_legacy": {
+                    "refx": 0,
+                    "linex": 0
+                }
+            },
+            {
+                "line_no": 2,
+                "item_legacy_id": 5258,
+                "description": "RM Cefuroxime 500mg Tab w",
+                "uom_code": "Box",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 0,
+                "warehouse_legacy_id": 8802,
+                "location_code": "",
+                "expiry_date": "2026-07-01",
+                "source_legacy": {
+                    "refx": 0,
+                    "linex": 0
+                }
+            },
+            {
+                "line_no": 3,
+                "item_legacy_id": 6165,
+                "description": "Tolanz 5 5mg ODTab (E)",
+                "uom_code": "Box",
+                "qty": 0,
+                "unit_price": 47.589333,
+                "net_amount": 0,
+                "warehouse_legacy_id": 8802,
+                "location_code": "",
+                "expiry_date": "2026-12-01",
+                "source_legacy": {
+                    "refx": 0,
+                    "linex": 0
+                }
+            },
+            {
+                "line_no": 4,
+                "item_legacy_id": 623,
+                "description": "Bactroban 2% Oint 5g w #",
+                "uom_code": "Tube",
+                "qty": 0,
+                "unit_price": 331.946429,
+                "net_amount": 0,
+                "warehouse_legacy_id": 8802,
+                "location_code": "",
+                "expiry_date": "2025-09-01",
+                "source_legacy": {
+                    "refx": 0,
+                    "linex": 0
+                }
+            },
+            {
+                "line_no": 5,
+                "item_legacy_id": 5035,
+                "description": "Raxide 150mg Tab w",
+                "uom_code": "Box",
+                "qty": 0,
+                "unit_price": 11.214844,
+                "net_amount": 0,
+                "warehouse_legacy_id": 8802,
+                "location_code": "",
+                "expiry_date": "2026-09-01",
+                "source_legacy": {
+                    "refx": 0,
+                    "linex": 0
+                }
+            },
+            {
+                "line_no": 6,
+                "item_legacy_id": 5270,
+                "description": "RM Clopidogrel 75mg FCTab w",
+                "uom_code": "Box",
+                "qty": 0,
+                "unit_price": 13.752518,
+                "net_amount": 0,
+                "warehouse_legacy_id": 8802,
+                "location_code": "",
+                "expiry_date": "2026-03-01",
+                "source_legacy": {
+                    "refx": 0,
+                    "linex": 0
+                }
+            },
+            {
+                "line_no": 7,
+                "item_legacy_id": 5354,
+                "description": "RM Vitamin B1+B6+B12 Tab w",
+                "uom_code": "Box",
+                "qty": 0,
+                "unit_price": 3.310463,
+                "net_amount": 0,
+                "warehouse_legacy_id": 8802,
+                "location_code": "",
+                "expiry_date": "2026-06-01",
+                "source_legacy": {
+                    "refx": 0,
+                    "linex": 0
+                }
+            },
+            {
+                "line_no": 8,
+                "item_legacy_id": 5035,
+                "description": "Raxide 150mg Tab w",
+                "uom_code": "Box",
+                "qty": 400,
+                "unit_price": 11.214844,
+                "net_amount": 0,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": "2026-09-01",
+                "source_legacy": {
+                    "refx": 0,
+                    "linex": 0
+                }
+            },
+            {
+                "line_no": 9,
+                "item_legacy_id": 623,
+                "description": "Bactroban 2% Oint 5g w #",
+                "uom_code": "Tube",
+                "qty": 30,
+                "unit_price": 331.946429,
+                "net_amount": 0,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": "2025-09-01",
+                "source_legacy": {
+                    "refx": 0,
+                    "linex": 0
+                }
+            },
+            {
+                "line_no": 10,
+                "item_legacy_id": 5270,
+                "description": "RM Clopidogrel 75mg FCTab w",
+                "uom_code": "Box",
+                "qty": 50,
+                "unit_price": 13.752518,
+                "net_amount": 0,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": "2026-03-01",
+                "source_legacy": {
+                    "refx": 0,
+                    "linex": 0
+                }
+            },
+            {
+                "line_no": 11,
+                "item_legacy_id": 5354,
+                "description": "RM Vitamin B1+B6+B12 Tab w",
+                "uom_code": "Box",
+                "qty": 100,
+                "unit_price": 3.310463,
+                "net_amount": 0,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": "2026-06-01",
+                "source_legacy": {
+                    "refx": 0,
+                    "linex": 0
+                }
+            },
+            {
+                "line_no": 12,
+                "item_legacy_id": 5258,
+                "description": "RM Cefuroxime 500mg Tab w",
+                "uom_code": "Box",
+                "qty": 120,
+                "unit_price": 0,
+                "net_amount": 0,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": "2026-07-01",
+                "source_legacy": {
+                    "refx": 0,
+                    "linex": 0
+                }
+            },
+            {
+                "line_no": 13,
+                "item_legacy_id": 5258,
+                "description": "RM Cefuroxime 500mg Tab w",
+                "uom_code": "Box",
+                "qty": 240,
+                "unit_price": 0,
+                "net_amount": 0,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": "2026-03-01",
+                "source_legacy": {
+                    "refx": 0,
+                    "linex": 0
+                }
+            },
+            {
+                "line_no": 14,
+                "item_legacy_id": 6165,
+                "description": "Tolanz 5 5mg ODTab (E)",
+                "uom_code": "Box",
+                "qty": 180,
+                "unit_price": 47.589333,
+                "net_amount": 0,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": "2026-12-01",
+                "source_legacy": {
+                    "refx": 0,
+                    "linex": 0
+                }
+            }
+        ],
+        "journal_lines": [],
+        "stock_moves": [
+            {
+                "line_no": 1,
+                "item_legacy_id": 5258,
+                "warehouse_legacy_id": 8802,
+                "location_code": "",
+                "qty_in": 0,
+                "qty_out": 0,
+                "unit_cost": 0,
+                "expiry_date": "2026-03-01",
+                "transfer_incomplete": true
+            },
+            {
+                "line_no": 2,
+                "item_legacy_id": 5258,
+                "warehouse_legacy_id": 8802,
+                "location_code": "",
+                "qty_in": 0,
+                "qty_out": 0,
+                "unit_cost": 0,
+                "expiry_date": "2026-07-01",
+                "transfer_incomplete": true
+            },
+            {
+                "line_no": 3,
+                "item_legacy_id": 6165,
+                "warehouse_legacy_id": 8802,
+                "location_code": "",
+                "qty_in": 0,
+                "qty_out": 0,
+                "unit_cost": 0,
+                "expiry_date": "2026-12-01",
+                "transfer_incomplete": true
+            },
+            {
+                "line_no": 4,
+                "item_legacy_id": 623,
+                "warehouse_legacy_id": 8802,
+                "location_code": "",
+                "qty_in": 0,
+                "qty_out": 0,
+                "unit_cost": 0,
+                "expiry_date": "2025-09-01",
+                "transfer_incomplete": true
+            },
+            {
+                "line_no": 5,
+                "item_legacy_id": 5035,
+                "warehouse_legacy_id": 8802,
+                "location_code": "",
+                "qty_in": 0,
+                "qty_out": 0,
+                "unit_cost": 0,
+                "expiry_date": "2026-09-01",
+                "transfer_incomplete": true
+            },
+            {
+                "line_no": 6,
+                "item_legacy_id": 5270,
+                "warehouse_legacy_id": 8802,
+                "location_code": "",
+                "qty_in": 0,
+                "qty_out": 0,
+                "unit_cost": 0,
+                "expiry_date": "2026-03-01",
+                "transfer_incomplete": true
+            },
+            {
+                "line_no": 7,
+                "item_legacy_id": 5354,
+                "warehouse_legacy_id": 8802,
+                "location_code": "",
+                "qty_in": 0,
+                "qty_out": 0,
+                "unit_cost": 0,
+                "expiry_date": "2026-06-01",
+                "transfer_incomplete": true
+            },
+            {
+                "line_no": 8,
+                "item_legacy_id": 5035,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "qty_in": 0,
+                "qty_out": 0,
+                "unit_cost": 0,
+                "expiry_date": "2026-09-01",
+                "transfer_incomplete": true
+            },
+            {
+                "line_no": 9,
+                "item_legacy_id": 623,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "qty_in": 0,
+                "qty_out": 0,
+                "unit_cost": 0,
+                "expiry_date": "2025-09-01",
+                "transfer_incomplete": true
+            },
+            {
+                "line_no": 10,
+                "item_legacy_id": 5270,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "qty_in": 0,
+                "qty_out": 0,
+                "unit_cost": 0,
+                "expiry_date": "2026-03-01",
+                "transfer_incomplete": true
+            },
+            {
+                "line_no": 11,
+                "item_legacy_id": 5354,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "qty_in": 0,
+                "qty_out": 0,
+                "unit_cost": 0,
+                "expiry_date": "2026-06-01",
+                "transfer_incomplete": true
+            },
+            {
+                "line_no": 12,
+                "item_legacy_id": 5258,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "qty_in": 0,
+                "qty_out": 0,
+                "unit_cost": 0,
+                "expiry_date": "2026-07-01",
+                "transfer_incomplete": true
+            },
+            {
+                "line_no": 13,
+                "item_legacy_id": 5258,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "qty_in": 0,
+                "qty_out": 0,
+                "unit_cost": 0,
+                "expiry_date": "2026-03-01",
+                "transfer_incomplete": true
+            },
+            {
+                "line_no": 14,
+                "item_legacy_id": 6165,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "qty_in": 0,
+                "qty_out": 0,
+                "unit_cost": 0,
+                "expiry_date": "2026-12-01",
+                "transfer_incomplete": true
+            }
+        ],
+        "cost_layers": [
+            {
+                "legacy_trno": 472068,
+                "legacy_line": 8,
+                "item_legacy_id": 5035,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": "2026-09-01",
+                "uom_code": "Box",
+                "qty_original": 400,
+                "qty_remaining": 300,
+                "unit_cost": 11.214844,
+                "acquired_at": "2024-08-27 00:00:00"
+            },
+            {
+                "legacy_trno": 472068,
+                "legacy_line": 9,
+                "item_legacy_id": 623,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": "2025-09-01",
+                "uom_code": "Tube",
+                "qty_original": 30,
+                "qty_remaining": 0,
+                "unit_cost": 331.946429,
+                "acquired_at": "2024-08-27 00:00:00"
+            },
+            {
+                "legacy_trno": 472068,
+                "legacy_line": 10,
+                "item_legacy_id": 5270,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": "2026-03-01",
+                "uom_code": "Box",
+                "qty_original": 50,
+                "qty_remaining": 0,
+                "unit_cost": 13.752518,
+                "acquired_at": "2024-08-27 00:00:00"
+            },
+            {
+                "legacy_trno": 472068,
+                "legacy_line": 11,
+                "item_legacy_id": 5354,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": "2026-06-01",
+                "uom_code": "Box",
+                "qty_original": 100,
+                "qty_remaining": 0,
+                "unit_cost": 3.310463,
+                "acquired_at": "2024-08-27 00:00:00"
+            },
+            {
+                "legacy_trno": 472068,
+                "legacy_line": 12,
+                "item_legacy_id": 5258,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": "2026-07-01",
+                "uom_code": "Box",
+                "qty_original": 120,
+                "qty_remaining": 120,
+                "unit_cost": 0,
+                "acquired_at": "2024-08-27 00:00:00"
+            },
+            {
+                "legacy_trno": 472068,
+                "legacy_line": 13,
+                "item_legacy_id": 5258,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": "2026-03-01",
+                "uom_code": "Box",
+                "qty_original": 240,
+                "qty_remaining": 28,
+                "unit_cost": 0,
+                "acquired_at": "2024-08-27 00:00:00"
+            },
+            {
+                "legacy_trno": 472068,
+                "legacy_line": 14,
+                "item_legacy_id": 6165,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": "2026-12-01",
+                "uom_code": "Box",
+                "qty_original": 180,
+                "qty_remaining": 180,
+                "unit_cost": 47.589333,
+                "acquired_at": "2024-08-27 00:00:00"
+            }
+        ],
+        "cost_consumptions": [
+            {
+                "outbound_legacy_trno": 472068,
+                "outbound_line": 1,
+                "layer_legacy_trno": 420043,
+                "layer_legacy_line": 41,
+                "qty": 240,
+                "item_legacy_id": 5258,
+                "warehouse_legacy_id": 8802
+            },
+            {
+                "outbound_legacy_trno": 472068,
+                "outbound_line": 2,
+                "layer_legacy_trno": 420043,
+                "layer_legacy_line": 42,
+                "qty": 120,
+                "item_legacy_id": 5258,
+                "warehouse_legacy_id": 8802
+            },
+            {
+                "outbound_legacy_trno": 472068,
+                "outbound_line": 3,
+                "layer_legacy_trno": 472076,
+                "layer_legacy_line": 2,
+                "qty": 180,
+                "item_legacy_id": 6165,
+                "warehouse_legacy_id": 8802
+            },
+            {
+                "outbound_legacy_trno": 472068,
+                "outbound_line": 4,
+                "layer_legacy_trno": 471753,
+                "layer_legacy_line": 3,
+                "qty": 30,
+                "item_legacy_id": 623,
+                "warehouse_legacy_id": 8802
+            },
+            {
+                "outbound_legacy_trno": 472068,
+                "outbound_line": 5,
+                "layer_legacy_trno": 436668,
+                "layer_legacy_line": 5,
+                "qty": 300,
+                "item_legacy_id": 5035,
+                "warehouse_legacy_id": 8802
+            },
+            {
+                "outbound_legacy_trno": 472068,
+                "outbound_line": 5,
+                "layer_legacy_trno": 436668,
+                "layer_legacy_line": 6,
+                "qty": 100,
+                "item_legacy_id": 5035,
+                "warehouse_legacy_id": 8802
+            },
+            {
+                "outbound_legacy_trno": 472068,
+                "outbound_line": 6,
+                "layer_legacy_trno": 430659,
+                "layer_legacy_line": 1,
+                "qty": 50,
+                "item_legacy_id": 5270,
+                "warehouse_legacy_id": 8802
+            },
+            {
+                "outbound_legacy_trno": 472068,
+                "outbound_line": 7,
+                "layer_legacy_trno": 469225,
+                "layer_legacy_line": 31,
+                "qty": 100,
+                "item_legacy_id": 5354,
+                "warehouse_legacy_id": 8802
+            }
+        ],
+        "consumed_layers_snapshot": [
+            {
+                "legacy_trno": 420043,
+                "legacy_line": 41,
+                "qty_remaining_at_extract": 0,
+                "unit_cost": 0
+            },
+            {
+                "legacy_trno": 420043,
+                "legacy_line": 42,
+                "qty_remaining_at_extract": 0,
+                "unit_cost": 0
+            },
+            {
+                "legacy_trno": 472076,
+                "legacy_line": 2,
+                "qty_remaining_at_extract": 0,
+                "unit_cost": 47.589333
+            },
+            {
+                "legacy_trno": 471753,
+                "legacy_line": 3,
+                "qty_remaining_at_extract": 4,
+                "unit_cost": 331.946429
+            },
+            {
+                "legacy_trno": 436668,
+                "legacy_line": 5,
+                "qty_remaining_at_extract": 100,
+                "unit_cost": 14.953125
+            },
+            {
+                "legacy_trno": 436668,
+                "legacy_line": 6,
+                "qty_remaining_at_extract": 0,
+                "unit_cost": 0
+            },
+            {
+                "legacy_trno": 430659,
+                "legacy_line": 1,
+                "qty_remaining_at_extract": 0,
+                "unit_cost": 13.752518
+            },
+            {
+                "legacy_trno": 469225,
+                "legacy_line": 31,
+                "qty_remaining_at_extract": 0,
+                "unit_cost": 3.310463
+            }
+        ]
+    },
+    "expectations": {
+        "has_gl_lines": false,
+        "has_stock_moves": true,
+        "line_count": 14,
+        "gl_line_count": 0,
+        "costing_row_count": 8,
+        "gl_debit_sum": 0,
+        "gl_credit_sum": 0,
+        "gl_balanced": true,
+        "stock_qty_sum": 1120,
+        "costing_qty_sum": 1120
+    }
+}

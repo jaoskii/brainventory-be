@@ -1,0 +1,99 @@
+{
+    "id": "SP-34435",
+    "doc": "SP",
+    "trno": 34435,
+    "mapped": {
+        "document": {
+            "document_type_code": "SP",
+            "number": "SP0000000001201",
+            "doc_date": "2024-08-26",
+            "due_date": "1900-01-01",
+            "status": "posted",
+            "party_snapshot": {
+                "name": "*",
+                "address": "",
+                "shipto": ""
+            },
+            "remarks": "",
+            "legacy_trno": 34435,
+            "has_gl_lines": false,
+            "stock_direction": "none"
+        },
+        "document_lines": [
+            {
+                "line_no": 1,
+                "item_legacy_id": null,
+                "description": "Solu-Medrol 125mg\/2ml Vial w",
+                "uom_code": "Vial",
+                "qty": 1,
+                "unit_price": 1432.79,
+                "net_amount": 0
+            },
+            {
+                "line_no": 3,
+                "item_legacy_id": null,
+                "description": "Flixotide 50mcg Aqueous Nasal Spray 120D w #",
+                "uom_code": "Bot",
+                "qty": 1,
+                "unit_price": 1370.69,
+                "net_amount": 0
+            },
+            {
+                "line_no": 4,
+                "item_legacy_id": null,
+                "description": "Augmentin 156.25mg\/5ml Susp 60ml w",
+                "uom_code": "Bot",
+                "qty": 1,
+                "unit_price": 185.29,
+                "net_amount": 0
+            },
+            {
+                "line_no": 5,
+                "item_legacy_id": null,
+                "description": "Augmentin 457mg\/5ml Susp 70ml w #",
+                "uom_code": "Bot",
+                "qty": 1,
+                "unit_price": 389.58,
+                "net_amount": 0
+            },
+            {
+                "line_no": 6,
+                "item_legacy_id": null,
+                "description": "Xyzal 500mcg\/ml Oral Sol`n 75ml #",
+                "uom_code": "Bot",
+                "qty": 1,
+                "unit_price": 304.56,
+                "net_amount": 0
+            },
+            {
+                "line_no": 7,
+                "item_legacy_id": null,
+                "description": "Sandimmun Neoral 25mg Cap (E)",
+                "uom_code": "Box",
+                "qty": 50,
+                "unit_price": 39.7818,
+                "net_amount": 0
+            },
+            {
+                "line_no": 8,
+                "item_legacy_id": null,
+                "description": "Plastic Bottle 1Liter",
+                "uom_code": "Bot",
+                "qty": 1,
+                "unit_price": 6.47,
+                "net_amount": 0
+            }
+        ],
+        "journal_lines": [],
+        "stock_moves": [],
+        "cost_layers": [],
+        "cost_consumptions": []
+    },
+    "expectations": {
+        "has_gl_lines": false,
+        "has_stock_moves": false,
+        "line_count": 7,
+        "gl_balanced": true,
+        "stock_qty_sum": 56
+    }
+}

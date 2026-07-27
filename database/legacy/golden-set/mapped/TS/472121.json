@@ -1,0 +1,166 @@
+{
+    "id": "TS-472121",
+    "doc": "TS",
+    "trno": 472121,
+    "mapped": {
+        "document": {
+            "document_type_code": "TS",
+            "number": "TS0000000005433",
+            "doc_date": "2024-08-27",
+            "due_date": null,
+            "status": "posted",
+            "party_legacy_id": 18218,
+            "party_snapshot": {
+                "name": "BO STORAGE",
+                "address": "For Pending Returns Use Only. Not an Actual Area. Not for Sales Use",
+                "shipto": ""
+            },
+            "warehouse_legacy_id": 8802,
+            "currency_code": "PHP",
+            "fx_rate": 1,
+            "vat_type": "",
+            "remarks": "Pull-Out Stocks - Near Expiry",
+            "refs": {
+                "ourref": "",
+                "yourref": "",
+                "waybill": ""
+            },
+            "legacy_trno": 472121
+        },
+        "document_lines": [
+            {
+                "line_no": 1,
+                "item_legacy_id": 7923,
+                "description": "Pexole 0.25 250mcg Tab w",
+                "uom_code": "Box",
+                "qty": 0,
+                "unit_price": 18.984375,
+                "net_amount": 0,
+                "warehouse_legacy_id": 8802,
+                "location_code": "",
+                "expiry_date": "2025-04-01",
+                "source_legacy": {
+                    "refx": 0,
+                    "linex": 0
+                }
+            },
+            {
+                "line_no": 2,
+                "item_legacy_id": 7923,
+                "description": "Pexole 0.25 250mcg Tab w",
+                "uom_code": "Box",
+                "qty": 5970,
+                "unit_price": 18.984375,
+                "net_amount": 0,
+                "warehouse_legacy_id": 18218,
+                "location_code": "",
+                "expiry_date": "2025-04-01",
+                "source_legacy": {
+                    "refx": 0,
+                    "linex": 0
+                }
+            }
+        ],
+        "journal_lines": [],
+        "stock_moves": [
+            {
+                "line_no": 1,
+                "item_legacy_id": 7923,
+                "warehouse_legacy_id": 8802,
+                "location_code": "",
+                "qty_in": 0,
+                "qty_out": 0,
+                "unit_cost": 0,
+                "expiry_date": "2025-04-01",
+                "transfer_incomplete": true
+            },
+            {
+                "line_no": 2,
+                "item_legacy_id": 7923,
+                "warehouse_legacy_id": 18218,
+                "location_code": "",
+                "qty_in": 0,
+                "qty_out": 0,
+                "unit_cost": 0,
+                "expiry_date": "2025-04-01",
+                "transfer_incomplete": true
+            }
+        ],
+        "cost_layers": [
+            {
+                "legacy_trno": 472121,
+                "legacy_line": 2,
+                "item_legacy_id": 7923,
+                "warehouse_legacy_id": 18218,
+                "location_code": "",
+                "expiry_date": "2025-04-01",
+                "uom_code": "Box",
+                "qty_original": 5970,
+                "qty_remaining": 5970,
+                "unit_cost": 18.984375,
+                "acquired_at": "2024-08-27 00:00:00"
+            }
+        ],
+        "cost_consumptions": [
+            {
+                "outbound_legacy_trno": 472121,
+                "outbound_line": 1,
+                "layer_legacy_trno": 345724,
+                "layer_legacy_line": 1,
+                "qty": 2070,
+                "item_legacy_id": 7923,
+                "warehouse_legacy_id": 8802
+            },
+            {
+                "outbound_legacy_trno": 472121,
+                "outbound_line": 1,
+                "layer_legacy_trno": 351353,
+                "layer_legacy_line": 2,
+                "qty": 900,
+                "item_legacy_id": 7923,
+                "warehouse_legacy_id": 8802
+            },
+            {
+                "outbound_legacy_trno": 472121,
+                "outbound_line": 1,
+                "layer_legacy_trno": 372346,
+                "layer_legacy_line": 1,
+                "qty": 3000,
+                "item_legacy_id": 7923,
+                "warehouse_legacy_id": 8802
+            }
+        ],
+        "consumed_layers_snapshot": [
+            {
+                "legacy_trno": 345724,
+                "legacy_line": 1,
+                "qty_remaining_at_extract": 0,
+                "unit_cost": 18.984375
+            },
+            {
+                "legacy_trno": 351353,
+                "legacy_line": 2,
+                "qty_remaining_at_extract": 0,
+                "unit_cost": 18.984375
+            },
+            {
+                "legacy_trno": 372346,
+                "legacy_line": 1,
+                "qty_remaining_at_extract": 0,
+                "unit_cost": 18.984375
+            }
+        ]
+    },
+    "expectations": {
+        "has_gl_lines": false,
+        "has_stock_moves": true,
+        "line_count": 2,
+        "gl_line_count": 0,
+        "costing_row_count": 3,
+        "gl_debit_sum": 0,
+        "gl_credit_sum": 0,
+        "gl_balanced": true,
+        "stock_qty_sum": 5970,
+        "costing_qty_sum": 5970
+    }
+}

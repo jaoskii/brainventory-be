@@ -1,0 +1,72 @@
+{
+    "id": "TR-12061",
+    "doc": "TR",
+    "trno": 12061,
+    "mapped": {
+        "document": {
+            "document_type_code": "TR",
+            "number": "TR0000000000224",
+            "doc_date": "2021-07-23",
+            "due_date": null,
+            "status": "posted",
+            "party_snapshot": {
+                "name": "STORE AREA",
+                "address": "",
+                "shipto": ""
+            },
+            "remarks": "New Arrival 7\/23\/2021",
+            "legacy_trno": 12061,
+            "has_gl_lines": false,
+            "stock_direction": "none"
+        },
+        "document_lines": [
+            {
+                "line_no": 1,
+                "item_legacy_id": null,
+                "description": "Surelax Powder 17g Sachet",
+                "uom_code": "Box",
+                "qty": 7,
+                "unit_price": 0,
+                "net_amount": 0
+            },
+            {
+                "line_no": 2,
+                "item_legacy_id": null,
+                "description": "Therabloc 100mg Tab (E)",
+                "uom_code": "Box",
+                "qty": 300,
+                "unit_price": 0,
+                "net_amount": 0
+            },
+            {
+                "line_no": 3,
+                "item_legacy_id": null,
+                "description": "Duavent 500mcg Pulmoneb",
+                "uom_code": "Box",
+                "qty": 60,
+                "unit_price": 0,
+                "net_amount": 0
+            },
+            {
+                "line_no": 4,
+                "item_legacy_id": null,
+                "description": "Algesia 37.5mg\/325mg Tab",
+                "uom_code": "Box",
+                "qty": 50,
+                "unit_price": 0,
+                "net_amount": 0
+            }
+        ],
+        "journal_lines": [],
+        "stock_moves": [],
+        "cost_layers": [],
+        "cost_consumptions": []
+    },
+    "expectations": {
+        "has_gl_lines": false,
+        "has_stock_moves": false,
+        "line_count": 4,
+        "gl_balanced": true,
+        "stock_qty_sum": 417
+    }
+}

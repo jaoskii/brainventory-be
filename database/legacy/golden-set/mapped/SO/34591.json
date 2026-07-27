@@ -1,0 +1,72 @@
+{
+    "id": "SO-34591",
+    "doc": "SO",
+    "trno": 34591,
+    "mapped": {
+        "document": {
+            "document_type_code": "SO",
+            "number": "SO0000000032308",
+            "doc_date": "2024-09-02",
+            "due_date": null,
+            "status": "posted",
+            "party_snapshot": {
+                "name": "ALLEGIANT REGIONAL CARE HOSPITAL, INC.  #",
+                "address": "Sitio Malinao, Brgy. Agus, Lapu-Lapu City, Cebu",
+                "shipto": ""
+            },
+            "remarks": "",
+            "legacy_trno": 34591,
+            "has_gl_lines": false,
+            "stock_direction": "none"
+        },
+        "document_lines": [
+            {
+                "line_no": 2,
+                "item_legacy_id": null,
+                "description": "Carvid 6.25mg Tab (E) w",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 11.382
+            },
+            {
+                "line_no": 3,
+                "item_legacy_id": null,
+                "description": "Velmetia 50mg\/1000mg Tab @ 12 R (E) w",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 21.63
+            },
+            {
+                "line_no": 4,
+                "item_legacy_id": null,
+                "description": "Amara 2mg Tab (E)",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 10.71
+            },
+            {
+                "line_no": 5,
+                "item_legacy_id": null,
+                "description": "Glumet-XR 500mg ERTab (E) w",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 11.718
+            }
+        ],
+        "journal_lines": [],
+        "stock_moves": [],
+        "cost_layers": [],
+        "cost_consumptions": []
+    },
+    "expectations": {
+        "has_gl_lines": false,
+        "has_stock_moves": false,
+        "line_count": 4,
+        "gl_balanced": true,
+        "stock_qty_sum": 0
+    }
+}

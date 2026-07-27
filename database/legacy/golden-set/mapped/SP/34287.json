@@ -1,0 +1,81 @@
+{
+    "id": "SP-34287",
+    "doc": "SP",
+    "trno": 34287,
+    "mapped": {
+        "document": {
+            "document_type_code": "SP",
+            "number": "SP0000000001195",
+            "doc_date": "2024-08-19",
+            "due_date": "1900-01-01",
+            "status": "posted",
+            "party_snapshot": {
+                "name": "*",
+                "address": "",
+                "shipto": ""
+            },
+            "remarks": "",
+            "legacy_trno": 34287,
+            "has_gl_lines": false,
+            "stock_direction": "none"
+        },
+        "document_lines": [
+            {
+                "line_no": 1,
+                "item_legacy_id": null,
+                "description": "Trimetaz 35mg FCTab ",
+                "uom_code": "Box",
+                "qty": 10,
+                "unit_price": 13,
+                "net_amount": 0
+            },
+            {
+                "line_no": 2,
+                "item_legacy_id": null,
+                "description": "Alphasure Tab",
+                "uom_code": "Box",
+                "qty": 30,
+                "unit_price": 36,
+                "net_amount": 0
+            },
+            {
+                "line_no": 3,
+                "item_legacy_id": null,
+                "description": "Bactiv 625mg FCTab w",
+                "uom_code": "Box",
+                "qty": 15,
+                "unit_price": 39.48,
+                "net_amount": 0
+            },
+            {
+                "line_no": 4,
+                "item_legacy_id": null,
+                "description": "Corvelam 800mg FCTab (E)",
+                "uom_code": "Box",
+                "qty": 100,
+                "unit_price": 34.63,
+                "net_amount": 0
+            },
+            {
+                "line_no": 5,
+                "item_legacy_id": null,
+                "description": "Thiogamma 600 Oral 600mg FCTab w",
+                "uom_code": "Box",
+                "qty": 30,
+                "unit_price": 75,
+                "net_amount": 0
+            }
+        ],
+        "journal_lines": [],
+        "stock_moves": [],
+        "cost_layers": [],
+        "cost_consumptions": []
+    },
+    "expectations": {
+        "has_gl_lines": false,
+        "has_stock_moves": false,
+        "line_count": 5,
+        "gl_balanced": true,
+        "stock_qty_sum": 185
+    }
+}

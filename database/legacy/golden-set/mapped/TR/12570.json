@@ -1,0 +1,81 @@
+{
+    "id": "TR-12570",
+    "doc": "TR",
+    "trno": 12570,
+    "mapped": {
+        "document": {
+            "document_type_code": "TR",
+            "number": "TR0000000000228",
+            "doc_date": "2021-08-14",
+            "due_date": null,
+            "status": "posted",
+            "party_snapshot": {
+                "name": "STORE AREA",
+                "address": "",
+                "shipto": ""
+            },
+            "remarks": "New Arrival 8\/14\/21",
+            "legacy_trno": 12570,
+            "has_gl_lines": false,
+            "stock_direction": "none"
+        },
+        "document_lines": [
+            {
+                "line_no": 1,
+                "item_legacy_id": null,
+                "description": "Taurex 50mg\/5ml Syr 120ml",
+                "uom_code": "Bot",
+                "qty": 12,
+                "unit_price": 0,
+                "net_amount": 0
+            },
+            {
+                "line_no": 3,
+                "item_legacy_id": null,
+                "description": "Cordarone 150mg Amp 6`s",
+                "uom_code": "Box",
+                "qty": 1,
+                "unit_price": 0,
+                "net_amount": 0
+            },
+            {
+                "line_no": 4,
+                "item_legacy_id": null,
+                "description": "Flagyl 500mg\/100ml IV Infusion ^",
+                "uom_code": "Bag",
+                "qty": 20,
+                "unit_price": 0,
+                "net_amount": 0
+            },
+            {
+                "line_no": 5,
+                "item_legacy_id": null,
+                "description": "Polident Tab (108)",
+                "uom_code": "Box",
+                "qty": 324,
+                "unit_price": 0,
+                "net_amount": 0
+            },
+            {
+                "line_no": 6,
+                "item_legacy_id": null,
+                "description": "Mucotuss 10mg\/50mg\/5ml Syr 120ml",
+                "uom_code": "Bot",
+                "qty": 16,
+                "unit_price": 0,
+                "net_amount": 0
+            }
+        ],
+        "journal_lines": [],
+        "stock_moves": [],
+        "cost_layers": [],
+        "cost_consumptions": []
+    },
+    "expectations": {
+        "has_gl_lines": false,
+        "has_stock_moves": false,
+        "line_count": 5,
+        "gl_balanced": true,
+        "stock_qty_sum": 373
+    }
+}

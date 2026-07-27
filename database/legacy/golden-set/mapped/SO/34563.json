@@ -1,0 +1,81 @@
+{
+    "id": "SO-34563",
+    "doc": "SO",
+    "trno": 34563,
+    "mapped": {
+        "document": {
+            "document_type_code": "SO",
+            "number": "SO0000000032282",
+            "doc_date": "2024-08-31",
+            "due_date": null,
+            "status": "posted",
+            "party_snapshot": {
+                "name": "FR. DENNIS BARICUATRO  #",
+                "address": "St. Joseph Parish Church (Tabunok, Talisay, Cebu)",
+                "shipto": ""
+            },
+            "remarks": "",
+            "legacy_trno": 34563,
+            "has_gl_lines": false,
+            "stock_direction": "none"
+        },
+        "document_lines": [
+            {
+                "line_no": 1,
+                "item_legacy_id": null,
+                "description": "Janumet XR 100mg\/1g ERTab @ ^ 12 (E)",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 55
+            },
+            {
+                "line_no": 2,
+                "item_legacy_id": null,
+                "description": "Generic Clopidogrel 75mg FCTab (E) w",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 9.5004
+            },
+            {
+                "line_no": 3,
+                "item_legacy_id": null,
+                "description": "Avator 40mg FCTab (E)",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 22.05
+            },
+            {
+                "line_no": 4,
+                "item_legacy_id": null,
+                "description": "Twynsta 80mg\/10mg Tab @ (E) ",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 32.4492
+            },
+            {
+                "line_no": 5,
+                "item_legacy_id": null,
+                "description": "Carvid 6.25mg Tab (E) w",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 11.592
+            }
+        ],
+        "journal_lines": [],
+        "stock_moves": [],
+        "cost_layers": [],
+        "cost_consumptions": []
+    },
+    "expectations": {
+        "has_gl_lines": false,
+        "has_stock_moves": false,
+        "line_count": 5,
+        "gl_balanced": true,
+        "stock_qty_sum": 0
+    }
+}

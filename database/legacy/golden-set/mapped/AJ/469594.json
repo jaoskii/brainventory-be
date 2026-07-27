@@ -1,0 +1,105 @@
+{
+    "id": "AJ-469594",
+    "doc": "AJ",
+    "trno": 469594,
+    "mapped": {
+        "document": {
+            "document_type_code": "AJ",
+            "number": "AJ0000000002535",
+            "doc_date": "2024-08-19",
+            "due_date": "1900-01-01",
+            "status": "posted",
+            "party_legacy_id": 8803,
+            "party_snapshot": {
+                "name": "STORE AREA",
+                "address": "",
+                "shipto": ""
+            },
+            "warehouse_legacy_id": 18214,
+            "currency_code": "PHP",
+            "fx_rate": 1,
+            "vat_type": "",
+            "remarks": "Purchase - Majesty - Kevin",
+            "refs": {
+                "ourref": "",
+                "yourref": "",
+                "waybill": ""
+            },
+            "legacy_trno": 469594
+        },
+        "document_lines": [
+            {
+                "line_no": 1,
+                "item_legacy_id": 8506,
+                "description": "Generic Atorvastatin 80mg FCTab (E) w",
+                "uom_code": "Box",
+                "qty": 200,
+                "unit_price": 0,
+                "net_amount": 0,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": "2026-11-01",
+                "source_legacy": {
+                    "refx": 0,
+                    "linex": 0
+                }
+            }
+        ],
+        "journal_lines": [
+            {
+                "line_no": 1,
+                "account_legacy_id": 4926,
+                "account_name": "Capital Stock",
+                "party_legacy_id": 8803,
+                "debit": 0,
+                "credit": 0,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": ""
+            }
+        ],
+        "stock_moves": [
+            {
+                "line_no": 1,
+                "item_legacy_id": 8506,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "qty_in": 200,
+                "qty_out": 0,
+                "unit_cost": 0,
+                "expiry_date": "2026-11-01",
+                "transfer_incomplete": false
+            }
+        ],
+        "cost_layers": [
+            {
+                "legacy_trno": 469594,
+                "legacy_line": 1,
+                "item_legacy_id": 8506,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": "2026-11-01",
+                "uom_code": "Box",
+                "qty_original": 200,
+                "qty_remaining": 171,
+                "unit_cost": 0,
+                "acquired_at": "2024-08-19 00:00:00"
+            }
+        ],
+        "cost_consumptions": [],
+        "consumed_layers_snapshot": []
+    },
+    "expectations": {
+        "has_gl_lines": true,
+        "has_stock_moves": true,
+        "line_count": 1,
+        "gl_line_count": 1,
+        "costing_row_count": 0,
+        "gl_debit_sum": 0,
+        "gl_credit_sum": 0,
+        "gl_balanced": true,
+        "stock_qty_sum": 200,
+        "costing_qty_sum": 0
+    }
+}

@@ -1,0 +1,132 @@
+{
+    "id": "DM-473917",
+    "doc": "DM",
+    "trno": 473917,
+    "mapped": {
+        "document": {
+            "document_type_code": "DM",
+            "number": "DM0000000002577",
+            "doc_date": "2024-08-27",
+            "due_date": "2024-09-26",
+            "status": "posted",
+            "party_legacy_id": 8282,
+            "party_snapshot": {
+                "name": "METRO DRUG, INC.",
+                "address": "MANALAC AVENUE, TAGUIG, METRO MANILA",
+                "shipto": ""
+            },
+            "warehouse_legacy_id": 18218,
+            "currency_code": "PHP",
+            "fx_rate": 1,
+            "vat_type": "",
+            "remarks": "",
+            "refs": {
+                "ourref": "",
+                "yourref": "4000588729",
+                "waybill": ""
+            },
+            "legacy_trno": 473917
+        },
+        "document_lines": [
+            {
+                "line_no": 1,
+                "item_legacy_id": 3238,
+                "description": "Klenzit - MS 1% Gel 15g w",
+                "uom_code": "Tube",
+                "qty": 0,
+                "unit_price": 469.321429,
+                "net_amount": 525.64,
+                "warehouse_legacy_id": 18218,
+                "location_code": "",
+                "expiry_date": "2024-07-01",
+                "source_legacy": {
+                    "refx": 0,
+                    "linex": 0
+                }
+            }
+        ],
+        "journal_lines": [
+            {
+                "line_no": 1,
+                "account_legacy_id": 4899,
+                "account_name": "Merchandise Inventory",
+                "party_legacy_id": 18218,
+                "debit": 0,
+                "credit": 469.32,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": ""
+            },
+            {
+                "line_no": 2,
+                "account_legacy_id": 4915,
+                "account_name": "A\/P - Trade",
+                "party_legacy_id": 8282,
+                "debit": 525.64,
+                "credit": 0,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": ""
+            },
+            {
+                "line_no": 3,
+                "account_legacy_id": 4942,
+                "account_name": "Gain\/Loss On Purchase Return Cost",
+                "party_legacy_id": 18218,
+                "debit": 0,
+                "credit": 56.32,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": ""
+            }
+        ],
+        "stock_moves": [
+            {
+                "line_no": 1,
+                "item_legacy_id": 3238,
+                "warehouse_legacy_id": 18218,
+                "location_code": "",
+                "qty_in": 0,
+                "qty_out": 0,
+                "unit_cost": 0,
+                "expiry_date": "2024-07-01",
+                "transfer_incomplete": false
+            }
+        ],
+        "cost_layers": [],
+        "cost_consumptions": [
+            {
+                "outbound_legacy_trno": 473917,
+                "outbound_line": 1,
+                "layer_legacy_trno": 445661,
+                "layer_legacy_line": 27,
+                "qty": 1,
+                "item_legacy_id": 3238,
+                "warehouse_legacy_id": 18218
+            }
+        ],
+        "consumed_layers_snapshot": [
+            {
+                "legacy_trno": 445661,
+                "legacy_line": 27,
+                "qty_remaining_at_extract": 0,
+                "unit_cost": 469.321429
+            }
+        ]
+    },
+    "expectations": {
+        "has_gl_lines": true,
+        "has_stock_moves": true,
+        "line_count": 1,
+        "gl_line_count": 3,
+        "costing_row_count": 1,
+        "gl_debit_sum": 525.64,
+        "gl_credit_sum": 525.64,
+        "gl_balanced": true,
+        "stock_qty_sum": 0,
+        "costing_qty_sum": 1
+    }
+}

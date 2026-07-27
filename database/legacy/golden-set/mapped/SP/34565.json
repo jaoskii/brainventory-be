@@ -1,0 +1,63 @@
+{
+    "id": "SP-34565",
+    "doc": "SP",
+    "trno": 34565,
+    "mapped": {
+        "document": {
+            "document_type_code": "SP",
+            "number": "SP0000000001206",
+            "doc_date": "2024-08-31",
+            "due_date": "1900-01-01",
+            "status": "posted",
+            "party_snapshot": {
+                "name": "*",
+                "address": "",
+                "shipto": ""
+            },
+            "remarks": "",
+            "legacy_trno": 34565,
+            "has_gl_lines": false,
+            "stock_direction": "none"
+        },
+        "document_lines": [
+            {
+                "line_no": 1,
+                "item_legacy_id": null,
+                "description": "Cimex 250mg\/5ml Susp 50ml w",
+                "uom_code": "Bot",
+                "qty": 1,
+                "unit_price": 509.54,
+                "net_amount": 0
+            },
+            {
+                "line_no": 2,
+                "item_legacy_id": null,
+                "description": "Sinupret Tab w",
+                "uom_code": "Box",
+                "qty": 100,
+                "unit_price": 12.2344,
+                "net_amount": 0
+            },
+            {
+                "line_no": 3,
+                "item_legacy_id": null,
+                "description": "Hot Water Bag 1000ml w",
+                "uom_code": "Bag",
+                "qty": 1,
+                "unit_price": 68,
+                "net_amount": 0
+            }
+        ],
+        "journal_lines": [],
+        "stock_moves": [],
+        "cost_layers": [],
+        "cost_consumptions": []
+    },
+    "expectations": {
+        "has_gl_lines": false,
+        "has_stock_moves": false,
+        "line_count": 3,
+        "gl_balanced": true,
+        "stock_qty_sum": 102
+    }
+}

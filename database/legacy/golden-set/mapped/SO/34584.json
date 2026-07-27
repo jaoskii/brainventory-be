@@ -1,0 +1,135 @@
+{
+    "id": "SO-34584",
+    "doc": "SO",
+    "trno": 34584,
+    "mapped": {
+        "document": {
+            "document_type_code": "SO",
+            "number": "SO0000000032301",
+            "doc_date": "2024-09-02",
+            "due_date": null,
+            "status": "posted",
+            "party_snapshot": {
+                "name": "UDP HEALTH CARE PRODUCTS TRADING  #",
+                "address": "Sandayong St., Upper Lipata, Linao Minglanilla, Cebu",
+                "shipto": ""
+            },
+            "remarks": "",
+            "legacy_trno": 34584,
+            "has_gl_lines": false,
+            "stock_direction": "none"
+        },
+        "document_lines": [
+            {
+                "line_no": 1,
+                "item_legacy_id": null,
+                "description": "Lomotil 2mg Tab ",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 11.112
+            },
+            {
+                "line_no": 2,
+                "item_legacy_id": null,
+                "description": "Neozep Forte Tab (8+2 Promo) w",
+                "uom_code": "Pack",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 48.52
+            },
+            {
+                "line_no": 4,
+                "item_legacy_id": null,
+                "description": "Janumet 50mg\/500mg Tab @ ^ 14 (E)",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 27.993
+            },
+            {
+                "line_no": 5,
+                "item_legacy_id": null,
+                "description": "Medicol Advance 200mg Softgel Cap w",
+                "uom_code": "Cap",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 6.16
+            },
+            {
+                "line_no": 6,
+                "item_legacy_id": null,
+                "description": "Neobloc 100mg Tab (E) w",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 6.678
+            },
+            {
+                "line_no": 7,
+                "item_legacy_id": null,
+                "description": "Neobloc 50mg Tab (E) w",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 4.032
+            },
+            {
+                "line_no": 8,
+                "item_legacy_id": null,
+                "description": "Nasatapp 15mg\/12mg Tab ",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 8.264
+            },
+            {
+                "line_no": 9,
+                "item_legacy_id": null,
+                "description": "Ponstan SF 500mg Cap w #",
+                "uom_code": "Cap",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 41.28
+            },
+            {
+                "line_no": 10,
+                "item_legacy_id": null,
+                "description": "Pred 10 10mg Tab w",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 5
+            },
+            {
+                "line_no": 11,
+                "item_legacy_id": null,
+                "description": "Poten-Cee + C Collagen Cap (10+2 Promo) w",
+                "uom_code": "Pack",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 182.44
+            },
+            {
+                "line_no": 12,
+                "item_legacy_id": null,
+                "description": "Pred 20 20mg Tab w",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 7.8
+            }
+        ],
+        "journal_lines": [],
+        "stock_moves": [],
+        "cost_layers": [],
+        "cost_consumptions": []
+    },
+    "expectations": {
+        "has_gl_lines": false,
+        "has_stock_moves": false,
+        "line_count": 11,
+        "gl_balanced": true,
+        "stock_qty_sum": 0
+    }
+}

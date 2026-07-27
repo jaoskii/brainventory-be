@@ -1,0 +1,135 @@
+{
+    "id": "SO-34586",
+    "doc": "SO",
+    "trno": 34586,
+    "mapped": {
+        "document": {
+            "document_type_code": "SO",
+            "number": "SO0000000032303",
+            "doc_date": "2024-09-02",
+            "due_date": null,
+            "status": "posted",
+            "party_snapshot": {
+                "name": "UDP HEALTH CARE PRODUCTS TRADING  #",
+                "address": "Sandayong St., Upper Lipata, Linao Minglanilla, Cebu",
+                "shipto": ""
+            },
+            "remarks": "",
+            "legacy_trno": 34586,
+            "has_gl_lines": false,
+            "stock_direction": "none"
+        },
+        "document_lines": [
+            {
+                "line_no": 1,
+                "item_legacy_id": null,
+                "description": "Solmux Advance 500mg\/5mg FCTab w",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 13.64
+            },
+            {
+                "line_no": 2,
+                "item_legacy_id": null,
+                "description": "Solmux Broncho Cap w",
+                "uom_code": "Cap",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 14.4
+            },
+            {
+                "line_no": 3,
+                "item_legacy_id": null,
+                "description": "Tylenol ER 650mg Tab",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 8.96
+            },
+            {
+                "line_no": 4,
+                "item_legacy_id": null,
+                "description": "Twynsta 40mg\/5mg Tab @ (E) ",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 22.722
+            },
+            {
+                "line_no": 5,
+                "item_legacy_id": null,
+                "description": "RM Amlodipine 10mg Tab (E) w",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 8.148
+            },
+            {
+                "line_no": 6,
+                "item_legacy_id": null,
+                "description": "RM Mefenamic Acid 500mg Tab w",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 4.32
+            },
+            {
+                "line_no": 7,
+                "item_legacy_id": null,
+                "description": "Velmetia 50mg\/500mg Tab @ 12 R (E) w",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 21.63
+            },
+            {
+                "line_no": 8,
+                "item_legacy_id": null,
+                "description": "Dynatussin Cap w",
+                "uom_code": "Cap",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 11.88
+            },
+            {
+                "line_no": 9,
+                "item_legacy_id": null,
+                "description": "Decolgen Forte Tab (5+1 Promo) w",
+                "uom_code": "Pack",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 37.2
+            },
+            {
+                "line_no": 10,
+                "item_legacy_id": null,
+                "description": "Nasatapp 12.5mg\/4mg\/5ml Syr 60ml ",
+                "uom_code": "Bot",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 114.952
+            },
+            {
+                "line_no": 11,
+                "item_legacy_id": null,
+                "description": "Antiox 500mg Tab 1`s w",
+                "uom_code": "Box",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 103.52
+            }
+        ],
+        "journal_lines": [],
+        "stock_moves": [],
+        "cost_layers": [],
+        "cost_consumptions": []
+    },
+    "expectations": {
+        "has_gl_lines": false,
+        "has_stock_moves": false,
+        "line_count": 11,
+        "gl_balanced": true,
+        "stock_qty_sum": 0
+    }
+}

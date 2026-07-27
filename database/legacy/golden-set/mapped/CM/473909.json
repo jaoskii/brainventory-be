@@ -1,0 +1,141 @@
+{
+    "id": "CM-473909",
+    "doc": "CM",
+    "trno": 473909,
+    "mapped": {
+        "document": {
+            "document_type_code": "CM",
+            "number": "CM0000000001146",
+            "doc_date": "2024-09-02",
+            "due_date": "1900-01-01",
+            "status": "posted",
+            "party_legacy_id": 18984,
+            "party_snapshot": {
+                "name": "IVY TIU  @",
+                "address": "c\/o Super Joy",
+                "shipto": ""
+            },
+            "warehouse_legacy_id": 8803,
+            "currency_code": "PHP",
+            "fx_rate": 1,
+            "vat_type": "",
+            "remarks": "",
+            "refs": {
+                "ourref": "",
+                "yourref": "",
+                "waybill": ""
+            },
+            "legacy_trno": 473909
+        },
+        "document_lines": [
+            {
+                "line_no": 1,
+                "item_legacy_id": 3780,
+                "description": "Micropore Tape 1\/2`x10yds ",
+                "uom_code": "Roll",
+                "qty": 14,
+                "unit_price": 22.321429,
+                "net_amount": 30,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": "2028-08-01",
+                "source_legacy": {
+                    "refx": 471818,
+                    "linex": 2
+                }
+            }
+        ],
+        "journal_lines": [
+            {
+                "line_no": 1,
+                "account_legacy_id": 4899,
+                "account_name": "Merchandise Inventory",
+                "party_legacy_id": 8803,
+                "debit": 312.5,
+                "credit": 0,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": ""
+            },
+            {
+                "line_no": 2,
+                "account_legacy_id": 4940,
+                "account_name": "Purchases - Cost Of Goods",
+                "party_legacy_id": 8803,
+                "debit": 0,
+                "credit": 312.5,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": ""
+            },
+            {
+                "line_no": 3,
+                "account_legacy_id": 4934,
+                "account_name": "Sales Return",
+                "party_legacy_id": 18984,
+                "debit": 420,
+                "credit": 0,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": ""
+            },
+            {
+                "line_no": 4,
+                "account_legacy_id": 4887,
+                "account_name": "A\/R - Trade",
+                "party_legacy_id": 18984,
+                "debit": 0,
+                "credit": 420,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": ""
+            }
+        ],
+        "stock_moves": [
+            {
+                "line_no": 1,
+                "item_legacy_id": 3780,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "qty_in": 14,
+                "qty_out": 0,
+                "unit_cost": 0,
+                "expiry_date": "2028-08-01",
+                "transfer_incomplete": false
+            }
+        ],
+        "cost_layers": [
+            {
+                "legacy_trno": 473909,
+                "legacy_line": 1,
+                "item_legacy_id": 3780,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": "2028-08-01",
+                "uom_code": "Roll",
+                "qty_original": 14,
+                "qty_remaining": 14,
+                "unit_cost": 22.321429,
+                "acquired_at": "2024-09-02 00:00:00"
+            }
+        ],
+        "cost_consumptions": [],
+        "consumed_layers_snapshot": []
+    },
+    "expectations": {
+        "has_gl_lines": true,
+        "has_stock_moves": true,
+        "line_count": 1,
+        "gl_line_count": 4,
+        "costing_row_count": 0,
+        "gl_debit_sum": 732.5,
+        "gl_credit_sum": 732.5,
+        "gl_balanced": true,
+        "stock_qty_sum": 14,
+        "costing_qty_sum": 0
+    }
+}

@@ -1,0 +1,45 @@
+{
+    "id": "SO-34562",
+    "doc": "SO",
+    "trno": 34562,
+    "mapped": {
+        "document": {
+            "document_type_code": "SO",
+            "number": "SO0000000032281",
+            "doc_date": "2024-08-31",
+            "due_date": null,
+            "status": "posted",
+            "party_snapshot": {
+                "name": "FIRST BAY PHARMA  DISTRIBUTOR  (",
+                "address": "Osmena Village, Maguikay, Mandaue City",
+                "shipto": ""
+            },
+            "remarks": "",
+            "legacy_trno": 34562,
+            "has_gl_lines": false,
+            "stock_direction": "none"
+        },
+        "document_lines": [
+            {
+                "line_no": 1,
+                "item_legacy_id": null,
+                "description": "Litcab SR 450mg Tab (E)",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 12.054
+            }
+        ],
+        "journal_lines": [],
+        "stock_moves": [],
+        "cost_layers": [],
+        "cost_consumptions": []
+    },
+    "expectations": {
+        "has_gl_lines": false,
+        "has_stock_moves": false,
+        "line_count": 1,
+        "gl_balanced": true,
+        "stock_qty_sum": 0
+    }
+}

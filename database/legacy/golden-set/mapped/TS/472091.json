@@ -1,0 +1,412 @@
+{
+    "id": "TS-472091",
+    "doc": "TS",
+    "trno": 472091,
+    "mapped": {
+        "document": {
+            "document_type_code": "TS",
+            "number": "TS0000000005432",
+            "doc_date": "2024-08-27",
+            "due_date": null,
+            "status": "posted",
+            "party_legacy_id": 8802,
+            "party_snapshot": {
+                "name": "STORAGE AREA",
+                "address": "",
+                "shipto": ""
+            },
+            "warehouse_legacy_id": 8803,
+            "currency_code": "PHP",
+            "fx_rate": 1,
+            "vat_type": "",
+            "remarks": "",
+            "refs": {
+                "ourref": "",
+                "yourref": "",
+                "waybill": ""
+            },
+            "legacy_trno": 472091
+        },
+        "document_lines": [
+            {
+                "line_no": 1,
+                "item_legacy_id": 3988,
+                "description": "Natravox 228.5mg\/5ml Susp 70ml w",
+                "uom_code": "Bot",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 0,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": "2026-06-01",
+                "source_legacy": {
+                    "refx": 0,
+                    "linex": 0
+                }
+            },
+            {
+                "line_no": 2,
+                "item_legacy_id": 5790,
+                "description": "Solu-Medrol 500mg\/7.7ml Vial w",
+                "uom_code": "Vial",
+                "qty": 0,
+                "unit_price": 3658.633929,
+                "net_amount": 0,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": "2026-10-01",
+                "source_legacy": {
+                    "refx": 0,
+                    "linex": 0
+                }
+            },
+            {
+                "line_no": 3,
+                "item_legacy_id": 5789,
+                "description": "Solu-Medrol 1g\/16ml Vial w",
+                "uom_code": "Vial",
+                "qty": 0,
+                "unit_price": 5104.714286,
+                "net_amount": 0,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": "2027-08-01",
+                "source_legacy": {
+                    "refx": 0,
+                    "linex": 0
+                }
+            },
+            {
+                "line_no": 4,
+                "item_legacy_id": 5314,
+                "description": "RM Losartan 100mg FCTab (E) w",
+                "uom_code": "Box",
+                "qty": 0,
+                "unit_price": 7.996833,
+                "net_amount": 0,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": "2025-12-01",
+                "source_legacy": {
+                    "refx": 0,
+                    "linex": 0
+                }
+            },
+            {
+                "line_no": 5,
+                "item_legacy_id": 5790,
+                "description": "Solu-Medrol 500mg\/7.7ml Vial w",
+                "uom_code": "Vial",
+                "qty": 5,
+                "unit_price": 3658.633929,
+                "net_amount": 0,
+                "warehouse_legacy_id": 8802,
+                "location_code": "",
+                "expiry_date": "2026-10-01",
+                "source_legacy": {
+                    "refx": 0,
+                    "linex": 0
+                }
+            },
+            {
+                "line_no": 6,
+                "item_legacy_id": 5789,
+                "description": "Solu-Medrol 1g\/16ml Vial w",
+                "uom_code": "Vial",
+                "qty": 9,
+                "unit_price": 5104.714286,
+                "net_amount": 0,
+                "warehouse_legacy_id": 8802,
+                "location_code": "",
+                "expiry_date": "2027-08-01",
+                "source_legacy": {
+                    "refx": 0,
+                    "linex": 0
+                }
+            },
+            {
+                "line_no": 7,
+                "item_legacy_id": 3988,
+                "description": "Natravox 228.5mg\/5ml Susp 70ml w",
+                "uom_code": "Bot",
+                "qty": 20,
+                "unit_price": 0,
+                "net_amount": 0,
+                "warehouse_legacy_id": 8802,
+                "location_code": "",
+                "expiry_date": "2026-06-01",
+                "source_legacy": {
+                    "refx": 0,
+                    "linex": 0
+                }
+            },
+            {
+                "line_no": 8,
+                "item_legacy_id": 5314,
+                "description": "RM Losartan 100mg FCTab (E) w",
+                "uom_code": "Box",
+                "qty": 390,
+                "unit_price": 7.996833,
+                "net_amount": 0,
+                "warehouse_legacy_id": 8802,
+                "location_code": "",
+                "expiry_date": "2025-12-01",
+                "source_legacy": {
+                    "refx": 0,
+                    "linex": 0
+                }
+            }
+        ],
+        "journal_lines": [],
+        "stock_moves": [
+            {
+                "line_no": 1,
+                "item_legacy_id": 3988,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "qty_in": 0,
+                "qty_out": 0,
+                "unit_cost": 0,
+                "expiry_date": "2026-06-01",
+                "transfer_incomplete": true
+            },
+            {
+                "line_no": 2,
+                "item_legacy_id": 5790,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "qty_in": 0,
+                "qty_out": 0,
+                "unit_cost": 0,
+                "expiry_date": "2026-10-01",
+                "transfer_incomplete": true
+            },
+            {
+                "line_no": 3,
+                "item_legacy_id": 5789,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "qty_in": 0,
+                "qty_out": 0,
+                "unit_cost": 0,
+                "expiry_date": "2027-08-01",
+                "transfer_incomplete": true
+            },
+            {
+                "line_no": 4,
+                "item_legacy_id": 5314,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "qty_in": 0,
+                "qty_out": 0,
+                "unit_cost": 0,
+                "expiry_date": "2025-12-01",
+                "transfer_incomplete": true
+            },
+            {
+                "line_no": 5,
+                "item_legacy_id": 5790,
+                "warehouse_legacy_id": 8802,
+                "location_code": "",
+                "qty_in": 0,
+                "qty_out": 0,
+                "unit_cost": 0,
+                "expiry_date": "2026-10-01",
+                "transfer_incomplete": true
+            },
+            {
+                "line_no": 6,
+                "item_legacy_id": 5789,
+                "warehouse_legacy_id": 8802,
+                "location_code": "",
+                "qty_in": 0,
+                "qty_out": 0,
+                "unit_cost": 0,
+                "expiry_date": "2027-08-01",
+                "transfer_incomplete": true
+            },
+            {
+                "line_no": 7,
+                "item_legacy_id": 3988,
+                "warehouse_legacy_id": 8802,
+                "location_code": "",
+                "qty_in": 0,
+                "qty_out": 0,
+                "unit_cost": 0,
+                "expiry_date": "2026-06-01",
+                "transfer_incomplete": true
+            },
+            {
+                "line_no": 8,
+                "item_legacy_id": 5314,
+                "warehouse_legacy_id": 8802,
+                "location_code": "",
+                "qty_in": 0,
+                "qty_out": 0,
+                "unit_cost": 0,
+                "expiry_date": "2025-12-01",
+                "transfer_incomplete": true
+            }
+        ],
+        "cost_layers": [
+            {
+                "legacy_trno": 472091,
+                "legacy_line": 5,
+                "item_legacy_id": 5790,
+                "warehouse_legacy_id": 8802,
+                "location_code": "",
+                "expiry_date": "2026-10-01",
+                "uom_code": "Vial",
+                "qty_original": 5,
+                "qty_remaining": 5,
+                "unit_cost": 3658.633929,
+                "acquired_at": "2024-08-27 00:00:00"
+            },
+            {
+                "legacy_trno": 472091,
+                "legacy_line": 6,
+                "item_legacy_id": 5789,
+                "warehouse_legacy_id": 8802,
+                "location_code": "",
+                "expiry_date": "2027-08-01",
+                "uom_code": "Vial",
+                "qty_original": 9,
+                "qty_remaining": 9,
+                "unit_cost": 5104.714286,
+                "acquired_at": "2024-08-27 00:00:00"
+            },
+            {
+                "legacy_trno": 472091,
+                "legacy_line": 7,
+                "item_legacy_id": 3988,
+                "warehouse_legacy_id": 8802,
+                "location_code": "",
+                "expiry_date": "2026-06-01",
+                "uom_code": "Bot",
+                "qty_original": 20,
+                "qty_remaining": 20,
+                "unit_cost": 0,
+                "acquired_at": "2024-08-27 00:00:00"
+            },
+            {
+                "legacy_trno": 472091,
+                "legacy_line": 8,
+                "item_legacy_id": 5314,
+                "warehouse_legacy_id": 8802,
+                "location_code": "",
+                "expiry_date": "2025-12-01",
+                "uom_code": "Box",
+                "qty_original": 390,
+                "qty_remaining": 390,
+                "unit_cost": 7.996833,
+                "acquired_at": "2024-08-27 00:00:00"
+            }
+        ],
+        "cost_consumptions": [
+            {
+                "outbound_legacy_trno": 472091,
+                "outbound_line": 1,
+                "layer_legacy_trno": 471427,
+                "layer_legacy_line": 2,
+                "qty": 20,
+                "item_legacy_id": 3988,
+                "warehouse_legacy_id": 8803
+            },
+            {
+                "outbound_legacy_trno": 472091,
+                "outbound_line": 2,
+                "layer_legacy_trno": 471749,
+                "layer_legacy_line": 2,
+                "qty": 5,
+                "item_legacy_id": 5790,
+                "warehouse_legacy_id": 8803
+            },
+            {
+                "outbound_legacy_trno": 472091,
+                "outbound_line": 3,
+                "layer_legacy_trno": 471749,
+                "layer_legacy_line": 3,
+                "qty": 9,
+                "item_legacy_id": 5789,
+                "warehouse_legacy_id": 8803
+            },
+            {
+                "outbound_legacy_trno": 472091,
+                "outbound_line": 4,
+                "layer_legacy_trno": 470081,
+                "layer_legacy_line": 349,
+                "qty": 103,
+                "item_legacy_id": 5314,
+                "warehouse_legacy_id": 8803
+            },
+            {
+                "outbound_legacy_trno": 472091,
+                "outbound_line": 4,
+                "layer_legacy_trno": 470445,
+                "layer_legacy_line": 271,
+                "qty": 150,
+                "item_legacy_id": 5314,
+                "warehouse_legacy_id": 8803
+            },
+            {
+                "outbound_legacy_trno": 472091,
+                "outbound_line": 4,
+                "layer_legacy_trno": 471123,
+                "layer_legacy_line": 372,
+                "qty": 137,
+                "item_legacy_id": 5314,
+                "warehouse_legacy_id": 8803
+            }
+        ],
+        "consumed_layers_snapshot": [
+            {
+                "legacy_trno": 471427,
+                "legacy_line": 2,
+                "qty_remaining_at_extract": 0,
+                "unit_cost": 0
+            },
+            {
+                "legacy_trno": 471749,
+                "legacy_line": 2,
+                "qty_remaining_at_extract": 6,
+                "unit_cost": 3658.633929
+            },
+            {
+                "legacy_trno": 471749,
+                "legacy_line": 3,
+                "qty_remaining_at_extract": 5,
+                "unit_cost": 5104.714286
+            },
+            {
+                "legacy_trno": 470081,
+                "legacy_line": 349,
+                "qty_remaining_at_extract": 0,
+                "unit_cost": 7.996833
+            },
+            {
+                "legacy_trno": 470445,
+                "legacy_line": 271,
+                "qty_remaining_at_extract": 0,
+                "unit_cost": 7.996833
+            },
+            {
+                "legacy_trno": 471123,
+                "legacy_line": 372,
+                "qty_remaining_at_extract": 13,
+                "unit_cost": 7.996833
+            }
+        ]
+    },
+    "expectations": {
+        "has_gl_lines": false,
+        "has_stock_moves": true,
+        "line_count": 8,
+        "gl_line_count": 0,
+        "costing_row_count": 6,
+        "gl_debit_sum": 0,
+        "gl_credit_sum": 0,
+        "gl_balanced": true,
+        "stock_qty_sum": 424,
+        "costing_qty_sum": 424
+    }
+}

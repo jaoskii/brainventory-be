@@ -1,0 +1,144 @@
+{
+    "id": "DM-469567",
+    "doc": "DM",
+    "trno": 469567,
+    "mapped": {
+        "document": {
+            "document_type_code": "DM",
+            "number": "DM0000000002573",
+            "doc_date": "2024-08-05",
+            "due_date": "2024-08-05",
+            "status": "posted",
+            "party_legacy_id": 8311,
+            "party_snapshot": {
+                "name": "GETZ BROS. PHILIPPINES, INC.",
+                "address": "5TH FLR. ORTIGAS BLDG.,ORTIGAS AVENUE, 1600 PASIG CITY",
+                "shipto": ""
+            },
+            "warehouse_legacy_id": 18218,
+            "currency_code": "PHP",
+            "fx_rate": 1,
+            "vat_type": "",
+            "remarks": "",
+            "refs": {
+                "ourref": "",
+                "yourref": "1121014242",
+                "waybill": ""
+            },
+            "legacy_trno": 469567
+        },
+        "document_lines": [
+            {
+                "line_no": 1,
+                "item_legacy_id": 1999,
+                "description": "Esoget 40mg DRTab w",
+                "uom_code": "Box",
+                "qty": 0,
+                "unit_price": 36.332571,
+                "net_amount": 41.915,
+                "warehouse_legacy_id": 18218,
+                "location_code": "",
+                "expiry_date": "2024-09-01",
+                "source_legacy": {
+                    "refx": 0,
+                    "linex": 0
+                }
+            }
+        ],
+        "journal_lines": [
+            {
+                "line_no": 1,
+                "account_legacy_id": 4899,
+                "account_name": "Merchandise Inventory",
+                "party_legacy_id": 18218,
+                "debit": 0,
+                "credit": 8719.82,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": ""
+            },
+            {
+                "line_no": 2,
+                "account_legacy_id": 4943,
+                "account_name": "Purchase Discount\/Rebate",
+                "party_legacy_id": 18218,
+                "debit": 2060.4,
+                "credit": 0,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": ""
+            },
+            {
+                "line_no": 3,
+                "account_legacy_id": 4915,
+                "account_name": "A\/P - Trade",
+                "party_legacy_id": 8311,
+                "debit": 10059.6,
+                "credit": 0,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": ""
+            },
+            {
+                "line_no": 4,
+                "account_legacy_id": 4942,
+                "account_name": "Gain\/Loss On Purchase Return Cost",
+                "party_legacy_id": 18218,
+                "debit": 0,
+                "credit": 3400.18,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": ""
+            }
+        ],
+        "stock_moves": [
+            {
+                "line_no": 1,
+                "item_legacy_id": 1999,
+                "warehouse_legacy_id": 18218,
+                "location_code": "",
+                "qty_in": 0,
+                "qty_out": 0,
+                "unit_cost": 0,
+                "expiry_date": "2024-09-01",
+                "transfer_incomplete": false
+            }
+        ],
+        "cost_layers": [],
+        "cost_consumptions": [
+            {
+                "outbound_legacy_trno": 469567,
+                "outbound_line": 1,
+                "layer_legacy_trno": 467846,
+                "layer_legacy_line": 4,
+                "qty": 240,
+                "item_legacy_id": 1999,
+                "warehouse_legacy_id": 18218
+            }
+        ],
+        "consumed_layers_snapshot": [
+            {
+                "legacy_trno": 467846,
+                "legacy_line": 4,
+                "qty_remaining_at_extract": 0,
+                "unit_cost": 36.332571
+            }
+        ]
+    },
+    "expectations": {
+        "has_gl_lines": true,
+        "has_stock_moves": true,
+        "line_count": 1,
+        "gl_line_count": 4,
+        "costing_row_count": 1,
+        "gl_debit_sum": 12120,
+        "gl_credit_sum": 12120,
+        "gl_balanced": true,
+        "stock_qty_sum": 0,
+        "costing_qty_sum": 240
+    }
+}

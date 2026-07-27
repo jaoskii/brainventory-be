@@ -1,0 +1,45 @@
+{
+    "id": "PO-31026",
+    "doc": "PO",
+    "trno": 31026,
+    "mapped": {
+        "document": {
+            "document_type_code": "PO",
+            "number": "PO0000000000008",
+            "doc_date": "2024-03-06",
+            "due_date": "2024-03-06",
+            "status": "posted",
+            "party_snapshot": {
+                "name": "VIZCARRA PHARMACEUTICAL.INC.",
+                "address": "6\/F SEGUNDINA BLDG.,464 U N.AVE Z 072BRGY.667 1000 ERMITA.NCR CITY OF MANILA",
+                "shipto": ""
+            },
+            "remarks": "",
+            "legacy_trno": 31026,
+            "has_gl_lines": false,
+            "stock_direction": "none"
+        },
+        "document_lines": [
+            {
+                "line_no": 1,
+                "item_legacy_id": null,
+                "description": "Tetanus Toxoid 40IU\/0.5ml Amp",
+                "uom_code": "Amp",
+                "qty": 270,
+                "unit_price": 75,
+                "net_amount": 0
+            }
+        ],
+        "journal_lines": [],
+        "stock_moves": [],
+        "cost_layers": [],
+        "cost_consumptions": []
+    },
+    "expectations": {
+        "has_gl_lines": false,
+        "has_stock_moves": false,
+        "line_count": 1,
+        "gl_balanced": true,
+        "stock_qty_sum": 270
+    }
+}

@@ -1,0 +1,144 @@
+{
+    "id": "TR-16936",
+    "doc": "TR",
+    "trno": 16936,
+    "mapped": {
+        "document": {
+            "document_type_code": "TR",
+            "number": "TR0000000000236",
+            "doc_date": "2022-03-15",
+            "due_date": null,
+            "status": "posted",
+            "party_snapshot": {
+                "name": "STORE AREA",
+                "address": "",
+                "shipto": ""
+            },
+            "remarks": "New Arrival 3\/15\/22",
+            "legacy_trno": 16936,
+            "has_gl_lines": false,
+            "stock_direction": "none"
+        },
+        "document_lines": [
+            {
+                "line_no": 1,
+                "item_legacy_id": null,
+                "description": "Isoket 0.1% 1mg\/ml Amp 10`s",
+                "uom_code": "Box",
+                "qty": 3,
+                "unit_price": 0,
+                "net_amount": 0
+            },
+            {
+                "line_no": 2,
+                "item_legacy_id": null,
+                "description": "Cutivate 500mcg\/g Cream 5g",
+                "uom_code": "Tube",
+                "qty": 5,
+                "unit_price": 0,
+                "net_amount": 0
+            },
+            {
+                "line_no": 3,
+                "item_legacy_id": null,
+                "description": "Augmentin 228.5mg\/5ml Susp 70ml (E)",
+                "uom_code": "Bot",
+                "qty": 10,
+                "unit_price": 0,
+                "net_amount": 0
+            },
+            {
+                "line_no": 4,
+                "item_legacy_id": null,
+                "description": "Augmentin 457mg\/5ml Susp 70ml (E)",
+                "uom_code": "Bot",
+                "qty": 10,
+                "unit_price": 0,
+                "net_amount": 0
+            },
+            {
+                "line_no": 5,
+                "item_legacy_id": null,
+                "description": "Augmentin DS 312.5mg\/5ml Susp 60ml (E)",
+                "uom_code": "Bot",
+                "qty": 6,
+                "unit_price": 0,
+                "net_amount": 0
+            },
+            {
+                "line_no": 6,
+                "item_legacy_id": null,
+                "description": "Augmentin 457mg\/5ml Susp 35ml ^",
+                "uom_code": "Bot",
+                "qty": 5,
+                "unit_price": 0,
+                "net_amount": 0
+            },
+            {
+                "line_no": 7,
+                "item_legacy_id": null,
+                "description": "Amoxil 100mg\/ml Drops 20ml (E)",
+                "uom_code": "Bot",
+                "qty": 5,
+                "unit_price": 0,
+                "net_amount": 0
+            },
+            {
+                "line_no": 8,
+                "item_legacy_id": null,
+                "description": "Lacipil 4mg Tab (E)",
+                "uom_code": "Box",
+                "qty": 280,
+                "unit_price": 0,
+                "net_amount": 0
+            },
+            {
+                "line_no": 9,
+                "item_legacy_id": null,
+                "description": "Avamys 27.5mcg Nasal Spray 30D",
+                "uom_code": "Bot",
+                "qty": 1,
+                "unit_price": 0,
+                "net_amount": 0
+            },
+            {
+                "line_no": 10,
+                "item_legacy_id": null,
+                "description": "Anoro Ellipta 62.5mcg\/25mcg DPI 30D",
+                "uom_code": "Box",
+                "qty": 1,
+                "unit_price": 0,
+                "net_amount": 0
+            },
+            {
+                "line_no": 11,
+                "item_legacy_id": null,
+                "description": "Dermovate 500mcg\/ml Scalp Sol`n 25ml",
+                "uom_code": "Bot",
+                "qty": 1,
+                "unit_price": 0,
+                "net_amount": 0
+            },
+            {
+                "line_no": 12,
+                "item_legacy_id": null,
+                "description": "Dermovate 500mcg\/ml Scalp Sol`n 25ml",
+                "uom_code": "Bot",
+                "qty": 2,
+                "unit_price": 0,
+                "net_amount": 0
+            }
+        ],
+        "journal_lines": [],
+        "stock_moves": [],
+        "cost_layers": [],
+        "cost_consumptions": []
+    },
+    "expectations": {
+        "has_gl_lines": false,
+        "has_stock_moves": false,
+        "line_count": 12,
+        "gl_balanced": true,
+        "stock_qty_sum": 329
+    }
+}

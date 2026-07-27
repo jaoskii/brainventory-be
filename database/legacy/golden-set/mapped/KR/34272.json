@@ -1,0 +1,35 @@
+{
+    "id": "KR-34272",
+    "doc": "KR",
+    "trno": 34272,
+    "mapped": {
+        "document": {
+            "document_type_code": "KR",
+            "number": "KR0000000000449",
+            "doc_date": "2024-08-17",
+            "due_date": "1900-01-01",
+            "status": "posted",
+            "party_snapshot": {
+                "name": "PAGLAOM DRUGSTORE  (",
+                "address": "A & D Bldg. B. Rodriguez St., Capitol Site, Cebu City",
+                "shipto": ""
+            },
+            "remarks": "",
+            "legacy_trno": 34272,
+            "has_gl_lines": false,
+            "stock_direction": "none"
+        },
+        "document_lines": [],
+        "journal_lines": [],
+        "stock_moves": [],
+        "cost_layers": [],
+        "cost_consumptions": []
+    },
+    "expectations": {
+        "has_gl_lines": false,
+        "has_stock_moves": false,
+        "line_count": 0,
+        "gl_balanced": true,
+        "stock_qty_sum": 0
+    }
+}

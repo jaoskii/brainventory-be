@@ -1,0 +1,90 @@
+{
+    "id": "TR-15116",
+    "doc": "TR",
+    "trno": 15116,
+    "mapped": {
+        "document": {
+            "document_type_code": "TR",
+            "number": "TR0000000000234",
+            "doc_date": "2021-12-06",
+            "due_date": null,
+            "status": "posted",
+            "party_snapshot": {
+                "name": "STORE AREA",
+                "address": "",
+                "shipto": ""
+            },
+            "remarks": "New Arrival 12\/06\/21",
+            "legacy_trno": 15116,
+            "has_gl_lines": false,
+            "stock_direction": "none"
+        },
+        "document_lines": [
+            {
+                "line_no": 1,
+                "item_legacy_id": null,
+                "description": "Montemax Chewable 4mg Tab",
+                "uom_code": "Box",
+                "qty": 330,
+                "unit_price": 0,
+                "net_amount": 0
+            },
+            {
+                "line_no": 2,
+                "item_legacy_id": null,
+                "description": "Montemax 10mg FCTab",
+                "uom_code": "Box",
+                "qty": 240,
+                "unit_price": 0,
+                "net_amount": 0
+            },
+            {
+                "line_no": 3,
+                "item_legacy_id": null,
+                "description": "Montemax Chewable 5mg Tab",
+                "uom_code": "Box",
+                "qty": 330,
+                "unit_price": 0,
+                "net_amount": 0
+            },
+            {
+                "line_no": 4,
+                "item_legacy_id": null,
+                "description": "Flutiform 250mcg\/10mcg MDI 120D",
+                "uom_code": "Bot",
+                "qty": 3,
+                "unit_price": 0,
+                "net_amount": 0
+            },
+            {
+                "line_no": 5,
+                "item_legacy_id": null,
+                "description": "Flutiform 50mcg\/5mcg MDI 120D",
+                "uom_code": "Bot",
+                "qty": 3,
+                "unit_price": 0,
+                "net_amount": 0
+            },
+            {
+                "line_no": 6,
+                "item_legacy_id": null,
+                "description": "Flutiform 125mcg\/5mcg MDI 120D",
+                "uom_code": "Bot",
+                "qty": 3,
+                "unit_price": 0,
+                "net_amount": 0
+            }
+        ],
+        "journal_lines": [],
+        "stock_moves": [],
+        "cost_layers": [],
+        "cost_consumptions": []
+    },
+    "expectations": {
+        "has_gl_lines": false,
+        "has_stock_moves": false,
+        "line_count": 6,
+        "gl_balanced": true,
+        "stock_qty_sum": 909
+    }
+}

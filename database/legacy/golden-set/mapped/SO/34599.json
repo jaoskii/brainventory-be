@@ -1,0 +1,72 @@
+{
+    "id": "SO-34599",
+    "doc": "SO",
+    "trno": 34599,
+    "mapped": {
+        "document": {
+            "document_type_code": "SO",
+            "number": "SO0000000032315",
+            "doc_date": "2024-09-02",
+            "due_date": null,
+            "status": "posted",
+            "party_snapshot": {
+                "name": "MARY ANN ERAN MURILLO  ",
+                "address": "Guadalupe, Cebu City",
+                "shipto": ""
+            },
+            "remarks": "",
+            "legacy_trno": 34599,
+            "has_gl_lines": false,
+            "stock_direction": "none"
+        },
+        "document_lines": [
+            {
+                "line_no": 1,
+                "item_legacy_id": null,
+                "description": "Flanax Forte 550mg Tab ",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 21.736
+            },
+            {
+                "line_no": 2,
+                "item_legacy_id": null,
+                "description": "Lomotil 2mg Tab ",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 11.112
+            },
+            {
+                "line_no": 3,
+                "item_legacy_id": null,
+                "description": "Tempra Forte 250mg\/5ml (Orange) Syr 60ml ",
+                "uom_code": "Bot",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 147.096
+            },
+            {
+                "line_no": 4,
+                "item_legacy_id": null,
+                "description": "Ketobest 600mg Tab (E)",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 21
+            }
+        ],
+        "journal_lines": [],
+        "stock_moves": [],
+        "cost_layers": [],
+        "cost_consumptions": []
+    },
+    "expectations": {
+        "has_gl_lines": false,
+        "has_stock_moves": false,
+        "line_count": 4,
+        "gl_balanced": true,
+        "stock_qty_sum": 0
+    }
+}

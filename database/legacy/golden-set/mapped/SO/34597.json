@@ -1,0 +1,99 @@
+{
+    "id": "SO-34597",
+    "doc": "SO",
+    "trno": 34597,
+    "mapped": {
+        "document": {
+            "document_type_code": "SO",
+            "number": "SO0000000032313",
+            "doc_date": "2024-09-02",
+            "due_date": null,
+            "status": "posted",
+            "party_snapshot": {
+                "name": "CHILDREN`S SHELTER OF CEBU, INC.  (",
+                "address": "178-D Sun Valley Road, V. Rama St., Cebu City",
+                "shipto": ""
+            },
+            "remarks": "",
+            "legacy_trno": 34597,
+            "has_gl_lines": false,
+            "stock_direction": "none"
+        },
+        "document_lines": [
+            {
+                "line_no": 2,
+                "item_legacy_id": null,
+                "description": "Dove Cream Sensitive Bar Soap 90g",
+                "uom_code": "Bar",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 80.12
+            },
+            {
+                "line_no": 3,
+                "item_legacy_id": null,
+                "description": "Off Overtime Lotion 100ml",
+                "uom_code": "Bot",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 221.52
+            },
+            {
+                "line_no": 4,
+                "item_legacy_id": null,
+                "description": "Efficascent Oil Regular 235ml",
+                "uom_code": "Bot",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 196.352
+            },
+            {
+                "line_no": 5,
+                "item_legacy_id": null,
+                "description": "Itorvaz 20mg FCTab (E)",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 14.28
+            },
+            {
+                "line_no": 6,
+                "item_legacy_id": null,
+                "description": "Maalox Plus Chewable Tab w",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 15.72
+            },
+            {
+                "line_no": 7,
+                "item_legacy_id": null,
+                "description": "UB Digital Oral Thermometer 60 Sec w",
+                "uom_code": "Pc",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 80
+            },
+            {
+                "line_no": 8,
+                "item_legacy_id": null,
+                "description": "IPI Sulfur Soap w\/ Moisturizer 135g",
+                "uom_code": "Bar",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 50
+            }
+        ],
+        "journal_lines": [],
+        "stock_moves": [],
+        "cost_layers": [],
+        "cost_consumptions": []
+    },
+    "expectations": {
+        "has_gl_lines": false,
+        "has_stock_moves": false,
+        "line_count": 7,
+        "gl_balanced": true,
+        "stock_qty_sum": 0
+    }
+}

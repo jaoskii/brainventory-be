@@ -1,0 +1,433 @@
+{
+    "id": "RR-472913",
+    "doc": "RR",
+    "trno": 472913,
+    "mapped": {
+        "document": {
+            "document_type_code": "RR",
+            "number": "RR0000000020441",
+            "doc_date": "2024-08-28",
+            "due_date": "2024-09-27",
+            "status": "posted",
+            "party_legacy_id": 8345,
+            "party_snapshot": {
+                "name": "BEROVAN MARKETING, INC.",
+                "address": "16 EMILIO OSMENA ST.,CEBU CITY ",
+                "shipto": ""
+            },
+            "warehouse_legacy_id": 8803,
+            "currency_code": "PHP",
+            "fx_rate": 1,
+            "vat_type": "VATABLE",
+            "remarks": "",
+            "refs": {
+                "ourref": "",
+                "yourref": "7000413776",
+                "waybill": ""
+            },
+            "legacy_trno": 472913
+        },
+        "document_lines": [
+            {
+                "line_no": 1,
+                "item_legacy_id": 892,
+                "description": "BMI NGT Fr 16 w",
+                "uom_code": "Pc",
+                "qty": 40,
+                "unit_price": 6.830357,
+                "net_amount": 0,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": "2029-03-01",
+                "source_legacy": {
+                    "refx": 0,
+                    "linex": 0
+                }
+            },
+            {
+                "line_no": 2,
+                "item_legacy_id": 2212,
+                "description": "Folding Commode Chair FS896",
+                "uom_code": "Unit",
+                "qty": 2,
+                "unit_price": 2209.821429,
+                "net_amount": 0,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": "2090-01-01",
+                "source_legacy": {
+                    "refx": 0,
+                    "linex": 0
+                }
+            },
+            {
+                "line_no": 3,
+                "item_legacy_id": 6307,
+                "description": "Gauze Bandage 3`x10yds ",
+                "uom_code": "Roll",
+                "qty": 120,
+                "unit_price": 15.267857,
+                "net_amount": 0,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": "2090-01-01",
+                "source_legacy": {
+                    "refx": 0,
+                    "linex": 0
+                }
+            },
+            {
+                "line_no": 4,
+                "item_legacy_id": 2825,
+                "description": "Hot Water Bag 1000ml",
+                "uom_code": "Bag",
+                "qty": 30,
+                "unit_price": 54.642857,
+                "net_amount": 0,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": "2090-01-01",
+                "source_legacy": {
+                    "refx": 0,
+                    "linex": 0
+                }
+            },
+            {
+                "line_no": 5,
+                "item_legacy_id": 3132,
+                "description": "Jiani Varicose Stocking Knee High - Medium w",
+                "uom_code": "Pair",
+                "qty": 2,
+                "unit_price": 538.392857,
+                "net_amount": 0,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": "2090-01-01",
+                "source_legacy": {
+                    "refx": 0,
+                    "linex": 0
+                }
+            },
+            {
+                "line_no": 6,
+                "item_legacy_id": 6188,
+                "description": "Tourniquet Latex Flat",
+                "uom_code": "Pc",
+                "qty": 50,
+                "unit_price": 5.625,
+                "net_amount": 0,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": "2090-01-01",
+                "source_legacy": {
+                    "refx": 0,
+                    "linex": 0
+                }
+            },
+            {
+                "line_no": 7,
+                "item_legacy_id": 3606,
+                "description": "Mask-N95",
+                "uom_code": "Pc",
+                "qty": 20,
+                "unit_price": 55.446429,
+                "net_amount": 0,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": "2026-09-01",
+                "source_legacy": {
+                    "refx": 0,
+                    "linex": 0
+                }
+            },
+            {
+                "line_no": 8,
+                "item_legacy_id": 3606,
+                "description": "Mask-N95",
+                "uom_code": "Pc",
+                "qty": 40,
+                "unit_price": 55.446429,
+                "net_amount": 0,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": "2026-11-01",
+                "source_legacy": {
+                    "refx": 0,
+                    "linex": 0
+                }
+            }
+        ],
+        "journal_lines": [
+            {
+                "line_no": 1,
+                "account_legacy_id": 4899,
+                "account_name": "Merchandise Inventory",
+                "party_legacy_id": 8803,
+                "debit": 14391,
+                "credit": 0,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": ""
+            },
+            {
+                "line_no": 2,
+                "account_legacy_id": 4940,
+                "account_name": "Purchases - Cost Of Goods",
+                "party_legacy_id": 8803,
+                "debit": 0,
+                "credit": 14391,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": ""
+            },
+            {
+                "line_no": 3,
+                "account_legacy_id": 4939,
+                "account_name": "Purchases",
+                "party_legacy_id": 8803,
+                "debit": 12849.11,
+                "credit": 0,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": ""
+            },
+            {
+                "line_no": 4,
+                "account_legacy_id": 4900,
+                "account_name": "Input Value Added Tax",
+                "party_legacy_id": 8345,
+                "debit": 1541.89,
+                "credit": 0,
+                "base_debit": 1541.89,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": ""
+            },
+            {
+                "line_no": 5,
+                "account_legacy_id": 4915,
+                "account_name": "A\/P - Trade",
+                "party_legacy_id": 8345,
+                "debit": 0,
+                "credit": 14391,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": "7000413776"
+            }
+        ],
+        "stock_moves": [
+            {
+                "line_no": 1,
+                "item_legacy_id": 892,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "qty_in": 40,
+                "qty_out": 0,
+                "unit_cost": 8.5,
+                "expiry_date": "2029-03-01",
+                "transfer_incomplete": false
+            },
+            {
+                "line_no": 2,
+                "item_legacy_id": 2212,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "qty_in": 2,
+                "qty_out": 0,
+                "unit_cost": 2750,
+                "expiry_date": "2090-01-01",
+                "transfer_incomplete": false
+            },
+            {
+                "line_no": 3,
+                "item_legacy_id": 6307,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "qty_in": 120,
+                "qty_out": 0,
+                "unit_cost": 19,
+                "expiry_date": "2090-01-01",
+                "transfer_incomplete": false
+            },
+            {
+                "line_no": 4,
+                "item_legacy_id": 2825,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "qty_in": 30,
+                "qty_out": 0,
+                "unit_cost": 68,
+                "expiry_date": "2090-01-01",
+                "transfer_incomplete": false
+            },
+            {
+                "line_no": 5,
+                "item_legacy_id": 3132,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "qty_in": 2,
+                "qty_out": 0,
+                "unit_cost": 670,
+                "expiry_date": "2090-01-01",
+                "transfer_incomplete": false
+            },
+            {
+                "line_no": 6,
+                "item_legacy_id": 6188,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "qty_in": 50,
+                "qty_out": 0,
+                "unit_cost": 7,
+                "expiry_date": "2090-01-01",
+                "transfer_incomplete": false
+            },
+            {
+                "line_no": 7,
+                "item_legacy_id": 3606,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "qty_in": 20,
+                "qty_out": 0,
+                "unit_cost": 69,
+                "expiry_date": "2026-09-01",
+                "transfer_incomplete": false
+            },
+            {
+                "line_no": 8,
+                "item_legacy_id": 3606,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "qty_in": 40,
+                "qty_out": 0,
+                "unit_cost": 69,
+                "expiry_date": "2026-11-01",
+                "transfer_incomplete": false
+            }
+        ],
+        "cost_layers": [
+            {
+                "legacy_trno": 472913,
+                "legacy_line": 1,
+                "item_legacy_id": 892,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": "2029-03-01",
+                "uom_code": "Pc",
+                "qty_original": 40,
+                "qty_remaining": 40,
+                "unit_cost": 6.830357,
+                "acquired_at": "2024-08-28 00:00:00"
+            },
+            {
+                "legacy_trno": 472913,
+                "legacy_line": 2,
+                "item_legacy_id": 2212,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": "2090-01-01",
+                "uom_code": "Unit",
+                "qty_original": 2,
+                "qty_remaining": 2,
+                "unit_cost": 2209.821429,
+                "acquired_at": "2024-08-28 00:00:00"
+            },
+            {
+                "legacy_trno": 472913,
+                "legacy_line": 3,
+                "item_legacy_id": 6307,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": "2090-01-01",
+                "uom_code": "Roll",
+                "qty_original": 120,
+                "qty_remaining": 120,
+                "unit_cost": 15.267857,
+                "acquired_at": "2024-08-28 00:00:00"
+            },
+            {
+                "legacy_trno": 472913,
+                "legacy_line": 4,
+                "item_legacy_id": 2825,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": "2090-01-01",
+                "uom_code": "Bag",
+                "qty_original": 30,
+                "qty_remaining": 30,
+                "unit_cost": 54.642857,
+                "acquired_at": "2024-08-28 00:00:00"
+            },
+            {
+                "legacy_trno": 472913,
+                "legacy_line": 5,
+                "item_legacy_id": 3132,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": "2090-01-01",
+                "uom_code": "Pair",
+                "qty_original": 2,
+                "qty_remaining": 2,
+                "unit_cost": 538.392857,
+                "acquired_at": "2024-08-28 00:00:00"
+            },
+            {
+                "legacy_trno": 472913,
+                "legacy_line": 6,
+                "item_legacy_id": 6188,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": "2090-01-01",
+                "uom_code": "Pc",
+                "qty_original": 50,
+                "qty_remaining": 50,
+                "unit_cost": 5.625,
+                "acquired_at": "2024-08-28 00:00:00"
+            },
+            {
+                "legacy_trno": 472913,
+                "legacy_line": 7,
+                "item_legacy_id": 3606,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": "2026-09-01",
+                "uom_code": "Pc",
+                "qty_original": 20,
+                "qty_remaining": 20,
+                "unit_cost": 55.446429,
+                "acquired_at": "2024-08-28 00:00:00"
+            },
+            {
+                "legacy_trno": 472913,
+                "legacy_line": 8,
+                "item_legacy_id": 3606,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": "2026-11-01",
+                "uom_code": "Pc",
+                "qty_original": 40,
+                "qty_remaining": 40,
+                "unit_cost": 55.446429,
+                "acquired_at": "2024-08-28 00:00:00"
+            }
+        ],
+        "cost_consumptions": [],
+        "consumed_layers_snapshot": []
+    },
+    "expectations": {
+        "has_gl_lines": true,
+        "has_stock_moves": true,
+        "line_count": 8,
+        "gl_line_count": 5,
+        "costing_row_count": 0,
+        "gl_debit_sum": 28782,
+        "gl_credit_sum": 28782,
+        "gl_balanced": true,
+        "stock_qty_sum": 304,
+        "costing_qty_sum": 0
+    }
+}

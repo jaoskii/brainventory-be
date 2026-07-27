@@ -1,0 +1,117 @@
+{
+    "id": "SO-34600",
+    "doc": "SO",
+    "trno": 34600,
+    "mapped": {
+        "document": {
+            "document_type_code": "SO",
+            "number": "SO0000000032316",
+            "doc_date": "2024-09-02",
+            "due_date": null,
+            "status": "posted",
+            "party_snapshot": {
+                "name": "ROSAROSO  ",
+                "address": "39 . R. Palma Street, Cebu City",
+                "shipto": ""
+            },
+            "remarks": "",
+            "legacy_trno": 34600,
+            "has_gl_lines": false,
+            "stock_direction": "none"
+        },
+        "document_lines": [
+            {
+                "line_no": 1,
+                "item_legacy_id": null,
+                "description": "Diamicron MR 60mg Tab (E) w",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 31.542
+            },
+            {
+                "line_no": 2,
+                "item_legacy_id": null,
+                "description": "Jardiance Duo 12.5mg\/500mg Tab @ (E)",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 34.8768
+            },
+            {
+                "line_no": 3,
+                "item_legacy_id": null,
+                "description": "Janumet 50mg\/500mg Tab @ ^ 14 (E)",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 27.993
+            },
+            {
+                "line_no": 4,
+                "item_legacy_id": null,
+                "description": "Vaneular Tab w",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 21.8
+            },
+            {
+                "line_no": 5,
+                "item_legacy_id": null,
+                "description": "Roswin 10mg FCTab (E) w",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 41.706
+            },
+            {
+                "line_no": 6,
+                "item_legacy_id": null,
+                "description": "Udcacid 300 300mg Tab w",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 59.52
+            },
+            {
+                "line_no": 7,
+                "item_legacy_id": null,
+                "description": "Tascit 10meq ERTab (100) (E) w",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 20.622
+            },
+            {
+                "line_no": 8,
+                "item_legacy_id": null,
+                "description": "Pediasure Plus Vanilla 1.8kg",
+                "uom_code": "Box",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 2839.64
+            },
+            {
+                "line_no": 9,
+                "item_legacy_id": null,
+                "description": "Fenoflex 160mg Cap (E) w",
+                "uom_code": "Cap",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 39.69
+            }
+        ],
+        "journal_lines": [],
+        "stock_moves": [],
+        "cost_layers": [],
+        "cost_consumptions": []
+    },
+    "expectations": {
+        "has_gl_lines": false,
+        "has_stock_moves": false,
+        "line_count": 9,
+        "gl_balanced": true,
+        "stock_qty_sum": 0
+    }
+}

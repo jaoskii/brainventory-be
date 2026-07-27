@@ -1,0 +1,141 @@
+{
+    "id": "RR-473998",
+    "doc": "RR",
+    "trno": 473998,
+    "mapped": {
+        "document": {
+            "document_type_code": "RR",
+            "number": "RR0000000020504",
+            "doc_date": "2024-08-29",
+            "due_date": "2024-09-28",
+            "status": "posted",
+            "party_legacy_id": 8288,
+            "party_snapshot": {
+                "name": "ZUELLIG PHARMA CORP.",
+                "address": "DR.F.E. ZUELLIG AVE. MANDAUE CITY, CEBU",
+                "shipto": ""
+            },
+            "warehouse_legacy_id": 8802,
+            "currency_code": "PHP",
+            "fx_rate": 1,
+            "vat_type": "NON-VATABLE",
+            "remarks": "",
+            "refs": {
+                "ourref": "",
+                "yourref": "1513175872",
+                "waybill": ""
+            },
+            "legacy_trno": 473998
+        },
+        "document_lines": [
+            {
+                "line_no": 1,
+                "item_legacy_id": 4024,
+                "description": "Nebilet 5mg Tab (E) w",
+                "uom_code": "Box",
+                "qty": 3000,
+                "unit_price": 17.095,
+                "net_amount": 0,
+                "warehouse_legacy_id": 8802,
+                "location_code": "",
+                "expiry_date": "2026-10-01",
+                "source_legacy": {
+                    "refx": 0,
+                    "linex": 0
+                }
+            }
+        ],
+        "journal_lines": [
+            {
+                "line_no": 1,
+                "account_legacy_id": 4899,
+                "account_name": "Merchandise Inventory",
+                "party_legacy_id": 8802,
+                "debit": 51285,
+                "credit": 0,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": ""
+            },
+            {
+                "line_no": 2,
+                "account_legacy_id": 4940,
+                "account_name": "Purchases - Cost Of Goods",
+                "party_legacy_id": 8802,
+                "debit": 0,
+                "credit": 51285,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": ""
+            },
+            {
+                "line_no": 3,
+                "account_legacy_id": 4939,
+                "account_name": "Purchases",
+                "party_legacy_id": 8802,
+                "debit": 51285,
+                "credit": 0,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": ""
+            },
+            {
+                "line_no": 4,
+                "account_legacy_id": 4915,
+                "account_name": "A\/P - Trade",
+                "party_legacy_id": 8288,
+                "debit": 0,
+                "credit": 51285,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": "1513175872"
+            }
+        ],
+        "stock_moves": [
+            {
+                "line_no": 1,
+                "item_legacy_id": 4024,
+                "warehouse_legacy_id": 8802,
+                "location_code": "",
+                "qty_in": 3000,
+                "qty_out": 0,
+                "unit_cost": 512.85,
+                "expiry_date": "2026-10-01",
+                "transfer_incomplete": false
+            }
+        ],
+        "cost_layers": [
+            {
+                "legacy_trno": 473998,
+                "legacy_line": 1,
+                "item_legacy_id": 4024,
+                "warehouse_legacy_id": 8802,
+                "location_code": "",
+                "expiry_date": "2026-10-01",
+                "uom_code": "Box",
+                "qty_original": 3000,
+                "qty_remaining": 3000,
+                "unit_cost": 17.095,
+                "acquired_at": "2024-08-29 00:00:00"
+            }
+        ],
+        "cost_consumptions": [],
+        "consumed_layers_snapshot": []
+    },
+    "expectations": {
+        "has_gl_lines": true,
+        "has_stock_moves": true,
+        "line_count": 1,
+        "gl_line_count": 4,
+        "costing_row_count": 0,
+        "gl_debit_sum": 102570,
+        "gl_credit_sum": 102570,
+        "gl_balanced": true,
+        "stock_qty_sum": 3000,
+        "costing_qty_sum": 0
+    }
+}

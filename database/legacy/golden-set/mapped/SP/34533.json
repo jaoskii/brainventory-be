@@ -1,0 +1,108 @@
+{
+    "id": "SP-34533",
+    "doc": "SP",
+    "trno": 34533,
+    "mapped": {
+        "document": {
+            "document_type_code": "SP",
+            "number": "SP0000000001205",
+            "doc_date": "2024-08-30",
+            "due_date": "1900-01-01",
+            "status": "posted",
+            "party_snapshot": {
+                "name": "*",
+                "address": "",
+                "shipto": ""
+            },
+            "remarks": "",
+            "legacy_trno": 34533,
+            "has_gl_lines": false,
+            "stock_direction": "none"
+        },
+        "document_lines": [
+            {
+                "line_no": 1,
+                "item_legacy_id": null,
+                "description": "Off Overtime Lotion 6ml",
+                "uom_code": "Scht",
+                "qty": 1,
+                "unit_price": 8.6,
+                "net_amount": 0
+            },
+            {
+                "line_no": 2,
+                "item_legacy_id": null,
+                "description": "Off For Kids Lotion 6ml",
+                "uom_code": "Scht",
+                "qty": 1,
+                "unit_price": 8.6,
+                "net_amount": 0
+            },
+            {
+                "line_no": 3,
+                "item_legacy_id": null,
+                "description": "Off For Baby Lotion 6ml",
+                "uom_code": "Scht",
+                "qty": 1,
+                "unit_price": 8.6,
+                "net_amount": 0
+            },
+            {
+                "line_no": 4,
+                "item_legacy_id": null,
+                "description": "Soliqua Solostar 100IU\/ml+50mcg\/ml (E)",
+                "uom_code": "Box",
+                "qty": 3,
+                "unit_price": 1474.666667,
+                "net_amount": 0
+            },
+            {
+                "line_no": 5,
+                "item_legacy_id": null,
+                "description": "Thymoglobuline 5mg\/ml PFSINF Vial 10ml w",
+                "uom_code": "Vial",
+                "qty": 1,
+                "unit_price": 13108.61,
+                "net_amount": 0
+            },
+            {
+                "line_no": 6,
+                "item_legacy_id": null,
+                "description": "Nutram 37.5mg\/325mg FCTab w",
+                "uom_code": "Box",
+                "qty": 30,
+                "unit_price": 35.056667,
+                "net_amount": 0
+            },
+            {
+                "line_no": 7,
+                "item_legacy_id": null,
+                "description": "Vigocid 4g\/500mg Vial w",
+                "uom_code": "Vial",
+                "qty": 1,
+                "unit_price": 1122.24,
+                "net_amount": 0
+            },
+            {
+                "line_no": 8,
+                "item_legacy_id": null,
+                "description": "Betadine Sol`n 1Gallon",
+                "uom_code": "Gal",
+                "qty": 1,
+                "unit_price": 3270.27,
+                "net_amount": 0
+            }
+        ],
+        "journal_lines": [],
+        "stock_moves": [],
+        "cost_layers": [],
+        "cost_consumptions": []
+    },
+    "expectations": {
+        "has_gl_lines": false,
+        "has_stock_moves": false,
+        "line_count": 8,
+        "gl_balanced": true,
+        "stock_qty_sum": 39
+    }
+}

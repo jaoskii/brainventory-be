@@ -1,0 +1,193 @@
+{
+    "id": "RR-473616",
+    "doc": "RR",
+    "trno": 473616,
+    "mapped": {
+        "document": {
+            "document_type_code": "RR",
+            "number": "RR0000000020485",
+            "doc_date": "2024-08-30",
+            "due_date": "2024-11-28",
+            "status": "posted",
+            "party_legacy_id": 8736,
+            "party_snapshot": {
+                "name": "A-Z MARKET ENTERPRISE DEV. INC",
+                "address": "37A KALINANGAN ST.,CANIOGAN, PASIG CITY",
+                "shipto": ""
+            },
+            "warehouse_legacy_id": 8802,
+            "currency_code": "PHP",
+            "fx_rate": 1,
+            "vat_type": "VATABLE",
+            "remarks": "",
+            "refs": {
+                "ourref": "",
+                "yourref": "24046",
+                "waybill": ""
+            },
+            "legacy_trno": 473616
+        },
+        "document_lines": [
+            {
+                "line_no": 1,
+                "item_legacy_id": 2100,
+                "description": "Febsan 40 40mg FCTab",
+                "uom_code": "Box",
+                "qty": 1000,
+                "unit_price": 14.375,
+                "net_amount": 0,
+                "warehouse_legacy_id": 8802,
+                "location_code": "",
+                "expiry_date": "2025-11-01",
+                "source_legacy": {
+                    "refx": 0,
+                    "linex": 0
+                }
+            },
+            {
+                "line_no": 2,
+                "item_legacy_id": 2100,
+                "description": "Febsan 40 40mg FCTab",
+                "uom_code": "Box",
+                "qty": 100,
+                "unit_price": 0,
+                "net_amount": 0,
+                "warehouse_legacy_id": 8802,
+                "location_code": "",
+                "expiry_date": "2025-11-01",
+                "source_legacy": {
+                    "refx": 0,
+                    "linex": 0
+                }
+            }
+        ],
+        "journal_lines": [
+            {
+                "line_no": 1,
+                "account_legacy_id": 4899,
+                "account_name": "Merchandise Inventory",
+                "party_legacy_id": 8802,
+                "debit": 16100,
+                "credit": 0,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": ""
+            },
+            {
+                "line_no": 2,
+                "account_legacy_id": 4940,
+                "account_name": "Purchases - Cost Of Goods",
+                "party_legacy_id": 8802,
+                "debit": 0,
+                "credit": 16100,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": ""
+            },
+            {
+                "line_no": 3,
+                "account_legacy_id": 4939,
+                "account_name": "Purchases",
+                "party_legacy_id": 8802,
+                "debit": 14375,
+                "credit": 0,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": ""
+            },
+            {
+                "line_no": 4,
+                "account_legacy_id": 4900,
+                "account_name": "Input Value Added Tax",
+                "party_legacy_id": 8736,
+                "debit": 1725,
+                "credit": 0,
+                "base_debit": 1725,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": ""
+            },
+            {
+                "line_no": 5,
+                "account_legacy_id": 4915,
+                "account_name": "A\/P - Trade",
+                "party_legacy_id": 8736,
+                "debit": 0,
+                "credit": 16100,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": "24046"
+            }
+        ],
+        "stock_moves": [
+            {
+                "line_no": 1,
+                "item_legacy_id": 2100,
+                "warehouse_legacy_id": 8802,
+                "location_code": "",
+                "qty_in": 1000,
+                "qty_out": 0,
+                "unit_cost": 230,
+                "expiry_date": "2025-11-01",
+                "transfer_incomplete": false
+            },
+            {
+                "line_no": 2,
+                "item_legacy_id": 2100,
+                "warehouse_legacy_id": 8802,
+                "location_code": "",
+                "qty_in": 100,
+                "qty_out": 0,
+                "unit_cost": 0,
+                "expiry_date": "2025-11-01",
+                "transfer_incomplete": false
+            }
+        ],
+        "cost_layers": [
+            {
+                "legacy_trno": 473616,
+                "legacy_line": 1,
+                "item_legacy_id": 2100,
+                "warehouse_legacy_id": 8802,
+                "location_code": "",
+                "expiry_date": "2025-11-01",
+                "uom_code": "Box",
+                "qty_original": 1000,
+                "qty_remaining": 1000,
+                "unit_cost": 14.375,
+                "acquired_at": "2024-08-30 00:00:00"
+            },
+            {
+                "legacy_trno": 473616,
+                "legacy_line": 2,
+                "item_legacy_id": 2100,
+                "warehouse_legacy_id": 8802,
+                "location_code": "",
+                "expiry_date": "2025-11-01",
+                "uom_code": "Box",
+                "qty_original": 100,
+                "qty_remaining": 100,
+                "unit_cost": 0,
+                "acquired_at": "2024-08-30 00:00:00"
+            }
+        ],
+        "cost_consumptions": [],
+        "consumed_layers_snapshot": []
+    },
+    "expectations": {
+        "has_gl_lines": true,
+        "has_stock_moves": true,
+        "line_count": 2,
+        "gl_line_count": 5,
+        "costing_row_count": 0,
+        "gl_debit_sum": 32200,
+        "gl_credit_sum": 32200,
+        "gl_balanced": true,
+        "stock_qty_sum": 1100,
+        "costing_qty_sum": 0
+    }
+}

@@ -1,0 +1,63 @@
+{
+    "id": "SO-34587",
+    "doc": "SO",
+    "trno": 34587,
+    "mapped": {
+        "document": {
+            "document_type_code": "SO",
+            "number": "SO0000000032304",
+            "doc_date": "2024-09-02",
+            "due_date": null,
+            "status": "posted",
+            "party_snapshot": {
+                "name": "SANJO MEDIPHARMA PHILS.  ",
+                "address": "301 Dayangs`s Bldg., B. Rodriguez St., Capitol Site, Cebu City",
+                "shipto": ""
+            },
+            "remarks": "",
+            "legacy_trno": 34587,
+            "has_gl_lines": false,
+            "stock_direction": "none"
+        },
+        "document_lines": [
+            {
+                "line_no": 1,
+                "item_legacy_id": null,
+                "description": "One Touch Select Strips 25`s",
+                "uom_code": "Box",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 850
+            },
+            {
+                "line_no": 2,
+                "item_legacy_id": null,
+                "description": "Normagut Probiotic Cap w",
+                "uom_code": "Cap",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 33.28
+            },
+            {
+                "line_no": 3,
+                "item_legacy_id": null,
+                "description": "Advil 200mg Softgel Cap",
+                "uom_code": "Cap",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 8.6
+            }
+        ],
+        "journal_lines": [],
+        "stock_moves": [],
+        "cost_layers": [],
+        "cost_consumptions": []
+    },
+    "expectations": {
+        "has_gl_lines": false,
+        "has_stock_moves": false,
+        "line_count": 3,
+        "gl_balanced": true,
+        "stock_qty_sum": 0
+    }
+}

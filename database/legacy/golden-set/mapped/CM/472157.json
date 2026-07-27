@@ -1,0 +1,181 @@
+{
+    "id": "CM-472157",
+    "doc": "CM",
+    "trno": 472157,
+    "mapped": {
+        "document": {
+            "document_type_code": "CM",
+            "number": "CM0000000001142",
+            "doc_date": "2024-08-27",
+            "due_date": "1900-01-01",
+            "status": "posted",
+            "party_legacy_id": 12276,
+            "party_snapshot": {
+                "name": "CAMILLE THERESE PHARMACY  @",
+                "address": "Sogod, Cebu\r\n",
+                "shipto": ""
+            },
+            "warehouse_legacy_id": 8803,
+            "currency_code": "PHP",
+            "fx_rate": 1,
+            "vat_type": "",
+            "remarks": "",
+            "refs": {
+                "ourref": "",
+                "yourref": "",
+                "waybill": ""
+            },
+            "legacy_trno": 472157
+        },
+        "document_lines": [
+            {
+                "line_no": 1,
+                "item_legacy_id": 3420,
+                "description": "Lilac 3.35g\/ml Syr 120ml w",
+                "uom_code": "Bot",
+                "qty": 1,
+                "unit_price": 240.848214,
+                "net_amount": 312,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": "2025-04-01",
+                "source_legacy": {
+                    "refx": 360093,
+                    "linex": 2
+                }
+            },
+            {
+                "line_no": 2,
+                "item_legacy_id": 4919,
+                "description": "Propan Syr 60ml w",
+                "uom_code": "Bot",
+                "qty": 1,
+                "unit_price": 217.053571,
+                "net_amount": 271.72,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": "2025-03-01",
+                "source_legacy": {
+                    "refx": 376234,
+                    "linex": 4
+                }
+            }
+        ],
+        "journal_lines": [
+            {
+                "line_no": 1,
+                "account_legacy_id": 4899,
+                "account_name": "Merchandise Inventory",
+                "party_legacy_id": 8803,
+                "debit": 457.9,
+                "credit": 0,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": ""
+            },
+            {
+                "line_no": 2,
+                "account_legacy_id": 4940,
+                "account_name": "Purchases - Cost Of Goods",
+                "party_legacy_id": 8803,
+                "debit": 0,
+                "credit": 457.9,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": ""
+            },
+            {
+                "line_no": 3,
+                "account_legacy_id": 4934,
+                "account_name": "Sales Return",
+                "party_legacy_id": 12276,
+                "debit": 583.72,
+                "credit": 0,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": ""
+            },
+            {
+                "line_no": 4,
+                "account_legacy_id": 4887,
+                "account_name": "A\/R - Trade",
+                "party_legacy_id": 12276,
+                "debit": 0,
+                "credit": 583.72,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": ""
+            }
+        ],
+        "stock_moves": [
+            {
+                "line_no": 1,
+                "item_legacy_id": 3420,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "qty_in": 1,
+                "qty_out": 0,
+                "unit_cost": 0,
+                "expiry_date": "2025-04-01",
+                "transfer_incomplete": false
+            },
+            {
+                "line_no": 2,
+                "item_legacy_id": 4919,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "qty_in": 1,
+                "qty_out": 0,
+                "unit_cost": 0,
+                "expiry_date": "2025-03-01",
+                "transfer_incomplete": false
+            }
+        ],
+        "cost_layers": [
+            {
+                "legacy_trno": 472157,
+                "legacy_line": 1,
+                "item_legacy_id": 3420,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": "2025-04-01",
+                "uom_code": "Bot",
+                "qty_original": 1,
+                "qty_remaining": 0,
+                "unit_cost": 240.848214,
+                "acquired_at": "2024-08-27 00:00:00"
+            },
+            {
+                "legacy_trno": 472157,
+                "legacy_line": 2,
+                "item_legacy_id": 4919,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": "2025-03-01",
+                "uom_code": "Bot",
+                "qty_original": 1,
+                "qty_remaining": 0,
+                "unit_cost": 217.053571,
+                "acquired_at": "2024-08-27 00:00:00"
+            }
+        ],
+        "cost_consumptions": [],
+        "consumed_layers_snapshot": []
+    },
+    "expectations": {
+        "has_gl_lines": true,
+        "has_stock_moves": true,
+        "line_count": 2,
+        "gl_line_count": 4,
+        "costing_row_count": 0,
+        "gl_debit_sum": 1041.62,
+        "gl_credit_sum": 1041.62,
+        "gl_balanced": true,
+        "stock_qty_sum": 2,
+        "costing_qty_sum": 0
+    }
+}

@@ -1,0 +1,192 @@
+{
+    "id": "AJ-472080",
+    "doc": "AJ",
+    "trno": 472080,
+    "mapped": {
+        "document": {
+            "document_type_code": "AJ",
+            "number": "AJ0000000002543",
+            "doc_date": "2024-08-27",
+            "due_date": "1900-01-01",
+            "status": "posted",
+            "party_legacy_id": 18218,
+            "party_snapshot": {
+                "name": "BO STORAGE",
+                "address": "For Pending Returns Use Only. Not an Actual Area. Not for Sales Use",
+                "shipto": ""
+            },
+            "warehouse_legacy_id": 18214,
+            "currency_code": "PHP",
+            "fx_rate": 1,
+            "vat_type": "",
+            "remarks": "",
+            "refs": {
+                "ourref": "",
+                "yourref": "",
+                "waybill": ""
+            },
+            "legacy_trno": 472080
+        },
+        "document_lines": [
+            {
+                "line_no": 1,
+                "item_legacy_id": 1154,
+                "description": "Celsus Ciprofloxacin Otic Drops 7.5ml",
+                "uom_code": "Bot",
+                "qty": 0,
+                "unit_price": 149.285714,
+                "net_amount": 0,
+                "warehouse_legacy_id": 18218,
+                "location_code": "",
+                "expiry_date": "2024-03-01",
+                "source_legacy": {
+                    "refx": 0,
+                    "linex": 0
+                }
+            },
+            {
+                "line_no": 2,
+                "item_legacy_id": 1158,
+                "description": "Celsus Polymyxin Neomycin Dexamethasone Opth Drops 5ml",
+                "uom_code": "Bot",
+                "qty": 0,
+                "unit_price": 149.285714,
+                "net_amount": 0,
+                "warehouse_legacy_id": 18218,
+                "location_code": "",
+                "expiry_date": "2024-09-01",
+                "source_legacy": {
+                    "refx": 0,
+                    "linex": 0
+                }
+            },
+            {
+                "line_no": 3,
+                "item_legacy_id": 1162,
+                "description": "Celsus Tobramycin Dexamethasone Opthalmic Drops 5ml",
+                "uom_code": "Bot",
+                "qty": 0,
+                "unit_price": 159.464286,
+                "net_amount": 0,
+                "warehouse_legacy_id": 18218,
+                "location_code": "",
+                "expiry_date": "2025-03-01",
+                "source_legacy": {
+                    "refx": 0,
+                    "linex": 0
+                }
+            }
+        ],
+        "journal_lines": [
+            {
+                "line_no": 1,
+                "account_legacy_id": 4926,
+                "account_name": "Capital Stock",
+                "party_legacy_id": 18218,
+                "debit": 0,
+                "credit": 0,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": ""
+            }
+        ],
+        "stock_moves": [
+            {
+                "line_no": 1,
+                "item_legacy_id": 1154,
+                "warehouse_legacy_id": 18218,
+                "location_code": "",
+                "qty_in": 0,
+                "qty_out": 0,
+                "unit_cost": 0,
+                "expiry_date": "2024-03-01",
+                "transfer_incomplete": false
+            },
+            {
+                "line_no": 2,
+                "item_legacy_id": 1158,
+                "warehouse_legacy_id": 18218,
+                "location_code": "",
+                "qty_in": 0,
+                "qty_out": 0,
+                "unit_cost": 0,
+                "expiry_date": "2024-09-01",
+                "transfer_incomplete": false
+            },
+            {
+                "line_no": 3,
+                "item_legacy_id": 1162,
+                "warehouse_legacy_id": 18218,
+                "location_code": "",
+                "qty_in": 0,
+                "qty_out": 0,
+                "unit_cost": 0,
+                "expiry_date": "2025-03-01",
+                "transfer_incomplete": false
+            }
+        ],
+        "cost_layers": [],
+        "cost_consumptions": [
+            {
+                "outbound_legacy_trno": 472080,
+                "outbound_line": 1,
+                "layer_legacy_trno": 359017,
+                "layer_legacy_line": 4,
+                "qty": 1,
+                "item_legacy_id": 1154,
+                "warehouse_legacy_id": 18218
+            },
+            {
+                "outbound_legacy_trno": 472080,
+                "outbound_line": 2,
+                "layer_legacy_trno": 455047,
+                "layer_legacy_line": 2,
+                "qty": 1,
+                "item_legacy_id": 1158,
+                "warehouse_legacy_id": 18218
+            },
+            {
+                "outbound_legacy_trno": 472080,
+                "outbound_line": 3,
+                "layer_legacy_trno": 359017,
+                "layer_legacy_line": 6,
+                "qty": 1,
+                "item_legacy_id": 1162,
+                "warehouse_legacy_id": 18218
+            }
+        ],
+        "consumed_layers_snapshot": [
+            {
+                "legacy_trno": 359017,
+                "legacy_line": 4,
+                "qty_remaining_at_extract": 0,
+                "unit_cost": 149.285714
+            },
+            {
+                "legacy_trno": 455047,
+                "legacy_line": 2,
+                "qty_remaining_at_extract": 0,
+                "unit_cost": 149.285714
+            },
+            {
+                "legacy_trno": 359017,
+                "legacy_line": 6,
+                "qty_remaining_at_extract": 1,
+                "unit_cost": 159.464286
+            }
+        ]
+    },
+    "expectations": {
+        "has_gl_lines": true,
+        "has_stock_moves": true,
+        "line_count": 3,
+        "gl_line_count": 1,
+        "costing_row_count": 3,
+        "gl_debit_sum": 0,
+        "gl_credit_sum": 0,
+        "gl_balanced": true,
+        "stock_qty_sum": 0,
+        "costing_qty_sum": 3
+    }
+}

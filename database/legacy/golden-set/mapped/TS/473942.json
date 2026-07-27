@@ -1,0 +1,934 @@
+{
+    "id": "TS-473942",
+    "doc": "TS",
+    "trno": 473942,
+    "mapped": {
+        "document": {
+            "document_type_code": "TS",
+            "number": "TS0000000005450",
+            "doc_date": "2024-09-02",
+            "due_date": null,
+            "status": "posted",
+            "party_legacy_id": 8803,
+            "party_snapshot": {
+                "name": "STORE AREA",
+                "address": "",
+                "shipto": ""
+            },
+            "warehouse_legacy_id": 8802,
+            "currency_code": "PHP",
+            "fx_rate": 1,
+            "vat_type": "",
+            "remarks": "",
+            "refs": {
+                "ourref": "",
+                "yourref": "",
+                "waybill": ""
+            },
+            "legacy_trno": 473942
+        },
+        "document_lines": [
+            {
+                "line_no": 1,
+                "item_legacy_id": 5114,
+                "description": "Reparil-N Gel 40g w #",
+                "uom_code": "Tube",
+                "qty": 0,
+                "unit_price": 265.178571,
+                "net_amount": 0,
+                "warehouse_legacy_id": 8802,
+                "location_code": "",
+                "expiry_date": "2026-03-01",
+                "source_legacy": {
+                    "refx": 0,
+                    "linex": 0
+                }
+            },
+            {
+                "line_no": 2,
+                "item_legacy_id": 1857,
+                "description": "Eltroxin 100mcg Tab w",
+                "uom_code": "Bot",
+                "qty": 0,
+                "unit_price": 8.084286,
+                "net_amount": 0,
+                "warehouse_legacy_id": 8802,
+                "location_code": "",
+                "expiry_date": "2025-11-01",
+                "source_legacy": {
+                    "refx": 0,
+                    "linex": 0
+                }
+            },
+            {
+                "line_no": 3,
+                "item_legacy_id": 1858,
+                "description": "Eltroxin 50mcg Tab w",
+                "uom_code": "Bot",
+                "qty": 0,
+                "unit_price": 4.476071,
+                "net_amount": 0,
+                "warehouse_legacy_id": 8802,
+                "location_code": "",
+                "expiry_date": "2026-02-01",
+                "source_legacy": {
+                    "refx": 0,
+                    "linex": 0
+                }
+            },
+            {
+                "line_no": 4,
+                "item_legacy_id": 8213,
+                "description": "Venocare 1000 900mg\/100mg Tab w",
+                "uom_code": "Box",
+                "qty": 0,
+                "unit_price": 66.517857,
+                "net_amount": 0,
+                "warehouse_legacy_id": 8802,
+                "location_code": "",
+                "expiry_date": "2025-08-01",
+                "source_legacy": {
+                    "refx": 0,
+                    "linex": 0
+                }
+            },
+            {
+                "line_no": 5,
+                "item_legacy_id": 8260,
+                "description": "Arilan 10mg Tab (E) w",
+                "uom_code": "Box",
+                "qty": 0,
+                "unit_price": 88,
+                "net_amount": 0,
+                "warehouse_legacy_id": 8802,
+                "location_code": "",
+                "expiry_date": "2025-08-01",
+                "source_legacy": {
+                    "refx": 0,
+                    "linex": 0
+                }
+            },
+            {
+                "line_no": 6,
+                "item_legacy_id": 8203,
+                "description": "Lupigliptin Plus 50mg\/500mg FCTab (E) w",
+                "uom_code": "Box",
+                "qty": 0,
+                "unit_price": 16.285714,
+                "net_amount": 0,
+                "warehouse_legacy_id": 8802,
+                "location_code": "",
+                "expiry_date": "2026-06-01",
+                "source_legacy": {
+                    "refx": 0,
+                    "linex": 0
+                }
+            },
+            {
+                "line_no": 7,
+                "item_legacy_id": 4941,
+                "description": "Provimin 200mg Tab w",
+                "uom_code": "Box",
+                "qty": 0,
+                "unit_price": 2.023058,
+                "net_amount": 0,
+                "warehouse_legacy_id": 8802,
+                "location_code": "",
+                "expiry_date": "2027-03-01",
+                "source_legacy": {
+                    "refx": 0,
+                    "linex": 0
+                }
+            },
+            {
+                "line_no": 8,
+                "item_legacy_id": 338,
+                "description": "Ansimar 100mg\/5ml Syr 100ml w",
+                "uom_code": "Bot",
+                "qty": 0,
+                "unit_price": 210,
+                "net_amount": 0,
+                "warehouse_legacy_id": 8802,
+                "location_code": "",
+                "expiry_date": "2029-02-01",
+                "source_legacy": {
+                    "refx": 0,
+                    "linex": 0
+                }
+            },
+            {
+                "line_no": 9,
+                "item_legacy_id": 1156,
+                "description": "Celsus Erythromycin Opthalmic Oint 3.5g",
+                "uom_code": "Tube",
+                "qty": 0,
+                "unit_price": 151.071429,
+                "net_amount": 0,
+                "warehouse_legacy_id": 8802,
+                "location_code": "",
+                "expiry_date": "2025-12-01",
+                "source_legacy": {
+                    "refx": 0,
+                    "linex": 0
+                }
+            },
+            {
+                "line_no": 10,
+                "item_legacy_id": 1156,
+                "description": "Celsus Erythromycin Opthalmic Oint 3.5g",
+                "uom_code": "Tube",
+                "qty": 0,
+                "unit_price": 151.071429,
+                "net_amount": 0,
+                "warehouse_legacy_id": 8802,
+                "location_code": "",
+                "expiry_date": "2026-02-01",
+                "source_legacy": {
+                    "refx": 0,
+                    "linex": 0
+                }
+            },
+            {
+                "line_no": 11,
+                "item_legacy_id": 5114,
+                "description": "Reparil-N Gel 40g w #",
+                "uom_code": "Tube",
+                "qty": 3,
+                "unit_price": 265.178571,
+                "net_amount": 0,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": "2026-03-01",
+                "source_legacy": {
+                    "refx": 0,
+                    "linex": 0
+                }
+            },
+            {
+                "line_no": 12,
+                "item_legacy_id": 1857,
+                "description": "Eltroxin 100mcg Tab w",
+                "uom_code": "Bot",
+                "qty": 500,
+                "unit_price": 8.084286,
+                "net_amount": 0,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": "2025-11-01",
+                "source_legacy": {
+                    "refx": 0,
+                    "linex": 0
+                }
+            },
+            {
+                "line_no": 13,
+                "item_legacy_id": 1858,
+                "description": "Eltroxin 50mcg Tab w",
+                "uom_code": "Bot",
+                "qty": 500,
+                "unit_price": 4.476071,
+                "net_amount": 0,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": "2026-02-01",
+                "source_legacy": {
+                    "refx": 0,
+                    "linex": 0
+                }
+            },
+            {
+                "line_no": 14,
+                "item_legacy_id": 8213,
+                "description": "Venocare 1000 900mg\/100mg Tab w",
+                "uom_code": "Box",
+                "qty": 90,
+                "unit_price": 66.517857,
+                "net_amount": 0,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": "2025-08-01",
+                "source_legacy": {
+                    "refx": 0,
+                    "linex": 0
+                }
+            },
+            {
+                "line_no": 15,
+                "item_legacy_id": 8260,
+                "description": "Arilan 10mg Tab (E) w",
+                "uom_code": "Box",
+                "qty": 90,
+                "unit_price": 88,
+                "net_amount": 0,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": "2025-08-01",
+                "source_legacy": {
+                    "refx": 0,
+                    "linex": 0
+                }
+            },
+            {
+                "line_no": 16,
+                "item_legacy_id": 8203,
+                "description": "Lupigliptin Plus 50mg\/500mg FCTab (E) w",
+                "uom_code": "Box",
+                "qty": 147,
+                "unit_price": 16.285714,
+                "net_amount": 0,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": "2026-06-01",
+                "source_legacy": {
+                    "refx": 0,
+                    "linex": 0
+                }
+            },
+            {
+                "line_no": 17,
+                "item_legacy_id": 4941,
+                "description": "Provimin 200mg Tab w",
+                "uom_code": "Box",
+                "qty": 750,
+                "unit_price": 2.023058,
+                "net_amount": 0,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": "2027-03-01",
+                "source_legacy": {
+                    "refx": 0,
+                    "linex": 0
+                }
+            },
+            {
+                "line_no": 18,
+                "item_legacy_id": 338,
+                "description": "Ansimar 100mg\/5ml Syr 100ml w",
+                "uom_code": "Bot",
+                "qty": 6,
+                "unit_price": 210,
+                "net_amount": 0,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": "2029-02-01",
+                "source_legacy": {
+                    "refx": 0,
+                    "linex": 0
+                }
+            },
+            {
+                "line_no": 19,
+                "item_legacy_id": 1156,
+                "description": "Celsus Erythromycin Opthalmic Oint 3.5g",
+                "uom_code": "Tube",
+                "qty": 24,
+                "unit_price": 151.071429,
+                "net_amount": 0,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": "2025-12-01",
+                "source_legacy": {
+                    "refx": 0,
+                    "linex": 0
+                }
+            },
+            {
+                "line_no": 20,
+                "item_legacy_id": 1156,
+                "description": "Celsus Erythromycin Opthalmic Oint 3.5g",
+                "uom_code": "Tube",
+                "qty": 60,
+                "unit_price": 151.071429,
+                "net_amount": 0,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": "2026-02-01",
+                "source_legacy": {
+                    "refx": 0,
+                    "linex": 0
+                }
+            }
+        ],
+        "journal_lines": [],
+        "stock_moves": [
+            {
+                "line_no": 1,
+                "item_legacy_id": 5114,
+                "warehouse_legacy_id": 8802,
+                "location_code": "",
+                "qty_in": 0,
+                "qty_out": 0,
+                "unit_cost": 0,
+                "expiry_date": "2026-03-01",
+                "transfer_incomplete": true
+            },
+            {
+                "line_no": 2,
+                "item_legacy_id": 1857,
+                "warehouse_legacy_id": 8802,
+                "location_code": "",
+                "qty_in": 0,
+                "qty_out": 0,
+                "unit_cost": 0,
+                "expiry_date": "2025-11-01",
+                "transfer_incomplete": true
+            },
+            {
+                "line_no": 3,
+                "item_legacy_id": 1858,
+                "warehouse_legacy_id": 8802,
+                "location_code": "",
+                "qty_in": 0,
+                "qty_out": 0,
+                "unit_cost": 0,
+                "expiry_date": "2026-02-01",
+                "transfer_incomplete": true
+            },
+            {
+                "line_no": 4,
+                "item_legacy_id": 8213,
+                "warehouse_legacy_id": 8802,
+                "location_code": "",
+                "qty_in": 0,
+                "qty_out": 0,
+                "unit_cost": 0,
+                "expiry_date": "2025-08-01",
+                "transfer_incomplete": true
+            },
+            {
+                "line_no": 5,
+                "item_legacy_id": 8260,
+                "warehouse_legacy_id": 8802,
+                "location_code": "",
+                "qty_in": 0,
+                "qty_out": 0,
+                "unit_cost": 0,
+                "expiry_date": "2025-08-01",
+                "transfer_incomplete": true
+            },
+            {
+                "line_no": 6,
+                "item_legacy_id": 8203,
+                "warehouse_legacy_id": 8802,
+                "location_code": "",
+                "qty_in": 0,
+                "qty_out": 0,
+                "unit_cost": 0,
+                "expiry_date": "2026-06-01",
+                "transfer_incomplete": true
+            },
+            {
+                "line_no": 7,
+                "item_legacy_id": 4941,
+                "warehouse_legacy_id": 8802,
+                "location_code": "",
+                "qty_in": 0,
+                "qty_out": 0,
+                "unit_cost": 0,
+                "expiry_date": "2027-03-01",
+                "transfer_incomplete": true
+            },
+            {
+                "line_no": 8,
+                "item_legacy_id": 338,
+                "warehouse_legacy_id": 8802,
+                "location_code": "",
+                "qty_in": 0,
+                "qty_out": 0,
+                "unit_cost": 0,
+                "expiry_date": "2029-02-01",
+                "transfer_incomplete": true
+            },
+            {
+                "line_no": 9,
+                "item_legacy_id": 1156,
+                "warehouse_legacy_id": 8802,
+                "location_code": "",
+                "qty_in": 0,
+                "qty_out": 0,
+                "unit_cost": 0,
+                "expiry_date": "2025-12-01",
+                "transfer_incomplete": true
+            },
+            {
+                "line_no": 10,
+                "item_legacy_id": 1156,
+                "warehouse_legacy_id": 8802,
+                "location_code": "",
+                "qty_in": 0,
+                "qty_out": 0,
+                "unit_cost": 0,
+                "expiry_date": "2026-02-01",
+                "transfer_incomplete": true
+            },
+            {
+                "line_no": 11,
+                "item_legacy_id": 5114,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "qty_in": 0,
+                "qty_out": 0,
+                "unit_cost": 0,
+                "expiry_date": "2026-03-01",
+                "transfer_incomplete": true
+            },
+            {
+                "line_no": 12,
+                "item_legacy_id": 1857,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "qty_in": 0,
+                "qty_out": 0,
+                "unit_cost": 0,
+                "expiry_date": "2025-11-01",
+                "transfer_incomplete": true
+            },
+            {
+                "line_no": 13,
+                "item_legacy_id": 1858,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "qty_in": 0,
+                "qty_out": 0,
+                "unit_cost": 0,
+                "expiry_date": "2026-02-01",
+                "transfer_incomplete": true
+            },
+            {
+                "line_no": 14,
+                "item_legacy_id": 8213,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "qty_in": 0,
+                "qty_out": 0,
+                "unit_cost": 0,
+                "expiry_date": "2025-08-01",
+                "transfer_incomplete": true
+            },
+            {
+                "line_no": 15,
+                "item_legacy_id": 8260,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "qty_in": 0,
+                "qty_out": 0,
+                "unit_cost": 0,
+                "expiry_date": "2025-08-01",
+                "transfer_incomplete": true
+            },
+            {
+                "line_no": 16,
+                "item_legacy_id": 8203,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "qty_in": 0,
+                "qty_out": 0,
+                "unit_cost": 0,
+                "expiry_date": "2026-06-01",
+                "transfer_incomplete": true
+            },
+            {
+                "line_no": 17,
+                "item_legacy_id": 4941,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "qty_in": 0,
+                "qty_out": 0,
+                "unit_cost": 0,
+                "expiry_date": "2027-03-01",
+                "transfer_incomplete": true
+            },
+            {
+                "line_no": 18,
+                "item_legacy_id": 338,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "qty_in": 0,
+                "qty_out": 0,
+                "unit_cost": 0,
+                "expiry_date": "2029-02-01",
+                "transfer_incomplete": true
+            },
+            {
+                "line_no": 19,
+                "item_legacy_id": 1156,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "qty_in": 0,
+                "qty_out": 0,
+                "unit_cost": 0,
+                "expiry_date": "2025-12-01",
+                "transfer_incomplete": true
+            },
+            {
+                "line_no": 20,
+                "item_legacy_id": 1156,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "qty_in": 0,
+                "qty_out": 0,
+                "unit_cost": 0,
+                "expiry_date": "2026-02-01",
+                "transfer_incomplete": true
+            }
+        ],
+        "cost_layers": [
+            {
+                "legacy_trno": 473942,
+                "legacy_line": 11,
+                "item_legacy_id": 5114,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": "2026-03-01",
+                "uom_code": "Tube",
+                "qty_original": 3,
+                "qty_remaining": 3,
+                "unit_cost": 265.178571,
+                "acquired_at": "2024-09-02 00:00:00"
+            },
+            {
+                "legacy_trno": 473942,
+                "legacy_line": 12,
+                "item_legacy_id": 1857,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": "2025-11-01",
+                "uom_code": "Bot",
+                "qty_original": 500,
+                "qty_remaining": 500,
+                "unit_cost": 8.084286,
+                "acquired_at": "2024-09-02 00:00:00"
+            },
+            {
+                "legacy_trno": 473942,
+                "legacy_line": 13,
+                "item_legacy_id": 1858,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": "2026-02-01",
+                "uom_code": "Bot",
+                "qty_original": 500,
+                "qty_remaining": 500,
+                "unit_cost": 4.476071,
+                "acquired_at": "2024-09-02 00:00:00"
+            },
+            {
+                "legacy_trno": 473942,
+                "legacy_line": 14,
+                "item_legacy_id": 8213,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": "2025-08-01",
+                "uom_code": "Box",
+                "qty_original": 90,
+                "qty_remaining": 90,
+                "unit_cost": 66.517857,
+                "acquired_at": "2024-09-02 00:00:00"
+            },
+            {
+                "legacy_trno": 473942,
+                "legacy_line": 15,
+                "item_legacy_id": 8260,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": "2025-08-01",
+                "uom_code": "Box",
+                "qty_original": 90,
+                "qty_remaining": 90,
+                "unit_cost": 88,
+                "acquired_at": "2024-09-02 00:00:00"
+            },
+            {
+                "legacy_trno": 473942,
+                "legacy_line": 16,
+                "item_legacy_id": 8203,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": "2026-06-01",
+                "uom_code": "Box",
+                "qty_original": 147,
+                "qty_remaining": 147,
+                "unit_cost": 16.285714,
+                "acquired_at": "2024-09-02 00:00:00"
+            },
+            {
+                "legacy_trno": 473942,
+                "legacy_line": 17,
+                "item_legacy_id": 4941,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": "2027-03-01",
+                "uom_code": "Box",
+                "qty_original": 750,
+                "qty_remaining": 750,
+                "unit_cost": 2.023058,
+                "acquired_at": "2024-09-02 00:00:00"
+            },
+            {
+                "legacy_trno": 473942,
+                "legacy_line": 18,
+                "item_legacy_id": 338,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": "2029-02-01",
+                "uom_code": "Bot",
+                "qty_original": 6,
+                "qty_remaining": 5,
+                "unit_cost": 210,
+                "acquired_at": "2024-09-02 00:00:00"
+            },
+            {
+                "legacy_trno": 473942,
+                "legacy_line": 19,
+                "item_legacy_id": 1156,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": "2025-12-01",
+                "uom_code": "Tube",
+                "qty_original": 24,
+                "qty_remaining": 0,
+                "unit_cost": 151.071429,
+                "acquired_at": "2024-09-02 00:00:00"
+            },
+            {
+                "legacy_trno": 473942,
+                "legacy_line": 20,
+                "item_legacy_id": 1156,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": "2026-02-01",
+                "uom_code": "Tube",
+                "qty_original": 60,
+                "qty_remaining": 0,
+                "unit_cost": 151.071429,
+                "acquired_at": "2024-09-02 00:00:00"
+            }
+        ],
+        "cost_consumptions": [
+            {
+                "outbound_legacy_trno": 473942,
+                "outbound_line": 1,
+                "layer_legacy_trno": 473577,
+                "layer_legacy_line": 1,
+                "qty": 3,
+                "item_legacy_id": 5114,
+                "warehouse_legacy_id": 8802
+            },
+            {
+                "outbound_legacy_trno": 473942,
+                "outbound_line": 2,
+                "layer_legacy_trno": 473607,
+                "layer_legacy_line": 1,
+                "qty": 400,
+                "item_legacy_id": 1857,
+                "warehouse_legacy_id": 8802
+            },
+            {
+                "outbound_legacy_trno": 473942,
+                "outbound_line": 2,
+                "layer_legacy_trno": 473607,
+                "layer_legacy_line": 2,
+                "qty": 100,
+                "item_legacy_id": 1857,
+                "warehouse_legacy_id": 8802
+            },
+            {
+                "outbound_legacy_trno": 473942,
+                "outbound_line": 3,
+                "layer_legacy_trno": 473607,
+                "layer_legacy_line": 3,
+                "qty": 400,
+                "item_legacy_id": 1858,
+                "warehouse_legacy_id": 8802
+            },
+            {
+                "outbound_legacy_trno": 473942,
+                "outbound_line": 3,
+                "layer_legacy_trno": 473607,
+                "layer_legacy_line": 4,
+                "qty": 100,
+                "item_legacy_id": 1858,
+                "warehouse_legacy_id": 8802
+            },
+            {
+                "outbound_legacy_trno": 473942,
+                "outbound_line": 4,
+                "layer_legacy_trno": 473608,
+                "layer_legacy_line": 1,
+                "qty": 90,
+                "item_legacy_id": 8213,
+                "warehouse_legacy_id": 8802
+            },
+            {
+                "outbound_legacy_trno": 473942,
+                "outbound_line": 5,
+                "layer_legacy_trno": 473596,
+                "layer_legacy_line": 1,
+                "qty": 90,
+                "item_legacy_id": 8260,
+                "warehouse_legacy_id": 8802
+            },
+            {
+                "outbound_legacy_trno": 473942,
+                "outbound_line": 6,
+                "layer_legacy_trno": 473596,
+                "layer_legacy_line": 3,
+                "qty": 126,
+                "item_legacy_id": 8203,
+                "warehouse_legacy_id": 8802
+            },
+            {
+                "outbound_legacy_trno": 473942,
+                "outbound_line": 6,
+                "layer_legacy_trno": 473596,
+                "layer_legacy_line": 4,
+                "qty": 21,
+                "item_legacy_id": 8203,
+                "warehouse_legacy_id": 8802
+            },
+            {
+                "outbound_legacy_trno": 473942,
+                "outbound_line": 7,
+                "layer_legacy_trno": 473661,
+                "layer_legacy_line": 1,
+                "qty": 750,
+                "item_legacy_id": 4941,
+                "warehouse_legacy_id": 8802
+            },
+            {
+                "outbound_legacy_trno": 473942,
+                "outbound_line": 8,
+                "layer_legacy_trno": 473993,
+                "layer_legacy_line": 1,
+                "qty": 5,
+                "item_legacy_id": 338,
+                "warehouse_legacy_id": 8802
+            },
+            {
+                "outbound_legacy_trno": 473942,
+                "outbound_line": 8,
+                "layer_legacy_trno": 473993,
+                "layer_legacy_line": 2,
+                "qty": 1,
+                "item_legacy_id": 338,
+                "warehouse_legacy_id": 8802
+            },
+            {
+                "outbound_legacy_trno": 473942,
+                "outbound_line": 9,
+                "layer_legacy_trno": 472466,
+                "layer_legacy_line": 1,
+                "qty": 24,
+                "item_legacy_id": 1156,
+                "warehouse_legacy_id": 8802
+            },
+            {
+                "outbound_legacy_trno": 473942,
+                "outbound_line": 10,
+                "layer_legacy_trno": 472466,
+                "layer_legacy_line": 2,
+                "qty": 60,
+                "item_legacy_id": 1156,
+                "warehouse_legacy_id": 8802
+            }
+        ],
+        "consumed_layers_snapshot": [
+            {
+                "legacy_trno": 473577,
+                "legacy_line": 1,
+                "qty_remaining_at_extract": 0,
+                "unit_cost": 265.178571
+            },
+            {
+                "legacy_trno": 473607,
+                "legacy_line": 1,
+                "qty_remaining_at_extract": 600,
+                "unit_cost": 10.105357
+            },
+            {
+                "legacy_trno": 473607,
+                "legacy_line": 2,
+                "qty_remaining_at_extract": 0,
+                "unit_cost": 0
+            },
+            {
+                "legacy_trno": 473607,
+                "legacy_line": 3,
+                "qty_remaining_at_extract": 600,
+                "unit_cost": 5.595089
+            },
+            {
+                "legacy_trno": 473607,
+                "legacy_line": 4,
+                "qty_remaining_at_extract": 0,
+                "unit_cost": 0
+            },
+            {
+                "legacy_trno": 473608,
+                "legacy_line": 1,
+                "qty_remaining_at_extract": 90,
+                "unit_cost": 66.517857
+            },
+            {
+                "legacy_trno": 473596,
+                "legacy_line": 1,
+                "qty_remaining_at_extract": 90,
+                "unit_cost": 88
+            },
+            {
+                "legacy_trno": 473596,
+                "legacy_line": 3,
+                "qty_remaining_at_extract": 0,
+                "unit_cost": 19
+            },
+            {
+                "legacy_trno": 473596,
+                "legacy_line": 4,
+                "qty_remaining_at_extract": 0,
+                "unit_cost": 0
+            },
+            {
+                "legacy_trno": 473661,
+                "legacy_line": 1,
+                "qty_remaining_at_extract": 3000,
+                "unit_cost": 2.023058
+            },
+            {
+                "legacy_trno": 473993,
+                "legacy_line": 1,
+                "qty_remaining_at_extract": 0,
+                "unit_cost": 252
+            },
+            {
+                "legacy_trno": 473993,
+                "legacy_line": 2,
+                "qty_remaining_at_extract": 0,
+                "unit_cost": 0
+            },
+            {
+                "legacy_trno": 472466,
+                "legacy_line": 1,
+                "qty_remaining_at_extract": 0,
+                "unit_cost": 151.071429
+            },
+            {
+                "legacy_trno": 472466,
+                "legacy_line": 2,
+                "qty_remaining_at_extract": 0,
+                "unit_cost": 151.071429
+            }
+        ]
+    },
+    "expectations": {
+        "has_gl_lines": false,
+        "has_stock_moves": true,
+        "line_count": 20,
+        "gl_line_count": 0,
+        "costing_row_count": 14,
+        "gl_debit_sum": 0,
+        "gl_credit_sum": 0,
+        "gl_balanced": true,
+        "stock_qty_sum": 2170,
+        "costing_qty_sum": 2170
+    }
+}

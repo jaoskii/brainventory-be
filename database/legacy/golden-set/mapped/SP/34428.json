@@ -1,0 +1,72 @@
+{
+    "id": "SP-34428",
+    "doc": "SP",
+    "trno": 34428,
+    "mapped": {
+        "document": {
+            "document_type_code": "SP",
+            "number": "SP0000000001200",
+            "doc_date": "2024-08-24",
+            "due_date": "1900-01-01",
+            "status": "posted",
+            "party_snapshot": {
+                "name": "*",
+                "address": "",
+                "shipto": ""
+            },
+            "remarks": "",
+            "legacy_trno": 34428,
+            "has_gl_lines": false,
+            "stock_direction": "none"
+        },
+        "document_lines": [
+            {
+                "line_no": 1,
+                "item_legacy_id": null,
+                "description": "Calvit Gold 400IU\/600mg FCTab w",
+                "uom_code": "Box",
+                "qty": 100,
+                "unit_price": 9.66,
+                "net_amount": 0
+            },
+            {
+                "line_no": 2,
+                "item_legacy_id": null,
+                "description": "RM Gliclazide 30mg MRTab (E) w",
+                "uom_code": "Box",
+                "qty": 100,
+                "unit_price": 6.6667,
+                "net_amount": 0
+            },
+            {
+                "line_no": 3,
+                "item_legacy_id": null,
+                "description": "RM Folic Acid 5mg Tab w",
+                "uom_code": "Box",
+                "qty": 100,
+                "unit_price": 5,
+                "net_amount": 0
+            },
+            {
+                "line_no": 4,
+                "item_legacy_id": null,
+                "description": "RM Neutracid 200mg\/100mg Tab",
+                "uom_code": "Box",
+                "qty": 100,
+                "unit_price": 3.36,
+                "net_amount": 0
+            }
+        ],
+        "journal_lines": [],
+        "stock_moves": [],
+        "cost_layers": [],
+        "cost_consumptions": []
+    },
+    "expectations": {
+        "has_gl_lines": false,
+        "has_stock_moves": false,
+        "line_count": 4,
+        "gl_balanced": true,
+        "stock_qty_sum": 400
+    }
+}

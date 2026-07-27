@@ -1,0 +1,90 @@
+{
+    "id": "SO-34588",
+    "doc": "SO",
+    "trno": 34588,
+    "mapped": {
+        "document": {
+            "document_type_code": "SO",
+            "number": "SO0000000032305",
+            "doc_date": "2024-09-02",
+            "due_date": null,
+            "status": "posted",
+            "party_snapshot": {
+                "name": "TIMOTHY LIM  #",
+                "address": "North Town Subdiviion, Cebu City",
+                "shipto": ""
+            },
+            "remarks": "",
+            "legacy_trno": 34588,
+            "has_gl_lines": false,
+            "stock_direction": "none"
+        },
+        "document_lines": [
+            {
+                "line_no": 1,
+                "item_legacy_id": null,
+                "description": "Gano Excellium Cap 90`s",
+                "uom_code": "Bot",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 910
+            },
+            {
+                "line_no": 2,
+                "item_legacy_id": null,
+                "description": "Ganoderma Cap 90`s",
+                "uom_code": "Bot",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 1050
+            },
+            {
+                "line_no": 3,
+                "item_legacy_id": null,
+                "description": "Renadyl Cap",
+                "uom_code": "Cap",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 57
+            },
+            {
+                "line_no": 4,
+                "item_legacy_id": null,
+                "description": "Surgical Gloves Size 7-1\/2 w",
+                "uom_code": "Pair",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 22
+            },
+            {
+                "line_no": 5,
+                "item_legacy_id": null,
+                "description": "PNSS Irrigation 1000ml",
+                "uom_code": "Bot",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 93.76
+            },
+            {
+                "line_no": 6,
+                "item_legacy_id": null,
+                "description": "Sheer Cap",
+                "uom_code": "Pc",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 2
+            }
+        ],
+        "journal_lines": [],
+        "stock_moves": [],
+        "cost_layers": [],
+        "cost_consumptions": []
+    },
+    "expectations": {
+        "has_gl_lines": false,
+        "has_stock_moves": false,
+        "line_count": 6,
+        "gl_balanced": true,
+        "stock_qty_sum": 0
+    }
+}

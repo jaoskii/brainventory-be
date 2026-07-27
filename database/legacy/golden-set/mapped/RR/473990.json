@@ -1,0 +1,221 @@
+{
+    "id": "RR-473990",
+    "doc": "RR",
+    "trno": 473990,
+    "mapped": {
+        "document": {
+            "document_type_code": "RR",
+            "number": "RR0000000020501",
+            "doc_date": "2024-08-29",
+            "due_date": "2024-09-28",
+            "status": "posted",
+            "party_legacy_id": 8288,
+            "party_snapshot": {
+                "name": "ZUELLIG PHARMA CORP.",
+                "address": "DR.F.E. ZUELLIG AVE. MANDAUE CITY, CEBU",
+                "shipto": ""
+            },
+            "warehouse_legacy_id": 8802,
+            "currency_code": "PHP",
+            "fx_rate": 1,
+            "vat_type": "NON-VATABLE",
+            "remarks": "",
+            "refs": {
+                "ourref": "",
+                "yourref": "1513175787",
+                "waybill": ""
+            },
+            "legacy_trno": 473990
+        },
+        "document_lines": [
+            {
+                "line_no": 1,
+                "item_legacy_id": 3541,
+                "description": "Lyrica 50mg Cap (E)",
+                "uom_code": "Box",
+                "qty": 168,
+                "unit_price": 43.237679,
+                "net_amount": 0,
+                "warehouse_legacy_id": 8802,
+                "location_code": "",
+                "expiry_date": "2026-03-01",
+                "source_legacy": {
+                    "refx": 0,
+                    "linex": 0
+                }
+            },
+            {
+                "line_no": 2,
+                "item_legacy_id": 3542,
+                "description": "Lyrica 75mg Cap (E)",
+                "uom_code": "Box",
+                "qty": 560,
+                "unit_price": 72.804107,
+                "net_amount": 0,
+                "warehouse_legacy_id": 8802,
+                "location_code": "",
+                "expiry_date": "2026-03-01",
+                "source_legacy": {
+                    "refx": 0,
+                    "linex": 0
+                }
+            },
+            {
+                "line_no": 3,
+                "item_legacy_id": 4246,
+                "description": "Norvasc 10mg Tab ^10.71 (E)",
+                "uom_code": "Box",
+                "qty": 2300,
+                "unit_price": 34.6451,
+                "net_amount": 0,
+                "warehouse_legacy_id": 8802,
+                "location_code": "",
+                "expiry_date": "2028-04-01",
+                "source_legacy": {
+                    "refx": 0,
+                    "linex": 0
+                }
+            }
+        ],
+        "journal_lines": [
+            {
+                "line_no": 1,
+                "account_legacy_id": 4899,
+                "account_name": "Merchandise Inventory",
+                "party_legacy_id": 8802,
+                "debit": 127717.96,
+                "credit": 0,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": ""
+            },
+            {
+                "line_no": 2,
+                "account_legacy_id": 4940,
+                "account_name": "Purchases - Cost Of Goods",
+                "party_legacy_id": 8802,
+                "debit": 0,
+                "credit": 127717.96,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": ""
+            },
+            {
+                "line_no": 3,
+                "account_legacy_id": 4939,
+                "account_name": "Purchases",
+                "party_legacy_id": 8802,
+                "debit": 127717.96,
+                "credit": 0,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": ""
+            },
+            {
+                "line_no": 4,
+                "account_legacy_id": 4915,
+                "account_name": "A\/P - Trade",
+                "party_legacy_id": 8288,
+                "debit": 0,
+                "credit": 127717.96,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": "1513175787"
+            }
+        ],
+        "stock_moves": [
+            {
+                "line_no": 1,
+                "item_legacy_id": 3541,
+                "warehouse_legacy_id": 8802,
+                "location_code": "",
+                "qty_in": 168,
+                "qty_out": 0,
+                "unit_cost": 2421.31,
+                "expiry_date": "2026-03-01",
+                "transfer_incomplete": false
+            },
+            {
+                "line_no": 2,
+                "item_legacy_id": 3542,
+                "warehouse_legacy_id": 8802,
+                "location_code": "",
+                "qty_in": 560,
+                "qty_out": 0,
+                "unit_cost": 4077.03,
+                "expiry_date": "2026-03-01",
+                "transfer_incomplete": false
+            },
+            {
+                "line_no": 3,
+                "item_legacy_id": 4246,
+                "warehouse_legacy_id": 8802,
+                "location_code": "",
+                "qty_in": 2300,
+                "qty_out": 0,
+                "unit_cost": 3464.51,
+                "expiry_date": "2028-04-01",
+                "transfer_incomplete": false
+            }
+        ],
+        "cost_layers": [
+            {
+                "legacy_trno": 473990,
+                "legacy_line": 1,
+                "item_legacy_id": 3541,
+                "warehouse_legacy_id": 8802,
+                "location_code": "",
+                "expiry_date": "2026-03-01",
+                "uom_code": "Box",
+                "qty_original": 168,
+                "qty_remaining": 168,
+                "unit_cost": 43.237679,
+                "acquired_at": "2024-08-29 00:00:00"
+            },
+            {
+                "legacy_trno": 473990,
+                "legacy_line": 2,
+                "item_legacy_id": 3542,
+                "warehouse_legacy_id": 8802,
+                "location_code": "",
+                "expiry_date": "2026-03-01",
+                "uom_code": "Box",
+                "qty_original": 560,
+                "qty_remaining": 560,
+                "unit_cost": 72.804107,
+                "acquired_at": "2024-08-29 00:00:00"
+            },
+            {
+                "legacy_trno": 473990,
+                "legacy_line": 3,
+                "item_legacy_id": 4246,
+                "warehouse_legacy_id": 8802,
+                "location_code": "",
+                "expiry_date": "2028-04-01",
+                "uom_code": "Box",
+                "qty_original": 2300,
+                "qty_remaining": 2300,
+                "unit_cost": 34.6451,
+                "acquired_at": "2024-08-29 00:00:00"
+            }
+        ],
+        "cost_consumptions": [],
+        "consumed_layers_snapshot": []
+    },
+    "expectations": {
+        "has_gl_lines": true,
+        "has_stock_moves": true,
+        "line_count": 3,
+        "gl_line_count": 4,
+        "costing_row_count": 0,
+        "gl_debit_sum": 255435.92,
+        "gl_credit_sum": 255435.92,
+        "gl_balanced": true,
+        "stock_qty_sum": 3028,
+        "costing_qty_sum": 0
+    }
+}

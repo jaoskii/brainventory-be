@@ -1,0 +1,35 @@
+{
+    "id": "KR-34048",
+    "doc": "KR",
+    "trno": 34048,
+    "mapped": {
+        "document": {
+            "document_type_code": "KR",
+            "number": "KR0000000000447",
+            "doc_date": "2024-08-07",
+            "due_date": "1900-01-01",
+            "status": "posted",
+            "party_snapshot": {
+                "name": "WENTWORTH DEVELOPMENT CORP.  (",
+                "address": "WDC Bldg., Cebu City\r\n",
+                "shipto": ""
+            },
+            "remarks": "JULY01-JULY31,2024 ",
+            "legacy_trno": 34048,
+            "has_gl_lines": false,
+            "stock_direction": "none"
+        },
+        "document_lines": [],
+        "journal_lines": [],
+        "stock_moves": [],
+        "cost_layers": [],
+        "cost_consumptions": []
+    },
+    "expectations": {
+        "has_gl_lines": false,
+        "has_stock_moves": false,
+        "line_count": 0,
+        "gl_balanced": true,
+        "stock_qty_sum": 0
+    }
+}

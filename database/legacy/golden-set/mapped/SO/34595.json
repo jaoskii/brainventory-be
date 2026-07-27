@@ -1,0 +1,153 @@
+{
+    "id": "SO-34595",
+    "doc": "SO",
+    "trno": 34595,
+    "mapped": {
+        "document": {
+            "document_type_code": "SO",
+            "number": "SO0000000032311",
+            "doc_date": "2024-09-02",
+            "due_date": null,
+            "status": "posted",
+            "party_snapshot": {
+                "name": "MANSUETA RALLOS  #",
+                "address": "4-A Guadalupe Village, Guadalupe, Cebu City",
+                "shipto": ""
+            },
+            "remarks": "",
+            "legacy_trno": 34595,
+            "has_gl_lines": false,
+            "stock_direction": "none"
+        },
+        "document_lines": [
+            {
+                "line_no": 1,
+                "item_legacy_id": null,
+                "description": "RM Amlodipine 10mg Tab (E) w",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 8.568
+            },
+            {
+                "line_no": 2,
+                "item_legacy_id": null,
+                "description": "RM Amlodipine 5mg Tab (E) w",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 6.3
+            },
+            {
+                "line_no": 3,
+                "item_legacy_id": null,
+                "description": "Tegretol SR 200mg Tab (E) w",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 5.922
+            },
+            {
+                "line_no": 4,
+                "item_legacy_id": null,
+                "description": "Domepa 250mg FCTab (E) w",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 17.2536
+            },
+            {
+                "line_no": 5,
+                "item_legacy_id": null,
+                "description": "Triden 160mg Tab (E)",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 19.0008
+            },
+            {
+                "line_no": 6,
+                "item_legacy_id": null,
+                "description": "Atorzet 10mg\/10mg FCTab (E)",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 26.3424
+            },
+            {
+                "line_no": 7,
+                "item_legacy_id": null,
+                "description": "Hemarate Tab w",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 28.32
+            },
+            {
+                "line_no": 8,
+                "item_legacy_id": null,
+                "description": "Breztri Aerosphere 160mcg\/7.2mcg\/4.8mcg PMDI 120D w",
+                "uom_code": "Bot",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 2834.24
+            },
+            {
+                "line_no": 9,
+                "item_legacy_id": null,
+                "description": "Tryme MR 35mg Tab (E) w",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 12.096
+            },
+            {
+                "line_no": 10,
+                "item_legacy_id": null,
+                "description": "Immunomax Forte 30mg Cap w",
+                "uom_code": "Cap",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 47.4
+            },
+            {
+                "line_no": 11,
+                "item_legacy_id": null,
+                "description": "Supraneuron Tab (11+3 Promo Pack) w",
+                "uom_code": "Pack",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 250.32
+            },
+            {
+                "line_no": 12,
+                "item_legacy_id": null,
+                "description": "Generic Losartan Potassium 50mg FCTab (E) w",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 4.998
+            },
+            {
+                "line_no": 13,
+                "item_legacy_id": null,
+                "description": "Ascof Forte 600mg Cap (10+5 Promo) w",
+                "uom_code": "Pack",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 75.016
+            }
+        ],
+        "journal_lines": [],
+        "stock_moves": [],
+        "cost_layers": [],
+        "cost_consumptions": []
+    },
+    "expectations": {
+        "has_gl_lines": false,
+        "has_stock_moves": false,
+        "line_count": 13,
+        "gl_balanced": true,
+        "stock_qty_sum": 0
+    }
+}

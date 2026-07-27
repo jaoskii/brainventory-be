@@ -1,0 +1,181 @@
+{
+    "id": "CM-471846",
+    "doc": "CM",
+    "trno": 471846,
+    "mapped": {
+        "document": {
+            "document_type_code": "CM",
+            "number": "SR0000000001771",
+            "doc_date": "2024-08-26",
+            "due_date": null,
+            "status": "posted",
+            "party_legacy_id": 18080,
+            "party_snapshot": {
+                "name": "MARICEL",
+                "address": "",
+                "shipto": ""
+            },
+            "warehouse_legacy_id": 8803,
+            "currency_code": "PHP",
+            "fx_rate": 0,
+            "vat_type": "",
+            "remarks": "MARICEL Payment Type: CASH   Total: (156.00)   Payment: 0.00   Change: 0.00   Discount: 0.00",
+            "refs": {
+                "ourref": "UPPos1",
+                "yourref": "RT0000000001768",
+                "waybill": ""
+            },
+            "legacy_trno": 471846
+        },
+        "document_lines": [
+            {
+                "line_no": 1,
+                "item_legacy_id": 2433,
+                "description": "Generic Co-Amoxiclav 625mg Tab w",
+                "uom_code": "Tab",
+                "qty": 3,
+                "unit_price": 0,
+                "net_amount": 26,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": null,
+                "source_legacy": {
+                    "refx": 0,
+                    "linex": 0
+                }
+            },
+            {
+                "line_no": 2,
+                "item_legacy_id": 2433,
+                "description": "Generic Co-Amoxiclav 625mg Tab w",
+                "uom_code": "Tab",
+                "qty": 3,
+                "unit_price": 0,
+                "net_amount": 26,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": null,
+                "source_legacy": {
+                    "refx": 0,
+                    "linex": 0
+                }
+            }
+        ],
+        "journal_lines": [
+            {
+                "line_no": 2,
+                "account_legacy_id": 4879,
+                "account_name": "Cash For Deposit",
+                "party_legacy_id": 18080,
+                "debit": 0,
+                "credit": 156,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": "Regular"
+            },
+            {
+                "line_no": 3,
+                "account_legacy_id": 4934,
+                "account_name": "Sales Return",
+                "party_legacy_id": 18080,
+                "debit": 178.28,
+                "credit": 0,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": "Regular"
+            },
+            {
+                "line_no": 4,
+                "account_legacy_id": 4936,
+                "account_name": "Sales Discount",
+                "party_legacy_id": 18080,
+                "debit": 0,
+                "credit": 39,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": "Regular"
+            },
+            {
+                "line_no": 5,
+                "account_legacy_id": 4921,
+                "account_name": "Output Value Added Tax",
+                "party_legacy_id": 18080,
+                "debit": 16.72,
+                "credit": 0,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": "Regular"
+            }
+        ],
+        "stock_moves": [
+            {
+                "line_no": 1,
+                "item_legacy_id": 2433,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "qty_in": 3,
+                "qty_out": 0,
+                "unit_cost": 0,
+                "expiry_date": null,
+                "transfer_incomplete": false
+            },
+            {
+                "line_no": 2,
+                "item_legacy_id": 2433,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "qty_in": 3,
+                "qty_out": 0,
+                "unit_cost": 0,
+                "expiry_date": null,
+                "transfer_incomplete": false
+            }
+        ],
+        "cost_layers": [
+            {
+                "legacy_trno": 471846,
+                "legacy_line": 1,
+                "item_legacy_id": 2433,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": null,
+                "uom_code": "Tab",
+                "qty_original": 3,
+                "qty_remaining": 0,
+                "unit_cost": 0,
+                "acquired_at": "2024-08-26 00:00:00"
+            },
+            {
+                "legacy_trno": 471846,
+                "legacy_line": 2,
+                "item_legacy_id": 2433,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": null,
+                "uom_code": "Tab",
+                "qty_original": 3,
+                "qty_remaining": 0,
+                "unit_cost": 0,
+                "acquired_at": "2024-08-26 00:00:00"
+            }
+        ],
+        "cost_consumptions": [],
+        "consumed_layers_snapshot": []
+    },
+    "expectations": {
+        "has_gl_lines": true,
+        "has_stock_moves": true,
+        "line_count": 2,
+        "gl_line_count": 4,
+        "costing_row_count": 0,
+        "gl_debit_sum": 195,
+        "gl_credit_sum": 195,
+        "gl_balanced": true,
+        "stock_qty_sum": 6,
+        "costing_qty_sum": 0
+    }
+}

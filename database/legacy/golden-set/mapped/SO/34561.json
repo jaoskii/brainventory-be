@@ -1,0 +1,72 @@
+{
+    "id": "SO-34561",
+    "doc": "SO",
+    "trno": 34561,
+    "mapped": {
+        "document": {
+            "document_type_code": "SO",
+            "number": "SO0000000032280",
+            "doc_date": "2024-08-31",
+            "due_date": null,
+            "status": "posted",
+            "party_snapshot": {
+                "name": "ADVENTIST HOSPITAL - CEBU  ",
+                "address": "400 Tres de Abril St., San Nicolas, Proper, Cebu City",
+                "shipto": ""
+            },
+            "remarks": "",
+            "legacy_trno": 34561,
+            "has_gl_lines": false,
+            "stock_direction": "none"
+        },
+        "document_lines": [
+            {
+                "line_no": 1,
+                "item_legacy_id": null,
+                "description": "Fixcom 4 Tab (E) w",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 9.996
+            },
+            {
+                "line_no": 2,
+                "item_legacy_id": null,
+                "description": "Quadmax Tab (E) w",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 10.374
+            },
+            {
+                "line_no": 3,
+                "item_legacy_id": null,
+                "description": "Alnix Plus 5mg\/5mg\/5ml Syr 60ml w",
+                "uom_code": "Bot",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 301.48
+            },
+            {
+                "line_no": 4,
+                "item_legacy_id": null,
+                "description": "Myonal 50mg Tab w",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 25.08
+            }
+        ],
+        "journal_lines": [],
+        "stock_moves": [],
+        "cost_layers": [],
+        "cost_consumptions": []
+    },
+    "expectations": {
+        "has_gl_lines": false,
+        "has_stock_moves": false,
+        "line_count": 4,
+        "gl_balanced": true,
+        "stock_qty_sum": 0
+    }
+}

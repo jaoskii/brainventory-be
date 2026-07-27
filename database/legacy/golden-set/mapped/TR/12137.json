@@ -1,0 +1,90 @@
+{
+    "id": "TR-12137",
+    "doc": "TR",
+    "trno": 12137,
+    "mapped": {
+        "document": {
+            "document_type_code": "TR",
+            "number": "TR0000000000225",
+            "doc_date": "2021-07-27",
+            "due_date": null,
+            "status": "posted",
+            "party_snapshot": {
+                "name": "STORE AREA",
+                "address": "",
+                "shipto": ""
+            },
+            "remarks": "New Arrival 7\/27\/21",
+            "legacy_trno": 12137,
+            "has_gl_lines": false,
+            "stock_direction": "none"
+        },
+        "document_lines": [
+            {
+                "line_no": 1,
+                "item_legacy_id": null,
+                "description": "Keppra Oral Sol`n 300ml",
+                "uom_code": "Bot",
+                "qty": 3,
+                "unit_price": 0,
+                "net_amount": 0
+            },
+            {
+                "line_no": 2,
+                "item_legacy_id": null,
+                "description": "Amoxil 125mg\/5ml Susp 60ml",
+                "uom_code": "Bot",
+                "qty": 5,
+                "unit_price": 0,
+                "net_amount": 0
+            },
+            {
+                "line_no": 3,
+                "item_legacy_id": null,
+                "description": "Keppra 250mg Tab",
+                "uom_code": "Box",
+                "qty": 240,
+                "unit_price": 0,
+                "net_amount": 0
+            },
+            {
+                "line_no": 4,
+                "item_legacy_id": null,
+                "description": "Betnovate 1mg\/ml Lotion 20ml",
+                "uom_code": "Bot",
+                "qty": 5,
+                "unit_price": 0,
+                "net_amount": 0
+            },
+            {
+                "line_no": 5,
+                "item_legacy_id": null,
+                "description": "Ambrolex 15mg\/5ml Syr 60ml",
+                "uom_code": "Bot",
+                "qty": 10,
+                "unit_price": 0,
+                "net_amount": 0
+            },
+            {
+                "line_no": 6,
+                "item_legacy_id": null,
+                "description": "Ambrolex 15mg\/5ml Syr 120ml",
+                "uom_code": "Bot",
+                "qty": 3,
+                "unit_price": 0,
+                "net_amount": 0
+            }
+        ],
+        "journal_lines": [],
+        "stock_moves": [],
+        "cost_layers": [],
+        "cost_consumptions": []
+    },
+    "expectations": {
+        "has_gl_lines": false,
+        "has_stock_moves": false,
+        "line_count": 6,
+        "gl_balanced": true,
+        "stock_qty_sum": 266
+    }
+}

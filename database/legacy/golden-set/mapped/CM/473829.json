@@ -1,0 +1,141 @@
+{
+    "id": "CM-473829",
+    "doc": "CM",
+    "trno": 473829,
+    "mapped": {
+        "document": {
+            "document_type_code": "CM",
+            "number": "SR0000000001776",
+            "doc_date": "2024-08-31",
+            "due_date": null,
+            "status": "posted",
+            "party_legacy_id": 18080,
+            "party_snapshot": {
+                "name": "WALK-IN",
+                "address": "",
+                "shipto": ""
+            },
+            "warehouse_legacy_id": 8803,
+            "currency_code": "PHP",
+            "fx_rate": 0,
+            "vat_type": "",
+            "remarks": "WALK-IN Payment Type: CASH   Total: (494.00)   Payment: 0.00   Change: 0.00   Discount: 0.00",
+            "refs": {
+                "ourref": "UPPos1",
+                "yourref": "RT0000000001773",
+                "waybill": ""
+            },
+            "legacy_trno": 473829
+        },
+        "document_lines": [
+            {
+                "line_no": 1,
+                "item_legacy_id": 2189,
+                "description": "Fluimucil 600mg Effervescent Tab w",
+                "uom_code": "Tab",
+                "qty": 13,
+                "unit_price": 0,
+                "net_amount": 38,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": null,
+                "source_legacy": {
+                    "refx": 0,
+                    "linex": 0
+                }
+            }
+        ],
+        "journal_lines": [
+            {
+                "line_no": 2,
+                "account_legacy_id": 4879,
+                "account_name": "Cash For Deposit",
+                "party_legacy_id": 18080,
+                "debit": 0,
+                "credit": 494,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": "Regular"
+            },
+            {
+                "line_no": 3,
+                "account_legacy_id": 4934,
+                "account_name": "Sales Return",
+                "party_legacy_id": 18080,
+                "debit": 564.57,
+                "credit": 0,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": "Regular"
+            },
+            {
+                "line_no": 4,
+                "account_legacy_id": 4936,
+                "account_name": "Sales Discount",
+                "party_legacy_id": 18080,
+                "debit": 0,
+                "credit": 123.5,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": "Regular"
+            },
+            {
+                "line_no": 5,
+                "account_legacy_id": 4921,
+                "account_name": "Output Value Added Tax",
+                "party_legacy_id": 18080,
+                "debit": 52.93,
+                "credit": 0,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": "Regular"
+            }
+        ],
+        "stock_moves": [
+            {
+                "line_no": 1,
+                "item_legacy_id": 2189,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "qty_in": 13,
+                "qty_out": 0,
+                "unit_cost": 0,
+                "expiry_date": null,
+                "transfer_incomplete": false
+            }
+        ],
+        "cost_layers": [
+            {
+                "legacy_trno": 473829,
+                "legacy_line": 1,
+                "item_legacy_id": 2189,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": null,
+                "uom_code": "Tab",
+                "qty_original": 13,
+                "qty_remaining": 0,
+                "unit_cost": 0,
+                "acquired_at": "2024-08-31 00:00:00"
+            }
+        ],
+        "cost_consumptions": [],
+        "consumed_layers_snapshot": []
+    },
+    "expectations": {
+        "has_gl_lines": true,
+        "has_stock_moves": true,
+        "line_count": 1,
+        "gl_line_count": 4,
+        "costing_row_count": 0,
+        "gl_debit_sum": 617.5,
+        "gl_credit_sum": 617.5,
+        "gl_balanced": true,
+        "stock_qty_sum": 13,
+        "costing_qty_sum": 0
+    }
+}

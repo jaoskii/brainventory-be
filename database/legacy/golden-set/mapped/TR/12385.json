@@ -1,0 +1,81 @@
+{
+    "id": "TR-12385",
+    "doc": "TR",
+    "trno": 12385,
+    "mapped": {
+        "document": {
+            "document_type_code": "TR",
+            "number": "TR0000000000226",
+            "doc_date": "2021-08-06",
+            "due_date": null,
+            "status": "posted",
+            "party_snapshot": {
+                "name": "STORE AREA",
+                "address": "",
+                "shipto": ""
+            },
+            "remarks": "New Arrival 8\/6\/2021",
+            "legacy_trno": 12385,
+            "has_gl_lines": false,
+            "stock_direction": "none"
+        },
+        "document_lines": [
+            {
+                "line_no": 1,
+                "item_legacy_id": null,
+                "description": "Nutroplex w\/ Lysine Syr 120ml",
+                "uom_code": "Bot",
+                "qty": 8,
+                "unit_price": 0,
+                "net_amount": 0
+            },
+            {
+                "line_no": 2,
+                "item_legacy_id": null,
+                "description": "Nutroplex w\/ Lysine Syr 60ml",
+                "uom_code": "Bot",
+                "qty": 13,
+                "unit_price": 0,
+                "net_amount": 0
+            },
+            {
+                "line_no": 3,
+                "item_legacy_id": null,
+                "description": "Prozelax 400mcg SRCap",
+                "uom_code": "Box",
+                "qty": 60,
+                "unit_price": 0,
+                "net_amount": 0
+            },
+            {
+                "line_no": 5,
+                "item_legacy_id": null,
+                "description": "Norizec 2mg Tab (E)",
+                "uom_code": "Box",
+                "qty": 480,
+                "unit_price": 0,
+                "net_amount": 0
+            },
+            {
+                "line_no": 6,
+                "item_legacy_id": null,
+                "description": "Growee Syr 250ml",
+                "uom_code": "Bot",
+                "qty": 24,
+                "unit_price": 0,
+                "net_amount": 0
+            }
+        ],
+        "journal_lines": [],
+        "stock_moves": [],
+        "cost_layers": [],
+        "cost_consumptions": []
+    },
+    "expectations": {
+        "has_gl_lines": false,
+        "has_stock_moves": false,
+        "line_count": 5,
+        "gl_balanced": true,
+        "stock_qty_sum": 585
+    }
+}

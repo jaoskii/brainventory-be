@@ -1,0 +1,126 @@
+{
+    "id": "TR-13902",
+    "doc": "TR",
+    "trno": 13902,
+    "mapped": {
+        "document": {
+            "document_type_code": "TR",
+            "number": "TR0000000000232",
+            "doc_date": "2021-10-15",
+            "due_date": null,
+            "status": "posted",
+            "party_snapshot": {
+                "name": "STORE AREA",
+                "address": "",
+                "shipto": ""
+            },
+            "remarks": "New Arrival 10\/15\/21",
+            "legacy_trno": 13902,
+            "has_gl_lines": false,
+            "stock_direction": "none"
+        },
+        "document_lines": [
+            {
+                "line_no": 1,
+                "item_legacy_id": null,
+                "description": "Tascit 10meq ERTab (100)",
+                "uom_code": "Box",
+                "qty": 500,
+                "unit_price": 0,
+                "net_amount": 0
+            },
+            {
+                "line_no": 2,
+                "item_legacy_id": null,
+                "description": "Glumet 1g Tab (E)",
+                "uom_code": "Box",
+                "qty": 200,
+                "unit_price": 0,
+                "net_amount": 0
+            },
+            {
+                "line_no": 3,
+                "item_legacy_id": null,
+                "description": "Himox 250mg\/5ml Susp 60ml (E)",
+                "uom_code": "Bot",
+                "qty": 11,
+                "unit_price": 0,
+                "net_amount": 0
+            },
+            {
+                "line_no": 4,
+                "item_legacy_id": null,
+                "description": "Avamax 40mg Tab (E)",
+                "uom_code": "Box",
+                "qty": 200,
+                "unit_price": 0,
+                "net_amount": 0
+            },
+            {
+                "line_no": 5,
+                "item_legacy_id": null,
+                "description": "Norizec 2mg Tab (E)",
+                "uom_code": "Box",
+                "qty": 240,
+                "unit_price": 0,
+                "net_amount": 0
+            },
+            {
+                "line_no": 6,
+                "item_legacy_id": null,
+                "description": "Norizec 3mg Tab (E)",
+                "uom_code": "Box",
+                "qty": 180,
+                "unit_price": 0,
+                "net_amount": 0
+            },
+            {
+                "line_no": 7,
+                "item_legacy_id": null,
+                "description": "Appebon w\/ Iron Cap",
+                "uom_code": "Box",
+                "qty": 200,
+                "unit_price": 0,
+                "net_amount": 0
+            },
+            {
+                "line_no": 8,
+                "item_legacy_id": null,
+                "description": "Vigor-Ace Softgel Cap ",
+                "uom_code": "Box",
+                "qty": 100,
+                "unit_price": 0,
+                "net_amount": 0
+            },
+            {
+                "line_no": 9,
+                "item_legacy_id": null,
+                "description": "Ceelin Plus Chewable Tab",
+                "uom_code": "Box",
+                "qty": 600,
+                "unit_price": 0,
+                "net_amount": 0
+            },
+            {
+                "line_no": 10,
+                "item_legacy_id": null,
+                "description": "Fortifer FA Tab",
+                "uom_code": "Box",
+                "qty": 200,
+                "unit_price": 0,
+                "net_amount": 0
+            }
+        ],
+        "journal_lines": [],
+        "stock_moves": [],
+        "cost_layers": [],
+        "cost_consumptions": []
+    },
+    "expectations": {
+        "has_gl_lines": false,
+        "has_stock_moves": false,
+        "line_count": 10,
+        "gl_balanced": true,
+        "stock_qty_sum": 2431
+    }
+}

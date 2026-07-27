@@ -1,0 +1,54 @@
+{
+    "id": "TR-12950",
+    "doc": "TR",
+    "trno": 12950,
+    "mapped": {
+        "document": {
+            "document_type_code": "TR",
+            "number": "TR0000000000230",
+            "doc_date": "2021-09-01",
+            "due_date": null,
+            "status": "posted",
+            "party_snapshot": {
+                "name": "STORE AREA",
+                "address": "",
+                "shipto": ""
+            },
+            "remarks": "New Arrival 9\/1\/21",
+            "legacy_trno": 12950,
+            "has_gl_lines": false,
+            "stock_direction": "none"
+        },
+        "document_lines": [
+            {
+                "line_no": 1,
+                "item_legacy_id": null,
+                "description": "Buscopan 20mg\/ml Amp",
+                "uom_code": "Box",
+                "qty": 50,
+                "unit_price": 0,
+                "net_amount": 0
+            },
+            {
+                "line_no": 2,
+                "item_legacy_id": null,
+                "description": "Lupibile 300mg Tab",
+                "uom_code": "Box",
+                "qty": 500,
+                "unit_price": 0,
+                "net_amount": 0
+            }
+        ],
+        "journal_lines": [],
+        "stock_moves": [],
+        "cost_layers": [],
+        "cost_consumptions": []
+    },
+    "expectations": {
+        "has_gl_lines": false,
+        "has_stock_moves": false,
+        "line_count": 2,
+        "gl_balanced": true,
+        "stock_qty_sum": 550
+    }
+}

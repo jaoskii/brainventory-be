@@ -1,0 +1,81 @@
+{
+    "id": "SO-34570",
+    "doc": "SO",
+    "trno": 34570,
+    "mapped": {
+        "document": {
+            "document_type_code": "SO",
+            "number": "SO0000000032288",
+            "doc_date": "2024-08-31",
+            "due_date": null,
+            "status": "posted",
+            "party_snapshot": {
+                "name": "JOEL S. GONZALES  #  ",
+                "address": "Esperanza,  Poro,  Camotes , Cebu",
+                "shipto": ""
+            },
+            "remarks": "",
+            "legacy_trno": 34570,
+            "has_gl_lines": false,
+            "stock_direction": "none"
+        },
+        "document_lines": [
+            {
+                "line_no": 1,
+                "item_legacy_id": null,
+                "description": "RM Vitamin B1+B6+B12 Tab w",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 4.72
+            },
+            {
+                "line_no": 2,
+                "item_legacy_id": null,
+                "description": "Keltican Cap w",
+                "uom_code": "Cap",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 26.24
+            },
+            {
+                "line_no": 3,
+                "item_legacy_id": null,
+                "description": "Koi 550mg Cap w",
+                "uom_code": "Cap",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 11.84
+            },
+            {
+                "line_no": 4,
+                "item_legacy_id": null,
+                "description": "Vital C 568.18mg Cap w",
+                "uom_code": "Cap",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 5.52
+            },
+            {
+                "line_no": 5,
+                "item_legacy_id": null,
+                "description": "Generic Atorvastatin 10mg Tab (E) w",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 6.51
+            }
+        ],
+        "journal_lines": [],
+        "stock_moves": [],
+        "cost_layers": [],
+        "cost_consumptions": []
+    },
+    "expectations": {
+        "has_gl_lines": false,
+        "has_stock_moves": false,
+        "line_count": 5,
+        "gl_balanced": true,
+        "stock_qty_sum": 0
+    }
+}

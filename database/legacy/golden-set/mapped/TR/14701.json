@@ -1,0 +1,90 @@
+{
+    "id": "TR-14701",
+    "doc": "TR",
+    "trno": 14701,
+    "mapped": {
+        "document": {
+            "document_type_code": "TR",
+            "number": "TR0000000000233",
+            "doc_date": "2021-11-18",
+            "due_date": null,
+            "status": "posted",
+            "party_snapshot": {
+                "name": "STORE AREA",
+                "address": "",
+                "shipto": ""
+            },
+            "remarks": "New Arrival 11\/18\/21",
+            "legacy_trno": 14701,
+            "has_gl_lines": false,
+            "stock_direction": "none"
+        },
+        "document_lines": [
+            {
+                "line_no": 1,
+                "item_legacy_id": null,
+                "description": "Strepsils Orange w\/ Vitamin C Foil 8`s",
+                "uom_code": "Box",
+                "qty": 144,
+                "unit_price": 0,
+                "net_amount": 0
+            },
+            {
+                "line_no": 2,
+                "item_legacy_id": null,
+                "description": "Strepsils Honey Lemon Foil 8`s",
+                "uom_code": "Box",
+                "qty": 180,
+                "unit_price": 0,
+                "net_amount": 0
+            },
+            {
+                "line_no": 3,
+                "item_legacy_id": null,
+                "description": "Strepsils Chesty Cough 6`s",
+                "uom_code": "Box",
+                "qty": 48,
+                "unit_price": 0,
+                "net_amount": 0
+            },
+            {
+                "line_no": 4,
+                "item_legacy_id": null,
+                "description": "Strepsils Sugar Free Lemon 6`s",
+                "uom_code": "Box",
+                "qty": 72,
+                "unit_price": 0,
+                "net_amount": 0
+            },
+            {
+                "line_no": 5,
+                "item_legacy_id": null,
+                "description": "Natravox 156.25mg\/5ml Susp 60ml",
+                "uom_code": "Bot",
+                "qty": 12,
+                "unit_price": 0,
+                "net_amount": 0
+            },
+            {
+                "line_no": 6,
+                "item_legacy_id": null,
+                "description": "Natravox 457mg\/5ml Susp 70ml (E)",
+                "uom_code": "Bot",
+                "qty": 9,
+                "unit_price": 0,
+                "net_amount": 0
+            }
+        ],
+        "journal_lines": [],
+        "stock_moves": [],
+        "cost_layers": [],
+        "cost_consumptions": []
+    },
+    "expectations": {
+        "has_gl_lines": false,
+        "has_stock_moves": false,
+        "line_count": 6,
+        "gl_balanced": true,
+        "stock_qty_sum": 465
+    }
+}

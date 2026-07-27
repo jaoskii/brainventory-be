@@ -1,0 +1,234 @@
+{
+    "id": "SO-34590",
+    "doc": "SO",
+    "trno": 34590,
+    "mapped": {
+        "document": {
+            "document_type_code": "SO",
+            "number": "SO0000000032307",
+            "doc_date": "2024-09-02",
+            "due_date": null,
+            "status": "posted",
+            "party_snapshot": {
+                "name": "ALLEGIANT REGIONAL CARE HOSPITAL, INC.  #",
+                "address": "Sitio Malinao, Brgy. Agus, Lapu-Lapu City, Cebu",
+                "shipto": ""
+            },
+            "remarks": "",
+            "legacy_trno": 34590,
+            "has_gl_lines": false,
+            "stock_direction": "none"
+        },
+        "document_lines": [
+            {
+                "line_no": 1,
+                "item_legacy_id": null,
+                "description": "Keppra Oral Sol`n 300ml @ # w",
+                "uom_code": "Bot",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 1538.4
+            },
+            {
+                "line_no": 2,
+                "item_legacy_id": null,
+                "description": "Disudrin 2.5mg\/0.5mg\/ml Drops 10ml w",
+                "uom_code": "Bot",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 121.92
+            },
+            {
+                "line_no": 3,
+                "item_legacy_id": null,
+                "description": "Ural Effervescent Granules 4g Sachet w #",
+                "uom_code": "Scht",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 27.48
+            },
+            {
+                "line_no": 4,
+                "item_legacy_id": null,
+                "description": "Kalium Durules 750mg Tab w",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 31.336
+            },
+            {
+                "line_no": 5,
+                "item_legacy_id": null,
+                "description": "Urinorm 40mg FCTab w",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 32.48
+            },
+            {
+                "line_no": 6,
+                "item_legacy_id": null,
+                "description": "Heraclene Forte 3mg Cap w",
+                "uom_code": "Cap",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 43.68
+            },
+            {
+                "line_no": 7,
+                "item_legacy_id": null,
+                "description": "Sangobion Iron Cap w #",
+                "uom_code": "Cap",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 27.52
+            },
+            {
+                "line_no": 8,
+                "item_legacy_id": null,
+                "description": "Zykast 10mg\/5mg Tab w",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 26.92
+            },
+            {
+                "line_no": 9,
+                "item_legacy_id": null,
+                "description": "Sorbifer Durules 310mg SRTab w",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 13.12
+            },
+            {
+                "line_no": 10,
+                "item_legacy_id": null,
+                "description": "Decolgen Forte Tab (5+1 Promo) w",
+                "uom_code": "Pack",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 37.2
+            },
+            {
+                "line_no": 11,
+                "item_legacy_id": null,
+                "description": "Normix 200mg FCTab w",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 87.36
+            },
+            {
+                "line_no": 12,
+                "item_legacy_id": null,
+                "description": "Lilac 3.35g\/ml Syr 120ml w",
+                "uom_code": "Bot",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 312
+            },
+            {
+                "line_no": 13,
+                "item_legacy_id": null,
+                "description": "Aminosteril Infant 6% 100ml Vial w",
+                "uom_code": "Vial",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 492.8
+            },
+            {
+                "line_no": 14,
+                "item_legacy_id": null,
+                "description": "Dulcolax 5mg Tab w",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 24.04
+            },
+            {
+                "line_no": 15,
+                "item_legacy_id": null,
+                "description": "Omepron 40mg Cap w",
+                "uom_code": "Cap",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 71.6
+            },
+            {
+                "line_no": 16,
+                "item_legacy_id": null,
+                "description": "Amvasc BE 5mg Tab (E) w",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 20.412
+            },
+            {
+                "line_no": 17,
+                "item_legacy_id": null,
+                "description": "Zenith 200mg\/5ml Susp 20ml w",
+                "uom_code": "Bot",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 554.48
+            },
+            {
+                "line_no": 18,
+                "item_legacy_id": null,
+                "description": "E-Zinc 27.5mg\/ml Drops 15ml w",
+                "uom_code": "Bot",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 97.28
+            },
+            {
+                "line_no": 19,
+                "item_legacy_id": null,
+                "description": "Avamax 80mg FCTab (E) w",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 36.96
+            },
+            {
+                "line_no": 20,
+                "item_legacy_id": null,
+                "description": "Pediamox 100mg\/ml Drops 10ml w",
+                "uom_code": "Bot",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 82.68
+            },
+            {
+                "line_no": 21,
+                "item_legacy_id": null,
+                "description": "Alnix 2.5mg\/ml Drops 10ml w",
+                "uom_code": "Bot",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 192.24
+            },
+            {
+                "line_no": 22,
+                "item_legacy_id": null,
+                "description": "Xylocaine 2% 5ml Polyamp w",
+                "uom_code": "Amp",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 44.88
+            }
+        ],
+        "journal_lines": [],
+        "stock_moves": [],
+        "cost_layers": [],
+        "cost_consumptions": []
+    },
+    "expectations": {
+        "has_gl_lines": false,
+        "has_stock_moves": false,
+        "line_count": 22,
+        "gl_balanced": true,
+        "stock_qty_sum": 0
+    }
+}

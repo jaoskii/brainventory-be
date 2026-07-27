@@ -1,0 +1,153 @@
+{
+    "id": "RR-473988",
+    "doc": "RR",
+    "trno": 473988,
+    "mapped": {
+        "document": {
+            "document_type_code": "RR",
+            "number": "RR0000000020500",
+            "doc_date": "2024-08-27",
+            "due_date": "2024-09-26",
+            "status": "posted",
+            "party_legacy_id": 8288,
+            "party_snapshot": {
+                "name": "ZUELLIG PHARMA CORP.",
+                "address": "DR.F.E. ZUELLIG AVE. MANDAUE CITY, CEBU",
+                "shipto": ""
+            },
+            "warehouse_legacy_id": 8802,
+            "currency_code": "PHP",
+            "fx_rate": 1,
+            "vat_type": "VATABLE",
+            "remarks": "",
+            "refs": {
+                "ourref": "",
+                "yourref": "1513166369",
+                "waybill": ""
+            },
+            "legacy_trno": 473988
+        },
+        "document_lines": [
+            {
+                "line_no": 1,
+                "item_legacy_id": 8404,
+                "description": "Hyabak 0.15% Eye Drops 10ml  w",
+                "uom_code": "Bot",
+                "qty": 20,
+                "unit_price": 410,
+                "net_amount": 0,
+                "warehouse_legacy_id": 8802,
+                "location_code": "",
+                "expiry_date": "2025-11-01",
+                "source_legacy": {
+                    "refx": 0,
+                    "linex": 0
+                }
+            }
+        ],
+        "journal_lines": [
+            {
+                "line_no": 1,
+                "account_legacy_id": 4899,
+                "account_name": "Merchandise Inventory",
+                "party_legacy_id": 8802,
+                "debit": 9184,
+                "credit": 0,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": ""
+            },
+            {
+                "line_no": 2,
+                "account_legacy_id": 4940,
+                "account_name": "Purchases - Cost Of Goods",
+                "party_legacy_id": 8802,
+                "debit": 0,
+                "credit": 9184,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": ""
+            },
+            {
+                "line_no": 3,
+                "account_legacy_id": 4939,
+                "account_name": "Purchases",
+                "party_legacy_id": 8802,
+                "debit": 8200,
+                "credit": 0,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": ""
+            },
+            {
+                "line_no": 4,
+                "account_legacy_id": 4900,
+                "account_name": "Input Value Added Tax",
+                "party_legacy_id": 8288,
+                "debit": 984,
+                "credit": 0,
+                "base_debit": 984,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": ""
+            },
+            {
+                "line_no": 5,
+                "account_legacy_id": 4915,
+                "account_name": "A\/P - Trade",
+                "party_legacy_id": 8288,
+                "debit": 0,
+                "credit": 9184,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": "1513166369"
+            }
+        ],
+        "stock_moves": [
+            {
+                "line_no": 1,
+                "item_legacy_id": 8404,
+                "warehouse_legacy_id": 8802,
+                "location_code": "",
+                "qty_in": 20,
+                "qty_out": 0,
+                "unit_cost": 459.2,
+                "expiry_date": "2025-11-01",
+                "transfer_incomplete": false
+            }
+        ],
+        "cost_layers": [
+            {
+                "legacy_trno": 473988,
+                "legacy_line": 1,
+                "item_legacy_id": 8404,
+                "warehouse_legacy_id": 8802,
+                "location_code": "",
+                "expiry_date": "2025-11-01",
+                "uom_code": "Bot",
+                "qty_original": 20,
+                "qty_remaining": 20,
+                "unit_cost": 410,
+                "acquired_at": "2024-08-27 00:00:00"
+            }
+        ],
+        "cost_consumptions": [],
+        "consumed_layers_snapshot": []
+    },
+    "expectations": {
+        "has_gl_lines": true,
+        "has_stock_moves": true,
+        "line_count": 1,
+        "gl_line_count": 5,
+        "costing_row_count": 0,
+        "gl_debit_sum": 18368,
+        "gl_credit_sum": 18368,
+        "gl_balanced": true,
+        "stock_qty_sum": 20,
+        "costing_qty_sum": 0
+    }
+}

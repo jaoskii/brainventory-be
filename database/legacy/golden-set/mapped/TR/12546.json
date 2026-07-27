@@ -1,0 +1,54 @@
+{
+    "id": "TR-12546",
+    "doc": "TR",
+    "trno": 12546,
+    "mapped": {
+        "document": {
+            "document_type_code": "TR",
+            "number": "TR0000000000227",
+            "doc_date": "2021-08-13",
+            "due_date": null,
+            "status": "posted",
+            "party_snapshot": {
+                "name": "STORE AREA",
+                "address": "",
+                "shipto": ""
+            },
+            "remarks": "New Arrival 8\/13\/2021",
+            "legacy_trno": 12546,
+            "has_gl_lines": false,
+            "stock_direction": "none"
+        },
+        "document_lines": [
+            {
+                "line_no": 1,
+                "item_legacy_id": null,
+                "description": "Coversyl 10mg FCTab (E)",
+                "uom_code": "Bot",
+                "qty": 240,
+                "unit_price": 0,
+                "net_amount": 0
+            },
+            {
+                "line_no": 2,
+                "item_legacy_id": null,
+                "description": "Glumet 1g Tab (E)",
+                "uom_code": "Box",
+                "qty": 100,
+                "unit_price": 0,
+                "net_amount": 0
+            }
+        ],
+        "journal_lines": [],
+        "stock_moves": [],
+        "cost_layers": [],
+        "cost_consumptions": []
+    },
+    "expectations": {
+        "has_gl_lines": false,
+        "has_stock_moves": false,
+        "line_count": 2,
+        "gl_balanced": true,
+        "stock_qty_sum": 340
+    }
+}

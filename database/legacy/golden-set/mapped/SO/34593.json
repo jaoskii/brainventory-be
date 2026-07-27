@@ -1,0 +1,135 @@
+{
+    "id": "SO-34593",
+    "doc": "SO",
+    "trno": 34593,
+    "mapped": {
+        "document": {
+            "document_type_code": "SO",
+            "number": "SO0000000032310",
+            "doc_date": "2024-09-02",
+            "due_date": null,
+            "status": "posted",
+            "party_snapshot": {
+                "name": "REYNALDO ABREA  #",
+                "address": "Consolacion, Cebu",
+                "shipto": ""
+            },
+            "remarks": "",
+            "legacy_trno": 34593,
+            "has_gl_lines": false,
+            "stock_direction": "none"
+        },
+        "document_lines": [
+            {
+                "line_no": 1,
+                "item_legacy_id": null,
+                "description": "Trajenta 5mg Tab @ ^ 12 R (E)  w",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 49.0864
+            },
+            {
+                "line_no": 2,
+                "item_legacy_id": null,
+                "description": "Lasix 40mg Tab (E) #",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 34.188
+            },
+            {
+                "line_no": 3,
+                "item_legacy_id": null,
+                "description": "Amlodac 5mg FCTab (E)",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 9.0048
+            },
+            {
+                "line_no": 4,
+                "item_legacy_id": null,
+                "description": "Ketosteril 600mg Tab (E)",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 32.0712
+            },
+            {
+                "line_no": 5,
+                "item_legacy_id": null,
+                "description": "Hemarate Tab w",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 28.32
+            },
+            {
+                "line_no": 6,
+                "item_legacy_id": null,
+                "description": "Duodart 0.5mg\/0.4mg Cap w #",
+                "uom_code": "Cap",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 88.84
+            },
+            {
+                "line_no": 7,
+                "item_legacy_id": null,
+                "description": "Rogin-E Softgel Cap (240) w",
+                "uom_code": "Cap",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 24.24
+            },
+            {
+                "line_no": 8,
+                "item_legacy_id": null,
+                "description": "UHP Sodium Bicarbonate (Supracid) 650mg Tab 100`s w",
+                "uom_code": "Bot",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 172.96
+            },
+            {
+                "line_no": 9,
+                "item_legacy_id": null,
+                "description": "Calci-Aid 500mg Softgel Cap (100) w #",
+                "uom_code": "Cap",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 11.72
+            },
+            {
+                "line_no": 10,
+                "item_legacy_id": null,
+                "description": "Liveraide Cap ",
+                "uom_code": "Cap",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 18
+            },
+            {
+                "line_no": 11,
+                "item_legacy_id": null,
+                "description": "Allurase 300mg Tab w",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 18.144
+            }
+        ],
+        "journal_lines": [],
+        "stock_moves": [],
+        "cost_layers": [],
+        "cost_consumptions": []
+    },
+    "expectations": {
+        "has_gl_lines": false,
+        "has_stock_moves": false,
+        "line_count": 11,
+        "gl_balanced": true,
+        "stock_qty_sum": 0
+    }
+}
