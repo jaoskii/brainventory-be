@@ -1,0 +1,54 @@
+{
+    "id": "PO-7758",
+    "doc": "PO",
+    "trno": 7758,
+    "mapped": {
+        "document": {
+            "document_type_code": "PO",
+            "number": "PO0000000000006",
+            "doc_date": "2021-01-29",
+            "due_date": "2021-02-28",
+            "status": "posted",
+            "party_snapshot": {
+                "name": "ZUELLIG PHARMA CORP.",
+                "address": "DR.F.E. ZUELLIG AVE. MANDAUE CITY, CEBU",
+                "shipto": ""
+            },
+            "remarks": "",
+            "legacy_trno": 7758,
+            "has_gl_lines": false,
+            "stock_direction": "none"
+        },
+        "document_lines": [
+            {
+                "line_no": 1,
+                "item_legacy_id": null,
+                "description": "Concerta 18mg Tab",
+                "uom_code": "Bot",
+                "qty": 60,
+                "unit_price": 166.56,
+                "net_amount": 0
+            },
+            {
+                "line_no": 2,
+                "item_legacy_id": null,
+                "description": "Ritalin LA 20mg Cap 30`s",
+                "uom_code": "Box",
+                "qty": 3,
+                "unit_price": 4205.85,
+                "net_amount": 0
+            }
+        ],
+        "journal_lines": [],
+        "stock_moves": [],
+        "cost_layers": [],
+        "cost_consumptions": []
+    },
+    "expectations": {
+        "has_gl_lines": false,
+        "has_stock_moves": false,
+        "line_count": 2,
+        "gl_balanced": true,
+        "stock_qty_sum": 63
+    }
+}

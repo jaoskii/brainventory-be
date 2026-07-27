@@ -26,6 +26,10 @@ return [
     |
     | Supported drivers: "local", "ftp", "sftp", "s3"
     |
+    | Per-tenant attachment roots are not declared here statically. Use
+    | App\Tenancy\TenantStorage to build a runtime disk under
+    | storage/app/tenants/{slug} once a tenant is bound.
+    |
     */
 
     'disks' => [

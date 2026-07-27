@@ -1,0 +1,117 @@
+{
+    "id": "SO-34578",
+    "doc": "SO",
+    "trno": 34578,
+    "mapped": {
+        "document": {
+            "document_type_code": "SO",
+            "number": "SO0000000032295",
+            "doc_date": "2024-09-02",
+            "due_date": null,
+            "status": "posted",
+            "party_snapshot": {
+                "name": "DR. A PHARMA SOLUTIONS CORPORATION  #",
+                "address": "Decoline Bldg., Gen. Echavez St., Lorega, San Miguel, Cebu City",
+                "shipto": ""
+            },
+            "remarks": "",
+            "legacy_trno": 34578,
+            "has_gl_lines": false,
+            "stock_direction": "none"
+        },
+        "document_lines": [
+            {
+                "line_no": 1,
+                "item_legacy_id": null,
+                "description": "Ceelin Plus Syr 120ml w",
+                "uom_code": "Bot",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 155.88
+            },
+            {
+                "line_no": 2,
+                "item_legacy_id": null,
+                "description": "Ceelin Plus Syr 60ml w",
+                "uom_code": "Bot",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 84.48
+            },
+            {
+                "line_no": 3,
+                "item_legacy_id": null,
+                "description": "Allerkid 5mg\/5ml Syr 60ml w",
+                "uom_code": "Bot",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 275.84
+            },
+            {
+                "line_no": 4,
+                "item_legacy_id": null,
+                "description": "Alnix 5mg\/5ml Syr 60ml w",
+                "uom_code": "Bot",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 275.88
+            },
+            {
+                "line_no": 5,
+                "item_legacy_id": null,
+                "description": "Vometa 5mg\/5ml Susp 60ml w",
+                "uom_code": "Bot",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 294
+            },
+            {
+                "line_no": 9,
+                "item_legacy_id": null,
+                "description": "Expel 15mg\/5ml Syr 60ml w",
+                "uom_code": "Bot",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 125.68
+            },
+            {
+                "line_no": 10,
+                "item_legacy_id": null,
+                "description": "Bactidol 0.1% Sol`n 60ml ",
+                "uom_code": "Bot",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 131.88
+            },
+            {
+                "line_no": 11,
+                "item_legacy_id": null,
+                "description": "Immunosin 250mg\/5ml Syr 60ml ",
+                "uom_code": "Bot",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 284.92
+            },
+            {
+                "line_no": 12,
+                "item_legacy_id": null,
+                "description": "Gutskin Cap",
+                "uom_code": "Cap",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 48
+            }
+        ],
+        "journal_lines": [],
+        "stock_moves": [],
+        "cost_layers": [],
+        "cost_consumptions": []
+    },
+    "expectations": {
+        "has_gl_lines": false,
+        "has_stock_moves": false,
+        "line_count": 9,
+        "gl_balanced": true,
+        "stock_qty_sum": 0
+    }
+}

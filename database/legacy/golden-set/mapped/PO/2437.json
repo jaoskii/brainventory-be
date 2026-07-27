@@ -1,0 +1,45 @@
+{
+    "id": "PO-2437",
+    "doc": "PO",
+    "trno": 2437,
+    "mapped": {
+        "document": {
+            "document_type_code": "PO",
+            "number": "PO0000000000001",
+            "doc_date": "2020-05-06",
+            "due_date": "2020-06-05",
+            "status": "posted",
+            "party_snapshot": {
+                "name": "ZUELLIG PHARMA CORP.",
+                "address": "DR.F.E. ZUELLIG AVE. MANDAUE CITY, CEBU",
+                "shipto": ""
+            },
+            "remarks": "",
+            "legacy_trno": 2437,
+            "has_gl_lines": false,
+            "stock_direction": "none"
+        },
+        "document_lines": [
+            {
+                "line_no": 1,
+                "item_legacy_id": null,
+                "description": "Ritalin 10mg Tab",
+                "uom_code": "Box",
+                "qty": 450,
+                "unit_price": 74.476667,
+                "net_amount": 0
+            }
+        ],
+        "journal_lines": [],
+        "stock_moves": [],
+        "cost_layers": [],
+        "cost_consumptions": []
+    },
+    "expectations": {
+        "has_gl_lines": false,
+        "has_stock_moves": false,
+        "line_count": 1,
+        "gl_balanced": true,
+        "stock_qty_sum": 450
+    }
+}

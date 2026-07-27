@@ -1,0 +1,141 @@
+{
+    "id": "CM-471455",
+    "doc": "CM",
+    "trno": 471455,
+    "mapped": {
+        "document": {
+            "document_type_code": "CM",
+            "number": "CM0000000001141",
+            "doc_date": "2024-08-24",
+            "due_date": "1900-01-01",
+            "status": "posted",
+            "party_legacy_id": 18699,
+            "party_snapshot": {
+                "name": "MINNIE ALVAREZ  #",
+                "address": "510 Lomar St., Lorega, Cebu City",
+                "shipto": ""
+            },
+            "warehouse_legacy_id": 8803,
+            "currency_code": "PHP",
+            "fx_rate": 1,
+            "vat_type": "",
+            "remarks": "",
+            "refs": {
+                "ourref": "",
+                "yourref": "",
+                "waybill": ""
+            },
+            "legacy_trno": 471455
+        },
+        "document_lines": [
+            {
+                "line_no": 1,
+                "item_legacy_id": 1660,
+                "description": "Dilatair 400mg Tab w",
+                "uom_code": "Tab",
+                "qty": 10,
+                "unit_price": 16.848212,
+                "net_amount": 20.32,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": "2026-06-01",
+                "source_legacy": {
+                    "refx": 471087,
+                    "linex": 1
+                }
+            }
+        ],
+        "journal_lines": [
+            {
+                "line_no": 1,
+                "account_legacy_id": 4899,
+                "account_name": "Merchandise Inventory",
+                "party_legacy_id": 8803,
+                "debit": 168.48,
+                "credit": 0,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": ""
+            },
+            {
+                "line_no": 2,
+                "account_legacy_id": 4940,
+                "account_name": "Purchases - Cost Of Goods",
+                "party_legacy_id": 8803,
+                "debit": 0,
+                "credit": 168.48,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": ""
+            },
+            {
+                "line_no": 3,
+                "account_legacy_id": 4934,
+                "account_name": "Sales Return",
+                "party_legacy_id": 18699,
+                "debit": 203.2,
+                "credit": 0,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": ""
+            },
+            {
+                "line_no": 4,
+                "account_legacy_id": 4879,
+                "account_name": "Cash For Deposit",
+                "party_legacy_id": 18699,
+                "debit": 0,
+                "credit": 203.2,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": ""
+            }
+        ],
+        "stock_moves": [
+            {
+                "line_no": 1,
+                "item_legacy_id": 1660,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "qty_in": 10,
+                "qty_out": 0,
+                "unit_cost": 0,
+                "expiry_date": "2026-06-01",
+                "transfer_incomplete": false
+            }
+        ],
+        "cost_layers": [
+            {
+                "legacy_trno": 471455,
+                "legacy_line": 1,
+                "item_legacy_id": 1660,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": "2026-06-01",
+                "uom_code": "Tab",
+                "qty_original": 10,
+                "qty_remaining": 10,
+                "unit_cost": 16.848212,
+                "acquired_at": "2024-08-24 00:00:00"
+            }
+        ],
+        "cost_consumptions": [],
+        "consumed_layers_snapshot": []
+    },
+    "expectations": {
+        "has_gl_lines": true,
+        "has_stock_moves": true,
+        "line_count": 1,
+        "gl_line_count": 4,
+        "costing_row_count": 0,
+        "gl_debit_sum": 371.68,
+        "gl_credit_sum": 371.68,
+        "gl_balanced": true,
+        "stock_qty_sum": 10,
+        "costing_qty_sum": 0
+    }
+}

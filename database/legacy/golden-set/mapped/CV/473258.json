@@ -1,0 +1,122 @@
+{
+    "id": "CV-473258",
+    "doc": "CV",
+    "trno": 473258,
+    "mapped": {
+        "document": {
+            "document_type_code": "CV",
+            "number": "CV0000000011428",
+            "doc_date": "2024-08-30",
+            "due_date": "1900-01-01",
+            "status": "posted",
+            "party_legacy_id": 8288,
+            "party_snapshot": {
+                "name": "ZUELLIG PHARMA CORP.",
+                "address": "DR.F.E. ZUELLIG AVE. MANDAUE CITY, CEBU",
+                "shipto": ""
+            },
+            "warehouse_legacy_id": 18214,
+            "currency_code": "PHP",
+            "fx_rate": 1,
+            "vat_type": "",
+            "remarks": "",
+            "refs": {
+                "ourref": "",
+                "yourref": "231780",
+                "waybill": ""
+            },
+            "legacy_trno": 473258
+        },
+        "document_lines": [],
+        "journal_lines": [
+            {
+                "line_no": 1,
+                "account_legacy_id": 4915,
+                "account_name": "A\/P - Trade",
+                "party_legacy_id": 8288,
+                "debit": 0,
+                "credit": 4863.68,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": ""
+            },
+            {
+                "line_no": 2,
+                "account_legacy_id": 4915,
+                "account_name": "A\/P - Trade",
+                "party_legacy_id": 8288,
+                "debit": 0,
+                "credit": 15403.08,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": ""
+            },
+            {
+                "line_no": 3,
+                "account_legacy_id": 4915,
+                "account_name": "A\/P - Trade",
+                "party_legacy_id": 8288,
+                "debit": 114827.5,
+                "credit": 0,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": "1513045693"
+            },
+            {
+                "line_no": 4,
+                "account_legacy_id": 4915,
+                "account_name": "A\/P - Trade",
+                "party_legacy_id": 8288,
+                "debit": 9676,
+                "credit": 0,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": "1513045579"
+            },
+            {
+                "line_no": 5,
+                "account_legacy_id": 5002,
+                "account_name": "Withholding Tax Payable - Source",
+                "party_legacy_id": 8288,
+                "debit": 0,
+                "credit": 1042.37,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": ""
+            },
+            {
+                "line_no": 6,
+                "account_legacy_id": 4955,
+                "account_name": "BDO 1",
+                "party_legacy_id": 8288,
+                "debit": 0,
+                "credit": 103194.37,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": ""
+            }
+        ],
+        "stock_moves": [],
+        "cost_layers": [],
+        "cost_consumptions": [],
+        "consumed_layers_snapshot": []
+    },
+    "expectations": {
+        "has_gl_lines": true,
+        "has_stock_moves": false,
+        "line_count": 0,
+        "gl_line_count": 6,
+        "costing_row_count": 0,
+        "gl_debit_sum": 124503.5,
+        "gl_credit_sum": 124503.5,
+        "gl_balanced": true,
+        "stock_qty_sum": 0,
+        "costing_qty_sum": 0
+    }
+}

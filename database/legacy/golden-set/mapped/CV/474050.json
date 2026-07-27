@@ -1,0 +1,146 @@
+{
+    "id": "CV-474050",
+    "doc": "CV",
+    "trno": 474050,
+    "mapped": {
+        "document": {
+            "document_type_code": "CV",
+            "number": "CV0000000011446",
+            "doc_date": "2024-09-02",
+            "due_date": "1900-01-01",
+            "status": "posted",
+            "party_legacy_id": 8282,
+            "party_snapshot": {
+                "name": "METRO DRUG, INC.",
+                "address": "MANALAC AVENUE, TAGUIG, METRO MANILA",
+                "shipto": ""
+            },
+            "warehouse_legacy_id": 18214,
+            "currency_code": "PHP",
+            "fx_rate": 1,
+            "vat_type": "",
+            "remarks": "",
+            "refs": {
+                "ourref": "",
+                "yourref": "01534766",
+                "waybill": ""
+            },
+            "legacy_trno": 474050
+        },
+        "document_lines": [],
+        "journal_lines": [
+            {
+                "line_no": 1,
+                "account_legacy_id": 4915,
+                "account_name": "A\/P - Trade",
+                "party_legacy_id": 8282,
+                "debit": 6594.56,
+                "credit": 0,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": "1005811026"
+            },
+            {
+                "line_no": 2,
+                "account_legacy_id": 4915,
+                "account_name": "A\/P - Trade",
+                "party_legacy_id": 8282,
+                "debit": 1241.12,
+                "credit": 0,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": "1005810946"
+            },
+            {
+                "line_no": 3,
+                "account_legacy_id": 4915,
+                "account_name": "A\/P - Trade",
+                "party_legacy_id": 8282,
+                "debit": 11536,
+                "credit": 0,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": "1005811025"
+            },
+            {
+                "line_no": 4,
+                "account_legacy_id": 4915,
+                "account_name": "A\/P - Trade",
+                "party_legacy_id": 8282,
+                "debit": 5046.32,
+                "credit": 0,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": "1005810948"
+            },
+            {
+                "line_no": 5,
+                "account_legacy_id": 4915,
+                "account_name": "A\/P - Trade",
+                "party_legacy_id": 8282,
+                "debit": 7171.4,
+                "credit": 0,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": "1005810907"
+            },
+            {
+                "line_no": 6,
+                "account_legacy_id": 4915,
+                "account_name": "A\/P - Trade",
+                "party_legacy_id": 8282,
+                "debit": 52550.4,
+                "credit": 0,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": "1005811786"
+            },
+            {
+                "line_no": 7,
+                "account_legacy_id": 5002,
+                "account_name": "Withholding Tax Payable - Source",
+                "party_legacy_id": 8282,
+                "debit": 0,
+                "credit": 751.25,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": ""
+            },
+            {
+                "line_no": 8,
+                "account_legacy_id": 4955,
+                "account_name": "BDO 1",
+                "party_legacy_id": 8282,
+                "debit": 0,
+                "credit": 83388.55,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": ""
+            }
+        ],
+        "stock_moves": [],
+        "cost_layers": [],
+        "cost_consumptions": [],
+        "consumed_layers_snapshot": []
+    },
+    "expectations": {
+        "has_gl_lines": true,
+        "has_stock_moves": false,
+        "line_count": 0,
+        "gl_line_count": 8,
+        "costing_row_count": 0,
+        "gl_debit_sum": 84139.8,
+        "gl_credit_sum": 84139.8,
+        "gl_balanced": true,
+        "stock_qty_sum": 0,
+        "costing_qty_sum": 0
+    }
+}

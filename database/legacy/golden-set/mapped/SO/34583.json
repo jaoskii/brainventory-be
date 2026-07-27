@@ -1,0 +1,144 @@
+{
+    "id": "SO-34583",
+    "doc": "SO",
+    "trno": 34583,
+    "mapped": {
+        "document": {
+            "document_type_code": "SO",
+            "number": "SO0000000032300",
+            "doc_date": "2024-09-02",
+            "due_date": null,
+            "status": "posted",
+            "party_snapshot": {
+                "name": "UDP HEALTH CARE PRODUCTS TRADING  #",
+                "address": "Sandayong St., Upper Lipata, Linao Minglanilla, Cebu",
+                "shipto": ""
+            },
+            "remarks": "",
+            "legacy_trno": 34583,
+            "has_gl_lines": false,
+            "stock_direction": "none"
+        },
+        "document_lines": [
+            {
+                "line_no": 1,
+                "item_legacy_id": null,
+                "description": "Biogesic 500mg Tab (8+2 Promo) w",
+                "uom_code": "Pack",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 34
+            },
+            {
+                "line_no": 2,
+                "item_legacy_id": null,
+                "description": "Bioflu Tab (7+1 Promo) w",
+                "uom_code": "Pack",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 56.8
+            },
+            {
+                "line_no": 3,
+                "item_legacy_id": null,
+                "description": "Centrum Advance Tab w",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 10.6
+            },
+            {
+                "line_no": 4,
+                "item_legacy_id": null,
+                "description": "Diatabs 2mg Cap (5+1 Promo)",
+                "uom_code": "Pack",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 41.04
+            },
+            {
+                "line_no": 5,
+                "item_legacy_id": null,
+                "description": "Dulcolax 5mg Tab w",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 24.04
+            },
+            {
+                "line_no": 6,
+                "item_legacy_id": null,
+                "description": "Enervon Flex Tab (7+1 Promo) w",
+                "uom_code": "Pack",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 51.2
+            },
+            {
+                "line_no": 7,
+                "item_legacy_id": null,
+                "description": "Flanax Forte 550mg Tab ",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 21.736
+            },
+            {
+                "line_no": 8,
+                "item_legacy_id": null,
+                "description": "Kremil-S Advance Tab (5+1 Promo)",
+                "uom_code": "Pack",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 106.52
+            },
+            {
+                "line_no": 9,
+                "item_legacy_id": null,
+                "description": "Pharex Vitamin B1+B6+B12 Tab (17+3 Tipid Pack) w",
+                "uom_code": "Pack",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 82.48
+            },
+            {
+                "line_no": 10,
+                "item_legacy_id": null,
+                "description": "Revicon Forte Flex (11+1 Promo Pack) w",
+                "uom_code": "Pack",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 60.8
+            },
+            {
+                "line_no": 11,
+                "item_legacy_id": null,
+                "description": "Rexidol Forte 500mg\/65mg Tab w",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 5.6
+            },
+            {
+                "line_no": 12,
+                "item_legacy_id": null,
+                "description": "Kremil-S Chewable Tab (5+1 Promo) w",
+                "uom_code": "Pack",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 43.84
+            }
+        ],
+        "journal_lines": [],
+        "stock_moves": [],
+        "cost_layers": [],
+        "cost_consumptions": []
+    },
+    "expectations": {
+        "has_gl_lines": false,
+        "has_stock_moves": false,
+        "line_count": 12,
+        "gl_balanced": true,
+        "stock_qty_sum": 0
+    }
+}

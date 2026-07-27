@@ -1,0 +1,63 @@
+{
+    "id": "PO-9158",
+    "doc": "PO",
+    "trno": 9158,
+    "mapped": {
+        "document": {
+            "document_type_code": "PO",
+            "number": "PO0000000000007",
+            "doc_date": "2021-03-24",
+            "due_date": "2021-04-23",
+            "status": "posted",
+            "party_snapshot": {
+                "name": "ZUELLIG PHARMA CORP.",
+                "address": "DR.F.E. ZUELLIG AVE. MANDAUE CITY, CEBU",
+                "shipto": ""
+            },
+            "remarks": "",
+            "legacy_trno": 9158,
+            "has_gl_lines": false,
+            "stock_direction": "none"
+        },
+        "document_lines": [
+            {
+                "line_no": 1,
+                "item_legacy_id": null,
+                "description": "Concerta 18mg Tab",
+                "uom_code": "Bot",
+                "qty": 90,
+                "unit_price": 166.56,
+                "net_amount": 0
+            },
+            {
+                "line_no": 2,
+                "item_legacy_id": null,
+                "description": "Concerta 36mg Tab",
+                "uom_code": "Bot",
+                "qty": 60,
+                "unit_price": 205.62,
+                "net_amount": 0
+            },
+            {
+                "line_no": 3,
+                "item_legacy_id": null,
+                "description": "Concerta 27mg Tab",
+                "uom_code": "Bot",
+                "qty": 30,
+                "unit_price": 186.09,
+                "net_amount": 0
+            }
+        ],
+        "journal_lines": [],
+        "stock_moves": [],
+        "cost_layers": [],
+        "cost_consumptions": []
+    },
+    "expectations": {
+        "has_gl_lines": false,
+        "has_stock_moves": false,
+        "line_count": 3,
+        "gl_balanced": true,
+        "stock_qty_sum": 180
+    }
+}

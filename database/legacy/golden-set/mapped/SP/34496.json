@@ -1,0 +1,63 @@
+{
+    "id": "SP-34496",
+    "doc": "SP",
+    "trno": 34496,
+    "mapped": {
+        "document": {
+            "document_type_code": "SP",
+            "number": "SP0000000001203",
+            "doc_date": "2024-08-28",
+            "due_date": "1900-01-01",
+            "status": "posted",
+            "party_snapshot": {
+                "name": "*",
+                "address": "",
+                "shipto": ""
+            },
+            "remarks": "",
+            "legacy_trno": 34496,
+            "has_gl_lines": false,
+            "stock_direction": "none"
+        },
+        "document_lines": [
+            {
+                "line_no": 1,
+                "item_legacy_id": null,
+                "description": "Prime Health Colostrum 2g Sachet ",
+                "uom_code": "Box",
+                "qty": 30,
+                "unit_price": 50,
+                "net_amount": 0
+            },
+            {
+                "line_no": 2,
+                "item_legacy_id": null,
+                "description": "Warik 2.5mg Tab w",
+                "uom_code": "Box",
+                "qty": 30,
+                "unit_price": 19.423333,
+                "net_amount": 0
+            },
+            {
+                "line_no": 3,
+                "item_legacy_id": null,
+                "description": "Forair 125 25mcg\/125mcg MDI 120D ",
+                "uom_code": "Inh",
+                "qty": 1,
+                "unit_price": 414.4,
+                "net_amount": 0
+            }
+        ],
+        "journal_lines": [],
+        "stock_moves": [],
+        "cost_layers": [],
+        "cost_consumptions": []
+    },
+    "expectations": {
+        "has_gl_lines": false,
+        "has_stock_moves": false,
+        "line_count": 3,
+        "gl_balanced": true,
+        "stock_qty_sum": 61
+    }
+}

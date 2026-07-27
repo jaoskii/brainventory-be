@@ -1,0 +1,141 @@
+{
+    "id": "CM-473047",
+    "doc": "CM",
+    "trno": 473047,
+    "mapped": {
+        "document": {
+            "document_type_code": "CM",
+            "number": "SR0000000001775",
+            "doc_date": "2024-08-29",
+            "due_date": null,
+            "status": "posted",
+            "party_legacy_id": 18770,
+            "party_snapshot": {
+                "name": "ORCHID SHIPPING SERVICES CORP.  #",
+                "address": "Tisa, Cebu City",
+                "shipto": ""
+            },
+            "warehouse_legacy_id": 8803,
+            "currency_code": "PHP",
+            "fx_rate": 0,
+            "vat_type": "",
+            "remarks": "ORCHID SHIPPING SERVICES CORP.  # Payment Type: CASH   Total: (2,988.00)   Payment: 0.00   Change: 0.00   Discount: 0.00",
+            "refs": {
+                "ourref": "UPPos1",
+                "yourref": "RT0000000001772",
+                "waybill": ""
+            },
+            "legacy_trno": 473047
+        },
+        "document_lines": [
+            {
+                "line_no": 1,
+                "item_legacy_id": 6263,
+                "description": "Trombocil 50mg Tab w",
+                "uom_code": "Tab",
+                "qty": 100,
+                "unit_price": 0,
+                "net_amount": 29.88,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": null,
+                "source_legacy": {
+                    "refx": 0,
+                    "linex": 0
+                }
+            }
+        ],
+        "journal_lines": [
+            {
+                "line_no": 2,
+                "account_legacy_id": 4879,
+                "account_name": "Cash For Deposit",
+                "party_legacy_id": 18770,
+                "debit": 0,
+                "credit": 2988,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": "Regular"
+            },
+            {
+                "line_no": 3,
+                "account_legacy_id": 4934,
+                "account_name": "Sales Return",
+                "party_legacy_id": 18770,
+                "debit": 3414.86,
+                "credit": 0,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": "Regular"
+            },
+            {
+                "line_no": 4,
+                "account_legacy_id": 4936,
+                "account_name": "Sales Discount",
+                "party_legacy_id": 18770,
+                "debit": 0,
+                "credit": 747,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": "Regular"
+            },
+            {
+                "line_no": 5,
+                "account_legacy_id": 4921,
+                "account_name": "Output Value Added Tax",
+                "party_legacy_id": 18770,
+                "debit": 320.14,
+                "credit": 0,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": "Regular"
+            }
+        ],
+        "stock_moves": [
+            {
+                "line_no": 1,
+                "item_legacy_id": 6263,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "qty_in": 100,
+                "qty_out": 0,
+                "unit_cost": 0,
+                "expiry_date": null,
+                "transfer_incomplete": false
+            }
+        ],
+        "cost_layers": [
+            {
+                "legacy_trno": 473047,
+                "legacy_line": 1,
+                "item_legacy_id": 6263,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": null,
+                "uom_code": "Tab",
+                "qty_original": 100,
+                "qty_remaining": 100,
+                "unit_cost": 0,
+                "acquired_at": "2024-08-29 00:00:00"
+            }
+        ],
+        "cost_consumptions": [],
+        "consumed_layers_snapshot": []
+    },
+    "expectations": {
+        "has_gl_lines": true,
+        "has_stock_moves": true,
+        "line_count": 1,
+        "gl_line_count": 4,
+        "costing_row_count": 0,
+        "gl_debit_sum": 3735,
+        "gl_credit_sum": 3735,
+        "gl_balanced": true,
+        "stock_qty_sum": 100,
+        "costing_qty_sum": 0
+    }
+}

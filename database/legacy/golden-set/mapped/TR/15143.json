@@ -1,0 +1,144 @@
+{
+    "id": "TR-15143",
+    "doc": "TR",
+    "trno": 15143,
+    "mapped": {
+        "document": {
+            "document_type_code": "TR",
+            "number": "TR0000000000235",
+            "doc_date": "2021-12-08",
+            "due_date": null,
+            "status": "posted",
+            "party_snapshot": {
+                "name": "STORE AREA",
+                "address": "",
+                "shipto": ""
+            },
+            "remarks": "New Arrival 12\/08\/21",
+            "legacy_trno": 15143,
+            "has_gl_lines": false,
+            "stock_direction": "none"
+        },
+        "document_lines": [
+            {
+                "line_no": 1,
+                "item_legacy_id": null,
+                "description": "Fleet Enema (Adult) 19g\/7g\/118ml Sol`n 133ml",
+                "uom_code": "Bot",
+                "qty": 30,
+                "unit_price": 0,
+                "net_amount": 0
+            },
+            {
+                "line_no": 2,
+                "item_legacy_id": null,
+                "description": "Clariget 125mg\/5ml Susp 50ml",
+                "uom_code": "Bot",
+                "qty": 2,
+                "unit_price": 0,
+                "net_amount": 0
+            },
+            {
+                "line_no": 3,
+                "item_legacy_id": null,
+                "description": "Lopicard 10mg Tab (E)",
+                "uom_code": "Box",
+                "qty": 80,
+                "unit_price": 0,
+                "net_amount": 0
+            },
+            {
+                "line_no": 4,
+                "item_legacy_id": null,
+                "description": "Getzar 50mg FCTab (E)",
+                "uom_code": "Box",
+                "qty": 200,
+                "unit_price": 0,
+                "net_amount": 0
+            },
+            {
+                "line_no": 5,
+                "item_legacy_id": null,
+                "description": "Lopicard 5mg Tab (E)",
+                "uom_code": "Box",
+                "qty": 20,
+                "unit_price": 0,
+                "net_amount": 0
+            },
+            {
+                "line_no": 6,
+                "item_legacy_id": null,
+                "description": "Zolid Plus 15mg\/500mg FCTab (E)",
+                "uom_code": "Box",
+                "qty": 196,
+                "unit_price": 0,
+                "net_amount": 0
+            },
+            {
+                "line_no": 7,
+                "item_legacy_id": null,
+                "description": "Simvoget 20mg FCTab (E)",
+                "uom_code": "Box",
+                "qty": 50,
+                "unit_price": 0,
+                "net_amount": 0
+            },
+            {
+                "line_no": 8,
+                "item_legacy_id": null,
+                "description": "Simvoget 40mg FCTab (E)",
+                "uom_code": "Box",
+                "qty": 50,
+                "unit_price": 0,
+                "net_amount": 0
+            },
+            {
+                "line_no": 9,
+                "item_legacy_id": null,
+                "description": "Tenofo-B 300mg FCTab",
+                "uom_code": "Bot",
+                "qty": 360,
+                "unit_price": 0,
+                "net_amount": 0
+            },
+            {
+                "line_no": 10,
+                "item_legacy_id": null,
+                "description": "Montiget 5mg Chewable Tab",
+                "uom_code": "Box",
+                "qty": 210,
+                "unit_price": 0,
+                "net_amount": 0
+            },
+            {
+                "line_no": 11,
+                "item_legacy_id": null,
+                "description": "Risek 20mg Cap",
+                "uom_code": "Box",
+                "qty": 140,
+                "unit_price": 0,
+                "net_amount": 0
+            },
+            {
+                "line_no": 12,
+                "item_legacy_id": null,
+                "description": "Montiget 4mg Granules",
+                "uom_code": "Box",
+                "qty": 98,
+                "unit_price": 0,
+                "net_amount": 0
+            }
+        ],
+        "journal_lines": [],
+        "stock_moves": [],
+        "cost_layers": [],
+        "cost_consumptions": []
+    },
+    "expectations": {
+        "has_gl_lines": false,
+        "has_stock_moves": false,
+        "line_count": 12,
+        "gl_balanced": true,
+        "stock_qty_sum": 1436
+    }
+}

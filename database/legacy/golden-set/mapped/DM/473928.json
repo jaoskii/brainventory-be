@@ -1,0 +1,132 @@
+{
+    "id": "DM-473928",
+    "doc": "DM",
+    "trno": 473928,
+    "mapped": {
+        "document": {
+            "document_type_code": "DM",
+            "number": "DM0000000002582",
+            "doc_date": "2024-08-27",
+            "due_date": "2024-09-26",
+            "status": "posted",
+            "party_legacy_id": 8288,
+            "party_snapshot": {
+                "name": "ZUELLIG PHARMA CORP.",
+                "address": "DR.F.E. ZUELLIG AVE. MANDAUE CITY, CEBU",
+                "shipto": ""
+            },
+            "warehouse_legacy_id": 18218,
+            "currency_code": "PHP",
+            "fx_rate": 1,
+            "vat_type": "",
+            "remarks": "",
+            "refs": {
+                "ourref": "",
+                "yourref": "4032182351",
+                "waybill": ""
+            },
+            "legacy_trno": 473928
+        },
+        "document_lines": [
+            {
+                "line_no": 1,
+                "item_legacy_id": 3540,
+                "description": "Lyrica 150mg Cap (E)",
+                "uom_code": "Box",
+                "qty": 0,
+                "unit_price": 122.207857,
+                "net_amount": 122.207857,
+                "warehouse_legacy_id": 18218,
+                "location_code": "",
+                "expiry_date": "2024-07-01",
+                "source_legacy": {
+                    "refx": 0,
+                    "linex": 0
+                }
+            }
+        ],
+        "journal_lines": [
+            {
+                "line_no": 1,
+                "account_legacy_id": 4899,
+                "account_name": "Merchandise Inventory",
+                "party_legacy_id": 18218,
+                "debit": 0,
+                "credit": 27374.56,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": ""
+            },
+            {
+                "line_no": 2,
+                "account_legacy_id": 4915,
+                "account_name": "A\/P - Trade",
+                "party_legacy_id": 8288,
+                "debit": 27374.56,
+                "credit": 0,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": ""
+            },
+            {
+                "line_no": 3,
+                "account_legacy_id": 4942,
+                "account_name": "Gain\/Loss On Purchase Return Cost",
+                "party_legacy_id": 18218,
+                "debit": 0,
+                "credit": 0,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": ""
+            }
+        ],
+        "stock_moves": [
+            {
+                "line_no": 1,
+                "item_legacy_id": 3540,
+                "warehouse_legacy_id": 18218,
+                "location_code": "",
+                "qty_in": 0,
+                "qty_out": 0,
+                "unit_cost": 0,
+                "expiry_date": "2024-07-01",
+                "transfer_incomplete": false
+            }
+        ],
+        "cost_layers": [],
+        "cost_consumptions": [
+            {
+                "outbound_legacy_trno": 473928,
+                "outbound_line": 1,
+                "layer_legacy_trno": 445661,
+                "layer_legacy_line": 29,
+                "qty": 224,
+                "item_legacy_id": 3540,
+                "warehouse_legacy_id": 18218
+            }
+        ],
+        "consumed_layers_snapshot": [
+            {
+                "legacy_trno": 445661,
+                "legacy_line": 29,
+                "qty_remaining_at_extract": 0,
+                "unit_cost": 122.207857
+            }
+        ]
+    },
+    "expectations": {
+        "has_gl_lines": true,
+        "has_stock_moves": true,
+        "line_count": 1,
+        "gl_line_count": 3,
+        "costing_row_count": 1,
+        "gl_debit_sum": 27374.56,
+        "gl_credit_sum": 27374.56,
+        "gl_balanced": true,
+        "stock_qty_sum": 0,
+        "costing_qty_sum": 224
+    }
+}

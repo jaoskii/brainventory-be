@@ -1,0 +1,162 @@
+{
+    "id": "SO-34582",
+    "doc": "SO",
+    "trno": 34582,
+    "mapped": {
+        "document": {
+            "document_type_code": "SO",
+            "number": "SO0000000032299",
+            "doc_date": "2024-09-02",
+            "due_date": null,
+            "status": "posted",
+            "party_snapshot": {
+                "name": "RAQUEL U. ACEBEDO   ",
+                "address": "San Isidro, San Francisco, Cebu",
+                "shipto": ""
+            },
+            "remarks": "",
+            "legacy_trno": 34582,
+            "has_gl_lines": false,
+            "stock_direction": "none"
+        },
+        "document_lines": [
+            {
+                "line_no": 1,
+                "item_legacy_id": null,
+                "description": "Pregmax M-75 75mg\/750mcg Cap (E) w",
+                "uom_code": "Cap",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 32.928
+            },
+            {
+                "line_no": 2,
+                "item_legacy_id": null,
+                "description": "Proglin 50mg Tab (E) w",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 28.728
+            },
+            {
+                "line_no": 3,
+                "item_legacy_id": null,
+                "description": "Micardis 40mg Tab ^10.71 (E) ",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 25.724449
+            },
+            {
+                "line_no": 4,
+                "item_legacy_id": null,
+                "description": "Renvela 800mg FCTab @ ^ 6 (E)",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 47.1974
+            },
+            {
+                "line_no": 5,
+                "item_legacy_id": null,
+                "description": "Diamicron MR 60mg Tab (E) w",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 31.542
+            },
+            {
+                "line_no": 6,
+                "item_legacy_id": null,
+                "description": "Fortifer FA Tab w",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 18.2
+            },
+            {
+                "line_no": 7,
+                "item_legacy_id": null,
+                "description": "Ezetrol 10mg Tab (E) #",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 44.982
+            },
+            {
+                "line_no": 8,
+                "item_legacy_id": null,
+                "description": "Roswin 20mg FCTab (E) w",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 48.636
+            },
+            {
+                "line_no": 9,
+                "item_legacy_id": null,
+                "description": "Dilabloc 6.25mg Tab (E)",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 7.056
+            },
+            {
+                "line_no": 10,
+                "item_legacy_id": null,
+                "description": "UHP Sodium Bicarbonate (Supracid) 650mg Tab 100`s w",
+                "uom_code": "Bot",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 172.96
+            },
+            {
+                "line_no": 11,
+                "item_legacy_id": null,
+                "description": "Pantaz 40mg ECTab ",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 36
+            },
+            {
+                "line_no": 12,
+                "item_legacy_id": null,
+                "description": "Mucosta 100mg Tab",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 31.68
+            },
+            {
+                "line_no": 13,
+                "item_legacy_id": null,
+                "description": "BD Ultra-Fine Pen Needle 32Gx4mm (Green)",
+                "uom_code": "Pc",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 15.528
+            },
+            {
+                "line_no": 14,
+                "item_legacy_id": null,
+                "description": "Podevta Solostar 100IU\/ml x 3ml (E) w",
+                "uom_code": "Pen",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 835.4052
+            }
+        ],
+        "journal_lines": [],
+        "stock_moves": [],
+        "cost_layers": [],
+        "cost_consumptions": []
+    },
+    "expectations": {
+        "has_gl_lines": false,
+        "has_stock_moves": false,
+        "line_count": 14,
+        "gl_balanced": true,
+        "stock_qty_sum": 0
+    }
+}

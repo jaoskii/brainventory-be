@@ -1,0 +1,99 @@
+{
+    "id": "TR-13153",
+    "doc": "TR",
+    "trno": 13153,
+    "mapped": {
+        "document": {
+            "document_type_code": "TR",
+            "number": "TR0000000000231",
+            "doc_date": "2021-09-10",
+            "due_date": null,
+            "status": "posted",
+            "party_snapshot": {
+                "name": "STORE AREA",
+                "address": "",
+                "shipto": ""
+            },
+            "remarks": "New Arrival 9\/10\/21",
+            "legacy_trno": 13153,
+            "has_gl_lines": false,
+            "stock_direction": "none"
+        },
+        "document_lines": [
+            {
+                "line_no": 1,
+                "item_legacy_id": null,
+                "description": "Bioflu Tab",
+                "uom_code": "Box",
+                "qty": 3000,
+                "unit_price": 0,
+                "net_amount": 0
+            },
+            {
+                "line_no": 2,
+                "item_legacy_id": null,
+                "description": "Ceelin 100mg\/5ml Syr 60ml",
+                "uom_code": "Bot",
+                "qty": 40,
+                "unit_price": 0,
+                "net_amount": 0
+            },
+            {
+                "line_no": 3,
+                "item_legacy_id": null,
+                "description": "Disudrin 5mg\/1mg\/5ml Syr 60ml",
+                "uom_code": "Bot",
+                "qty": 30,
+                "unit_price": 0,
+                "net_amount": 0
+            },
+            {
+                "line_no": 4,
+                "item_legacy_id": null,
+                "description": "Isoxilan 10mg Tab",
+                "uom_code": "Box",
+                "qty": 160,
+                "unit_price": 0,
+                "net_amount": 0
+            },
+            {
+                "line_no": 5,
+                "item_legacy_id": null,
+                "description": "Fortifer FA Tab",
+                "uom_code": "Box",
+                "qty": 200,
+                "unit_price": 0,
+                "net_amount": 0
+            },
+            {
+                "line_no": 6,
+                "item_legacy_id": null,
+                "description": "Surelax Powder 17g Sachet",
+                "uom_code": "Box",
+                "qty": 21,
+                "unit_price": 0,
+                "net_amount": 0
+            },
+            {
+                "line_no": 7,
+                "item_legacy_id": null,
+                "description": "Idezar 150mg FCTab (E)",
+                "uom_code": "Box",
+                "qty": 140,
+                "unit_price": 0,
+                "net_amount": 0
+            }
+        ],
+        "journal_lines": [],
+        "stock_moves": [],
+        "cost_layers": [],
+        "cost_consumptions": []
+    },
+    "expectations": {
+        "has_gl_lines": false,
+        "has_stock_moves": false,
+        "line_count": 7,
+        "gl_balanced": true,
+        "stock_qty_sum": 3591
+    }
+}

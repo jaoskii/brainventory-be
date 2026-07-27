@@ -1,0 +1,221 @@
+{
+    "id": "CM-471334",
+    "doc": "CM",
+    "trno": 471334,
+    "mapped": {
+        "document": {
+            "document_type_code": "CM",
+            "number": "SR0000000001769",
+            "doc_date": "2024-08-23",
+            "due_date": null,
+            "status": "posted",
+            "party_legacy_id": 18080,
+            "party_snapshot": {
+                "name": "WALK-IN",
+                "address": "",
+                "shipto": ""
+            },
+            "warehouse_legacy_id": 8803,
+            "currency_code": "PHP",
+            "fx_rate": 0,
+            "vat_type": "",
+            "remarks": "WALK-IN Payment Type: CASH   Total: (1,714.20)   Payment: 0.00   Change: 0.00   Discount: 0.00",
+            "refs": {
+                "ourref": "UPPos1",
+                "yourref": "RT0000000001766",
+                "waybill": ""
+            },
+            "legacy_trno": 471334
+        },
+        "document_lines": [
+            {
+                "line_no": 1,
+                "item_legacy_id": 5211,
+                "description": "Rivotril 2mg Tab",
+                "uom_code": "Tab",
+                "qty": 30,
+                "unit_price": 0,
+                "net_amount": 13.96,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": null,
+                "source_legacy": {
+                    "refx": 0,
+                    "linex": 0
+                }
+            },
+            {
+                "line_no": 2,
+                "item_legacy_id": 6440,
+                "description": "Valium 5mg Tab (E)",
+                "uom_code": "Tab",
+                "qty": 30,
+                "unit_price": 0,
+                "net_amount": 10.42,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": null,
+                "source_legacy": {
+                    "refx": 0,
+                    "linex": 0
+                }
+            },
+            {
+                "line_no": 3,
+                "item_legacy_id": 6673,
+                "description": "Xanor 500mcg Tab",
+                "uom_code": "Tab",
+                "qty": 30,
+                "unit_price": 0,
+                "net_amount": 32.76,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": null,
+                "source_legacy": {
+                    "refx": 0,
+                    "linex": 0
+                }
+            }
+        ],
+        "journal_lines": [
+            {
+                "line_no": 2,
+                "account_legacy_id": 4879,
+                "account_name": "Cash For Deposit",
+                "party_legacy_id": 18080,
+                "debit": 0,
+                "credit": 1714.2,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": "Regular"
+            },
+            {
+                "line_no": 3,
+                "account_legacy_id": 4934,
+                "account_name": "Sales Return",
+                "party_legacy_id": 18080,
+                "debit": 1973.83,
+                "credit": 0,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": "Regular"
+            },
+            {
+                "line_no": 4,
+                "account_legacy_id": 4936,
+                "account_name": "Sales Discount",
+                "party_legacy_id": 18080,
+                "debit": 0,
+                "credit": 409.8,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": "Regular"
+            },
+            {
+                "line_no": 5,
+                "account_legacy_id": 4921,
+                "account_name": "Output Value Added Tax",
+                "party_legacy_id": 18080,
+                "debit": 150.17,
+                "credit": 0,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": "Regular"
+            }
+        ],
+        "stock_moves": [
+            {
+                "line_no": 1,
+                "item_legacy_id": 5211,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "qty_in": 30,
+                "qty_out": 0,
+                "unit_cost": 0,
+                "expiry_date": null,
+                "transfer_incomplete": false
+            },
+            {
+                "line_no": 2,
+                "item_legacy_id": 6440,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "qty_in": 30,
+                "qty_out": 0,
+                "unit_cost": 0,
+                "expiry_date": null,
+                "transfer_incomplete": false
+            },
+            {
+                "line_no": 3,
+                "item_legacy_id": 6673,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "qty_in": 30,
+                "qty_out": 0,
+                "unit_cost": 0,
+                "expiry_date": null,
+                "transfer_incomplete": false
+            }
+        ],
+        "cost_layers": [
+            {
+                "legacy_trno": 471334,
+                "legacy_line": 1,
+                "item_legacy_id": 5211,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": null,
+                "uom_code": "Tab",
+                "qty_original": 30,
+                "qty_remaining": 0,
+                "unit_cost": 0,
+                "acquired_at": "2024-08-23 00:00:00"
+            },
+            {
+                "legacy_trno": 471334,
+                "legacy_line": 2,
+                "item_legacy_id": 6440,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": null,
+                "uom_code": "Tab",
+                "qty_original": 30,
+                "qty_remaining": 30,
+                "unit_cost": 0,
+                "acquired_at": "2024-08-23 00:00:00"
+            },
+            {
+                "legacy_trno": 471334,
+                "legacy_line": 3,
+                "item_legacy_id": 6673,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": null,
+                "uom_code": "Tab",
+                "qty_original": 30,
+                "qty_remaining": 0,
+                "unit_cost": 0,
+                "acquired_at": "2024-08-23 00:00:00"
+            }
+        ],
+        "cost_consumptions": [],
+        "consumed_layers_snapshot": []
+    },
+    "expectations": {
+        "has_gl_lines": true,
+        "has_stock_moves": true,
+        "line_count": 3,
+        "gl_line_count": 4,
+        "costing_row_count": 0,
+        "gl_debit_sum": 2124,
+        "gl_credit_sum": 2124,
+        "gl_balanced": true,
+        "stock_qty_sum": 90,
+        "costing_qty_sum": 0
+    }
+}

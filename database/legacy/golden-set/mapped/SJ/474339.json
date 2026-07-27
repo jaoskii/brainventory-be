@@ -1,0 +1,168 @@
+{
+    "id": "SJ-474339",
+    "doc": "SJ",
+    "trno": 474339,
+    "mapped": {
+        "document": {
+            "document_type_code": "SJ",
+            "number": "SJ0000100301963",
+            "doc_date": "2024-09-02",
+            "due_date": null,
+            "status": "posted",
+            "party_legacy_id": 18080,
+            "party_snapshot": {
+                "name": "WALK-IN",
+                "address": "",
+                "shipto": ""
+            },
+            "warehouse_legacy_id": 8803,
+            "currency_code": "PHP",
+            "fx_rate": 0,
+            "vat_type": "",
+            "remarks": "WALK-IN Payment Type: CASH   Total: 216.00   Payment: 500.00   Change: 284.00   Discount: 0.00",
+            "refs": {
+                "ourref": "UPPos1",
+                "yourref": "SI0000000301914",
+                "waybill": ""
+            },
+            "legacy_trno": 474339
+        },
+        "document_lines": [
+            {
+                "line_no": 1,
+                "item_legacy_id": 8421,
+                "description": "Panyawan Coffee Mix 20g Sachet",
+                "uom_code": "Scht",
+                "qty": 0,
+                "unit_price": 13.660714,
+                "net_amount": 18,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": "2026-06-01",
+                "source_legacy": {
+                    "refx": 0,
+                    "linex": 0
+                }
+            }
+        ],
+        "journal_lines": [
+            {
+                "line_no": 1,
+                "account_legacy_id": 4899,
+                "account_name": "Merchandise Inventory",
+                "party_legacy_id": 8803,
+                "debit": 0,
+                "credit": 163.928568,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": ""
+            },
+            {
+                "line_no": 2,
+                "account_legacy_id": 4940,
+                "account_name": "Purchases - Cost Of Goods",
+                "party_legacy_id": 8803,
+                "debit": 163.928568,
+                "credit": 0,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": ""
+            },
+            {
+                "line_no": 3,
+                "account_legacy_id": 4879,
+                "account_name": "Cash For Deposit",
+                "party_legacy_id": 18080,
+                "debit": 216,
+                "credit": 0,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": "Regular"
+            },
+            {
+                "line_no": 4,
+                "account_legacy_id": 4930,
+                "account_name": "SALES ",
+                "party_legacy_id": 18080,
+                "debit": 0,
+                "credit": 246.86,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": "Regular"
+            },
+            {
+                "line_no": 5,
+                "account_legacy_id": 4936,
+                "account_name": "Sales Discount",
+                "party_legacy_id": 18080,
+                "debit": 54,
+                "credit": 0,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": "Regular"
+            },
+            {
+                "line_no": 6,
+                "account_legacy_id": 4921,
+                "account_name": "Output Value Added Tax",
+                "party_legacy_id": 18080,
+                "debit": 0,
+                "credit": 23.14,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": "Regular"
+            }
+        ],
+        "stock_moves": [
+            {
+                "line_no": 1,
+                "item_legacy_id": 8421,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "qty_in": 0,
+                "qty_out": 0,
+                "unit_cost": 0,
+                "expiry_date": "2026-06-01",
+                "transfer_incomplete": false
+            }
+        ],
+        "cost_layers": [],
+        "cost_consumptions": [
+            {
+                "outbound_legacy_trno": 474339,
+                "outbound_line": 1,
+                "layer_legacy_trno": 471458,
+                "layer_legacy_line": 7,
+                "qty": 12,
+                "item_legacy_id": 8421,
+                "warehouse_legacy_id": 8803
+            }
+        ],
+        "consumed_layers_snapshot": [
+            {
+                "legacy_trno": 471458,
+                "legacy_line": 7,
+                "qty_remaining_at_extract": 24,
+                "unit_cost": 13.660714
+            }
+        ]
+    },
+    "expectations": {
+        "has_gl_lines": true,
+        "has_stock_moves": true,
+        "line_count": 1,
+        "gl_line_count": 6,
+        "costing_row_count": 1,
+        "gl_debit_sum": 433.928568,
+        "gl_credit_sum": 433.928568,
+        "gl_balanced": true,
+        "stock_qty_sum": 0,
+        "costing_qty_sum": 12
+    }
+}

@@ -1,0 +1,99 @@
+{
+    "id": "SO-34585",
+    "doc": "SO",
+    "trno": 34585,
+    "mapped": {
+        "document": {
+            "document_type_code": "SO",
+            "number": "SO0000000032302",
+            "doc_date": "2024-09-02",
+            "due_date": null,
+            "status": "posted",
+            "party_snapshot": {
+                "name": "LEOPOLDO LAPON JR.  #   ",
+                "address": "Tagba o, Cebu City",
+                "shipto": ""
+            },
+            "remarks": "",
+            "legacy_trno": 34585,
+            "has_gl_lines": false,
+            "stock_direction": "none"
+        },
+        "document_lines": [
+            {
+                "line_no": 1,
+                "item_legacy_id": null,
+                "description": "Xelevia 100mg Tab @ (E) w",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 38.01
+            },
+            {
+                "line_no": 2,
+                "item_legacy_id": null,
+                "description": "Xarelto 20mg FCTab (E) w",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 152.418
+            },
+            {
+                "line_no": 3,
+                "item_legacy_id": null,
+                "description": "Lanoxin 0.25mg Tab w",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 5.96
+            },
+            {
+                "line_no": 4,
+                "item_legacy_id": null,
+                "description": "Hypace 20mg Tab (E)",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 15.0024
+            },
+            {
+                "line_no": 5,
+                "item_legacy_id": null,
+                "description": "Zyrova 20mg FCTab (E)",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 31.374
+            },
+            {
+                "line_no": 6,
+                "item_legacy_id": null,
+                "description": "Cecon 500mg Chewable Tab w",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 9.24
+            },
+            {
+                "line_no": 7,
+                "item_legacy_id": null,
+                "description": "Neobloc 50mg Tab (E) w",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 4.1076
+            }
+        ],
+        "journal_lines": [],
+        "stock_moves": [],
+        "cost_layers": [],
+        "cost_consumptions": []
+    },
+    "expectations": {
+        "has_gl_lines": false,
+        "has_stock_moves": false,
+        "line_count": 7,
+        "gl_balanced": true,
+        "stock_qty_sum": 0
+    }
+}

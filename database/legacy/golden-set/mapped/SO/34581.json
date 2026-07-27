@@ -1,0 +1,189 @@
+{
+    "id": "SO-34581",
+    "doc": "SO",
+    "trno": 34581,
+    "mapped": {
+        "document": {
+            "document_type_code": "SO",
+            "number": "SO0000000032298",
+            "doc_date": "2024-09-02",
+            "due_date": null,
+            "status": "posted",
+            "party_snapshot": {
+                "name": "FLORENCE G. CESA  #   ",
+                "address": "Alaska, Mambaling, Cebu City",
+                "shipto": ""
+            },
+            "remarks": "",
+            "legacy_trno": 34581,
+            "has_gl_lines": false,
+            "stock_direction": "none"
+        },
+        "document_lines": [
+            {
+                "line_no": 1,
+                "item_legacy_id": null,
+                "description": "Ldnil 10mg FCTab (E) w",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 15.204
+            },
+            {
+                "line_no": 2,
+                "item_legacy_id": null,
+                "description": "Diamicron MR 60mg Tab (E) w",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 31.542
+            },
+            {
+                "line_no": 3,
+                "item_legacy_id": null,
+                "description": "Proglin Met 50mg\/500mg FCTab (E) w",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 31.29
+            },
+            {
+                "line_no": 4,
+                "item_legacy_id": null,
+                "description": "Risdin 4mg Tab (E) w",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 96.348
+            },
+            {
+                "line_no": 5,
+                "item_legacy_id": null,
+                "description": "Generic Cetirizine 10mg Tab w",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 3
+            },
+            {
+                "line_no": 6,
+                "item_legacy_id": null,
+                "description": "Atenurix 40mg FCTab w",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 23.24
+            },
+            {
+                "line_no": 7,
+                "item_legacy_id": null,
+                "description": "Fenoflex 160mg Cap (E) w",
+                "uom_code": "Cap",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 39.69
+            },
+            {
+                "line_no": 8,
+                "item_legacy_id": null,
+                "description": "Generic Atorvastatin 10mg Tab (E) w",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 6.51
+            },
+            {
+                "line_no": 9,
+                "item_legacy_id": null,
+                "description": "Micardis Plus 40mg\/12.5mg Tab ^10.71 (E)",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 25.724449
+            },
+            {
+                "line_no": 10,
+                "item_legacy_id": null,
+                "description": "Arya 3mg Tab (E) w",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 15.708
+            },
+            {
+                "line_no": 11,
+                "item_legacy_id": null,
+                "description": "Saridon Triple Action Tab",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 5.768
+            },
+            {
+                "line_no": 12,
+                "item_legacy_id": null,
+                "description": "Medicol Advance 200mg Softgel Cap w",
+                "uom_code": "Cap",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 6.4
+            },
+            {
+                "line_no": 13,
+                "item_legacy_id": null,
+                "description": "Bioflu Tab (7+1 Promo) w",
+                "uom_code": "Pack",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 58
+            },
+            {
+                "line_no": 14,
+                "item_legacy_id": null,
+                "description": "Biogesic 500mg Tab (8+2 Promo) w",
+                "uom_code": "Pack",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 36
+            },
+            {
+                "line_no": 15,
+                "item_legacy_id": null,
+                "description": "Generic Mefenamic Acid 500mg Cap w",
+                "uom_code": "Cap",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 2.4
+            },
+            {
+                "line_no": 16,
+                "item_legacy_id": null,
+                "description": "Kremil-S Chewable Tab (5+1 Promo) w",
+                "uom_code": "Pack",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 45.4
+            },
+            {
+                "line_no": 17,
+                "item_legacy_id": null,
+                "description": "Neozep Forte Tab (8+2 Promo) w",
+                "uom_code": "Pack",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 50.4
+            }
+        ],
+        "journal_lines": [],
+        "stock_moves": [],
+        "cost_layers": [],
+        "cost_consumptions": []
+    },
+    "expectations": {
+        "has_gl_lines": false,
+        "has_stock_moves": false,
+        "line_count": 17,
+        "gl_balanced": true,
+        "stock_qty_sum": 0
+    }
+}

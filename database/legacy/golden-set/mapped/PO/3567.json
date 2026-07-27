@@ -1,0 +1,45 @@
+{
+    "id": "PO-3567",
+    "doc": "PO",
+    "trno": 3567,
+    "mapped": {
+        "document": {
+            "document_type_code": "PO",
+            "number": "PO0000000000002",
+            "doc_date": "2020-07-08",
+            "due_date": "2020-08-07",
+            "status": "posted",
+            "party_snapshot": {
+                "name": "ZUELLIG PHARMA CORP.",
+                "address": "DR.F.E. ZUELLIG AVE. MANDAUE CITY, CEBU",
+                "shipto": ""
+            },
+            "remarks": "",
+            "legacy_trno": 3567,
+            "has_gl_lines": false,
+            "stock_direction": "none"
+        },
+        "document_lines": [
+            {
+                "line_no": 1,
+                "item_legacy_id": null,
+                "description": "Concerta 18mg Tab",
+                "uom_code": "Bot",
+                "qty": 90,
+                "unit_price": 179.514667,
+                "net_amount": 0
+            }
+        ],
+        "journal_lines": [],
+        "stock_moves": [],
+        "cost_layers": [],
+        "cost_consumptions": []
+    },
+    "expectations": {
+        "has_gl_lines": false,
+        "has_stock_moves": false,
+        "line_count": 1,
+        "gl_balanced": true,
+        "stock_qty_sum": 90
+    }
+}

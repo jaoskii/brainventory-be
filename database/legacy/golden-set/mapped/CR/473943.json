@@ -1,0 +1,122 @@
+{
+    "id": "CR-473943",
+    "doc": "CR",
+    "trno": 473943,
+    "mapped": {
+        "document": {
+            "document_type_code": "CR",
+            "number": "CP0000000024464",
+            "doc_date": "2024-09-02",
+            "due_date": "1900-01-01",
+            "status": "posted",
+            "party_legacy_id": 14009,
+            "party_snapshot": {
+                "name": "GLENDA DOTILLOS  ",
+                "address": "Sogod, Cebu",
+                "shipto": ""
+            },
+            "warehouse_legacy_id": 18214,
+            "currency_code": "PHP",
+            "fx_rate": 1,
+            "vat_type": "",
+            "remarks": "",
+            "refs": {
+                "ourref": "",
+                "yourref": "",
+                "waybill": ""
+            },
+            "legacy_trno": 473943
+        },
+        "document_lines": [],
+        "journal_lines": [
+            {
+                "line_no": 1,
+                "account_legacy_id": 4887,
+                "account_name": "A\/R - Trade",
+                "party_legacy_id": 14009,
+                "debit": 0,
+                "credit": 2903.8,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": ""
+            },
+            {
+                "line_no": 2,
+                "account_legacy_id": 4887,
+                "account_name": "A\/R - Trade",
+                "party_legacy_id": 14009,
+                "debit": 0,
+                "credit": 108,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": ""
+            },
+            {
+                "line_no": 3,
+                "account_legacy_id": 4887,
+                "account_name": "A\/R - Trade",
+                "party_legacy_id": 14009,
+                "debit": 0,
+                "credit": 734.7,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": ""
+            },
+            {
+                "line_no": 4,
+                "account_legacy_id": 4887,
+                "account_name": "A\/R - Trade",
+                "party_legacy_id": 14009,
+                "debit": 0,
+                "credit": 335.38,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": ""
+            },
+            {
+                "line_no": 5,
+                "account_legacy_id": 4887,
+                "account_name": "A\/R - Trade",
+                "party_legacy_id": 14009,
+                "debit": 0,
+                "credit": 918.12,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": ""
+            },
+            {
+                "line_no": 6,
+                "account_legacy_id": 4878,
+                "account_name": "Cash on Hand",
+                "party_legacy_id": 14009,
+                "debit": 5000,
+                "credit": 0,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": ""
+            }
+        ],
+        "stock_moves": [],
+        "cost_layers": [],
+        "cost_consumptions": [],
+        "consumed_layers_snapshot": []
+    },
+    "expectations": {
+        "has_gl_lines": true,
+        "has_stock_moves": false,
+        "line_count": 0,
+        "gl_line_count": 6,
+        "costing_row_count": 0,
+        "gl_debit_sum": 5000,
+        "gl_credit_sum": 5000,
+        "gl_balanced": true,
+        "stock_qty_sum": 0,
+        "costing_qty_sum": 0
+    }
+}

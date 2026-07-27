@@ -1,0 +1,153 @@
+{
+    "id": "RR-474020",
+    "doc": "RR",
+    "trno": 474020,
+    "mapped": {
+        "document": {
+            "document_type_code": "RR",
+            "number": "RR0000000020510",
+            "doc_date": "2024-08-29",
+            "due_date": "2024-09-28",
+            "status": "posted",
+            "party_legacy_id": 8282,
+            "party_snapshot": {
+                "name": "METRO DRUG, INC.",
+                "address": "MANALAC AVENUE, TAGUIG, METRO MANILA",
+                "shipto": ""
+            },
+            "warehouse_legacy_id": 8802,
+            "currency_code": "PHP",
+            "fx_rate": 1,
+            "vat_type": "VATABLE",
+            "remarks": "",
+            "refs": {
+                "ourref": "",
+                "yourref": "1005875571",
+                "waybill": ""
+            },
+            "legacy_trno": 474020
+        },
+        "document_lines": [
+            {
+                "line_no": 1,
+                "item_legacy_id": 5866,
+                "description": "Stresstabs w\/ Iron 600mg Tab",
+                "uom_code": "Box",
+                "qty": 2400,
+                "unit_price": 9.309464,
+                "net_amount": 0,
+                "warehouse_legacy_id": 8802,
+                "location_code": "",
+                "expiry_date": "2026-12-01",
+                "source_legacy": {
+                    "refx": 0,
+                    "linex": 0
+                }
+            }
+        ],
+        "journal_lines": [
+            {
+                "line_no": 1,
+                "account_legacy_id": 4899,
+                "account_name": "Merchandise Inventory",
+                "party_legacy_id": 8802,
+                "debit": 25023.84,
+                "credit": 0,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": ""
+            },
+            {
+                "line_no": 2,
+                "account_legacy_id": 4940,
+                "account_name": "Purchases - Cost Of Goods",
+                "party_legacy_id": 8802,
+                "debit": 0,
+                "credit": 25023.84,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": ""
+            },
+            {
+                "line_no": 3,
+                "account_legacy_id": 4939,
+                "account_name": "Purchases",
+                "party_legacy_id": 8802,
+                "debit": 22342.71,
+                "credit": 0,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": ""
+            },
+            {
+                "line_no": 4,
+                "account_legacy_id": 4900,
+                "account_name": "Input Value Added Tax",
+                "party_legacy_id": 8282,
+                "debit": 2681.13,
+                "credit": 0,
+                "base_debit": 2681.13,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": ""
+            },
+            {
+                "line_no": 5,
+                "account_legacy_id": 4915,
+                "account_name": "A\/P - Trade",
+                "party_legacy_id": 8282,
+                "debit": 0,
+                "credit": 25023.84,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": "1005875571"
+            }
+        ],
+        "stock_moves": [
+            {
+                "line_no": 1,
+                "item_legacy_id": 5866,
+                "warehouse_legacy_id": 8802,
+                "location_code": "",
+                "qty_in": 2400,
+                "qty_out": 0,
+                "unit_cost": 1042.66,
+                "expiry_date": "2026-12-01",
+                "transfer_incomplete": false
+            }
+        ],
+        "cost_layers": [
+            {
+                "legacy_trno": 474020,
+                "legacy_line": 1,
+                "item_legacy_id": 5866,
+                "warehouse_legacy_id": 8802,
+                "location_code": "",
+                "expiry_date": "2026-12-01",
+                "uom_code": "Box",
+                "qty_original": 2400,
+                "qty_remaining": 2400,
+                "unit_cost": 9.309464,
+                "acquired_at": "2024-08-29 00:00:00"
+            }
+        ],
+        "cost_consumptions": [],
+        "consumed_layers_snapshot": []
+    },
+    "expectations": {
+        "has_gl_lines": true,
+        "has_stock_moves": true,
+        "line_count": 1,
+        "gl_line_count": 5,
+        "costing_row_count": 0,
+        "gl_debit_sum": 50047.68,
+        "gl_credit_sum": 50047.68,
+        "gl_balanced": true,
+        "stock_qty_sum": 2400,
+        "costing_qty_sum": 0
+    }
+}

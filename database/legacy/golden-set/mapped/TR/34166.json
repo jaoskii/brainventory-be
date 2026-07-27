@@ -1,0 +1,45 @@
+{
+    "id": "TR-34166",
+    "doc": "TR",
+    "trno": 34166,
+    "mapped": {
+        "document": {
+            "document_type_code": "TR",
+            "number": "TR0000000000237",
+            "doc_date": "2024-08-13",
+            "due_date": null,
+            "status": "posted",
+            "party_snapshot": {
+                "name": "STORE AREA",
+                "address": "",
+                "shipto": ""
+            },
+            "remarks": "",
+            "legacy_trno": 34166,
+            "has_gl_lines": false,
+            "stock_direction": "none"
+        },
+        "document_lines": [
+            {
+                "line_no": 1,
+                "item_legacy_id": null,
+                "description": "Ozempic 1mg\/0.74ml PFP (E) w",
+                "uom_code": "Box",
+                "qty": 1,
+                "unit_price": 0,
+                "net_amount": 0
+            }
+        ],
+        "journal_lines": [],
+        "stock_moves": [],
+        "cost_layers": [],
+        "cost_consumptions": []
+    },
+    "expectations": {
+        "has_gl_lines": false,
+        "has_stock_moves": false,
+        "line_count": 1,
+        "gl_balanced": true,
+        "stock_qty_sum": 1
+    }
+}

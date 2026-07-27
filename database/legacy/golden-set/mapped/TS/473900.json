@@ -1,0 +1,218 @@
+{
+    "id": "TS-473900",
+    "doc": "TS",
+    "trno": 473900,
+    "mapped": {
+        "document": {
+            "document_type_code": "TS",
+            "number": "TS0000000005448",
+            "doc_date": "2024-09-02",
+            "due_date": null,
+            "status": "posted",
+            "party_legacy_id": 18218,
+            "party_snapshot": {
+                "name": "BO STORAGE",
+                "address": "For Pending Returns Use Only. Not an Actual Area. Not for Sales Use",
+                "shipto": ""
+            },
+            "warehouse_legacy_id": 8803,
+            "currency_code": "PHP",
+            "fx_rate": 1,
+            "vat_type": "",
+            "remarks": "",
+            "refs": {
+                "ourref": "",
+                "yourref": "",
+                "waybill": ""
+            },
+            "legacy_trno": 473900
+        },
+        "document_lines": [
+            {
+                "line_no": 1,
+                "item_legacy_id": 3597,
+                "description": "Manteca De Cacao",
+                "uom_code": "Tin",
+                "qty": 0,
+                "unit_price": 11.705357,
+                "net_amount": 0,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": "2027-05-01",
+                "source_legacy": {
+                    "refx": 0,
+                    "linex": 0
+                }
+            },
+            {
+                "line_no": 2,
+                "item_legacy_id": 2974,
+                "description": "IPI Sulfur Soap w\/ Moisturizer 80g",
+                "uom_code": "Bar",
+                "qty": 0,
+                "unit_price": 31.5875,
+                "net_amount": 0,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": "2028-06-01",
+                "source_legacy": {
+                    "refx": 0,
+                    "linex": 0
+                }
+            },
+            {
+                "line_no": 3,
+                "item_legacy_id": 3597,
+                "description": "Manteca De Cacao",
+                "uom_code": "Tin",
+                "qty": 12,
+                "unit_price": 11.705357,
+                "net_amount": 0,
+                "warehouse_legacy_id": 18218,
+                "location_code": "",
+                "expiry_date": "2027-05-01",
+                "source_legacy": {
+                    "refx": 0,
+                    "linex": 0
+                }
+            },
+            {
+                "line_no": 4,
+                "item_legacy_id": 2974,
+                "description": "IPI Sulfur Soap w\/ Moisturizer 80g",
+                "uom_code": "Bar",
+                "qty": 1,
+                "unit_price": 31.5875,
+                "net_amount": 0,
+                "warehouse_legacy_id": 18218,
+                "location_code": "",
+                "expiry_date": "2028-06-01",
+                "source_legacy": {
+                    "refx": 0,
+                    "linex": 0
+                }
+            }
+        ],
+        "journal_lines": [],
+        "stock_moves": [
+            {
+                "line_no": 1,
+                "item_legacy_id": 3597,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "qty_in": 0,
+                "qty_out": 0,
+                "unit_cost": 0,
+                "expiry_date": "2027-05-01",
+                "transfer_incomplete": true
+            },
+            {
+                "line_no": 2,
+                "item_legacy_id": 2974,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "qty_in": 0,
+                "qty_out": 0,
+                "unit_cost": 0,
+                "expiry_date": "2028-06-01",
+                "transfer_incomplete": true
+            },
+            {
+                "line_no": 3,
+                "item_legacy_id": 3597,
+                "warehouse_legacy_id": 18218,
+                "location_code": "",
+                "qty_in": 0,
+                "qty_out": 0,
+                "unit_cost": 0,
+                "expiry_date": "2027-05-01",
+                "transfer_incomplete": true
+            },
+            {
+                "line_no": 4,
+                "item_legacy_id": 2974,
+                "warehouse_legacy_id": 18218,
+                "location_code": "",
+                "qty_in": 0,
+                "qty_out": 0,
+                "unit_cost": 0,
+                "expiry_date": "2028-06-01",
+                "transfer_incomplete": true
+            }
+        ],
+        "cost_layers": [
+            {
+                "legacy_trno": 473900,
+                "legacy_line": 3,
+                "item_legacy_id": 3597,
+                "warehouse_legacy_id": 18218,
+                "location_code": "",
+                "expiry_date": "2027-05-01",
+                "uom_code": "Tin",
+                "qty_original": 12,
+                "qty_remaining": 12,
+                "unit_cost": 11.705357,
+                "acquired_at": "2024-09-02 00:00:00"
+            },
+            {
+                "legacy_trno": 473900,
+                "legacy_line": 4,
+                "item_legacy_id": 2974,
+                "warehouse_legacy_id": 18218,
+                "location_code": "",
+                "expiry_date": "2028-06-01",
+                "uom_code": "Bar",
+                "qty_original": 1,
+                "qty_remaining": 1,
+                "unit_cost": 31.5875,
+                "acquired_at": "2024-09-02 00:00:00"
+            }
+        ],
+        "cost_consumptions": [
+            {
+                "outbound_legacy_trno": 473900,
+                "outbound_line": 1,
+                "layer_legacy_trno": 446824,
+                "layer_legacy_line": 5,
+                "qty": 12,
+                "item_legacy_id": 3597,
+                "warehouse_legacy_id": 8803
+            },
+            {
+                "outbound_legacy_trno": 473900,
+                "outbound_line": 2,
+                "layer_legacy_trno": 356837,
+                "layer_legacy_line": 4,
+                "qty": 1,
+                "item_legacy_id": 2974,
+                "warehouse_legacy_id": 8803
+            }
+        ],
+        "consumed_layers_snapshot": [
+            {
+                "legacy_trno": 446824,
+                "legacy_line": 5,
+                "qty_remaining_at_extract": 47,
+                "unit_cost": 11.705357
+            },
+            {
+                "legacy_trno": 356837,
+                "legacy_line": 4,
+                "qty_remaining_at_extract": 4,
+                "unit_cost": 31.5875
+            }
+        ]
+    },
+    "expectations": {
+        "has_gl_lines": false,
+        "has_stock_moves": true,
+        "line_count": 4,
+        "gl_line_count": 0,
+        "costing_row_count": 2,
+        "gl_debit_sum": 0,
+        "gl_credit_sum": 0,
+        "gl_balanced": true,
+        "stock_qty_sum": 13,
+        "costing_qty_sum": 13
+    }
+}

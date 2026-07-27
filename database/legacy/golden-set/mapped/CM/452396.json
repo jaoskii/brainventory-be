@@ -1,0 +1,141 @@
+{
+    "id": "CM-452396",
+    "doc": "CM",
+    "trno": 452396,
+    "mapped": {
+        "document": {
+            "document_type_code": "CM",
+            "number": "CM0000000001107",
+            "doc_date": "2024-06-27",
+            "due_date": "1900-01-01",
+            "status": "posted",
+            "party_legacy_id": 11462,
+            "party_snapshot": {
+                "name": "ADVENTIST HOSPITAL - CEBU  ",
+                "address": "400 Tres de Abril St., San Nicolas, Proper, Cebu City",
+                "shipto": ""
+            },
+            "warehouse_legacy_id": 8803,
+            "currency_code": "PHP",
+            "fx_rate": 1,
+            "vat_type": "",
+            "remarks": "",
+            "refs": {
+                "ourref": "",
+                "yourref": "",
+                "waybill": ""
+            },
+            "legacy_trno": 452396
+        },
+        "document_lines": [
+            {
+                "line_no": 1,
+                "item_legacy_id": 5174,
+                "description": "Rhea Propylthiouracil 50mg Tab w",
+                "uom_code": "Tab",
+                "qty": 100,
+                "unit_price": 7.955357,
+                "net_amount": 9.72,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": "2025-09-01",
+                "source_legacy": {
+                    "refx": 448555,
+                    "linex": 1
+                }
+            }
+        ],
+        "journal_lines": [
+            {
+                "line_no": 1,
+                "account_legacy_id": 4899,
+                "account_name": "Merchandise Inventory",
+                "party_legacy_id": 8803,
+                "debit": 795.54,
+                "credit": 0,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": ""
+            },
+            {
+                "line_no": 2,
+                "account_legacy_id": 4940,
+                "account_name": "Purchases - Cost Of Goods",
+                "party_legacy_id": 8803,
+                "debit": 0,
+                "credit": 795.54,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": ""
+            },
+            {
+                "line_no": 3,
+                "account_legacy_id": 4934,
+                "account_name": "Sales Return",
+                "party_legacy_id": 11462,
+                "debit": 972,
+                "credit": 0,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": ""
+            },
+            {
+                "line_no": 4,
+                "account_legacy_id": 4879,
+                "account_name": "Cash For Deposit",
+                "party_legacy_id": 11462,
+                "debit": 0,
+                "credit": 972,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": ""
+            }
+        ],
+        "stock_moves": [
+            {
+                "line_no": 1,
+                "item_legacy_id": 5174,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "qty_in": 100,
+                "qty_out": 0,
+                "unit_cost": 0,
+                "expiry_date": "2025-09-01",
+                "transfer_incomplete": false
+            }
+        ],
+        "cost_layers": [
+            {
+                "legacy_trno": 452396,
+                "legacy_line": 1,
+                "item_legacy_id": 5174,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": "2025-09-01",
+                "uom_code": "Tab",
+                "qty_original": 100,
+                "qty_remaining": 100,
+                "unit_cost": 7.955357,
+                "acquired_at": "2024-06-27 00:00:00"
+            }
+        ],
+        "cost_consumptions": [],
+        "consumed_layers_snapshot": []
+    },
+    "expectations": {
+        "has_gl_lines": true,
+        "has_stock_moves": true,
+        "line_count": 1,
+        "gl_line_count": 4,
+        "costing_row_count": 0,
+        "gl_debit_sum": 1767.54,
+        "gl_credit_sum": 1767.54,
+        "gl_balanced": true,
+        "stock_qty_sum": 100,
+        "costing_qty_sum": 0
+    }
+}

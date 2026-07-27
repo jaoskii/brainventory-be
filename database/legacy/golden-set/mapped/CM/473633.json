@@ -1,0 +1,221 @@
+{
+    "id": "CM-473633",
+    "doc": "CM",
+    "trno": 473633,
+    "mapped": {
+        "document": {
+            "document_type_code": "CM",
+            "number": "CM0000000001145",
+            "doc_date": "2024-08-31",
+            "due_date": "1900-01-01",
+            "status": "posted",
+            "party_legacy_id": 17732,
+            "party_snapshot": {
+                "name": "TEEKAY PHARMACY  @  ",
+                "address": "Compostela Public Market, Brgy. Pob., Compostela, Cebu",
+                "shipto": ""
+            },
+            "warehouse_legacy_id": 8803,
+            "currency_code": "PHP",
+            "fx_rate": 1,
+            "vat_type": "",
+            "remarks": "",
+            "refs": {
+                "ourref": "",
+                "yourref": "",
+                "waybill": ""
+            },
+            "legacy_trno": 473633
+        },
+        "document_lines": [
+            {
+                "line_no": 1,
+                "item_legacy_id": 5565,
+                "description": "Scott`s Emulsion Liquid 400ml",
+                "uom_code": "Bot",
+                "qty": 3,
+                "unit_price": 401.785714,
+                "net_amount": 483.88,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": "2025-03-01",
+                "source_legacy": {
+                    "refx": 437013,
+                    "linex": 9
+                }
+            },
+            {
+                "line_no": 2,
+                "item_legacy_id": 5564,
+                "description": "Scott`s Emulsion Liquid 200ml",
+                "uom_code": "Bot",
+                "qty": 4,
+                "unit_price": 252.3125,
+                "net_amount": 303.88,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": "2025-12-01",
+                "source_legacy": {
+                    "refx": 471772,
+                    "linex": 1
+                }
+            },
+            {
+                "line_no": 3,
+                "item_legacy_id": 5565,
+                "description": "Scott`s Emulsion Liquid 400ml",
+                "uom_code": "Bot",
+                "qty": 4,
+                "unit_price": 415.955357,
+                "net_amount": 500.96,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": "2025-12-01",
+                "source_legacy": {
+                    "refx": 471772,
+                    "linex": 2
+                }
+            }
+        ],
+        "journal_lines": [
+            {
+                "line_no": 1,
+                "account_legacy_id": 4899,
+                "account_name": "Merchandise Inventory",
+                "party_legacy_id": 8803,
+                "debit": 3878.43,
+                "credit": 0,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": ""
+            },
+            {
+                "line_no": 2,
+                "account_legacy_id": 4940,
+                "account_name": "Purchases - Cost Of Goods",
+                "party_legacy_id": 8803,
+                "debit": 0,
+                "credit": 3878.43,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": ""
+            },
+            {
+                "line_no": 3,
+                "account_legacy_id": 4934,
+                "account_name": "Sales Return",
+                "party_legacy_id": 17732,
+                "debit": 4671,
+                "credit": 0,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": ""
+            },
+            {
+                "line_no": 4,
+                "account_legacy_id": 4887,
+                "account_name": "A\/R - Trade",
+                "party_legacy_id": 17732,
+                "debit": 0,
+                "credit": 4671,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": ""
+            }
+        ],
+        "stock_moves": [
+            {
+                "line_no": 1,
+                "item_legacy_id": 5565,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "qty_in": 3,
+                "qty_out": 0,
+                "unit_cost": 0,
+                "expiry_date": "2025-03-01",
+                "transfer_incomplete": false
+            },
+            {
+                "line_no": 2,
+                "item_legacy_id": 5564,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "qty_in": 4,
+                "qty_out": 0,
+                "unit_cost": 0,
+                "expiry_date": "2025-12-01",
+                "transfer_incomplete": false
+            },
+            {
+                "line_no": 3,
+                "item_legacy_id": 5565,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "qty_in": 4,
+                "qty_out": 0,
+                "unit_cost": 0,
+                "expiry_date": "2025-12-01",
+                "transfer_incomplete": false
+            }
+        ],
+        "cost_layers": [
+            {
+                "legacy_trno": 473633,
+                "legacy_line": 1,
+                "item_legacy_id": 5565,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": "2025-03-01",
+                "uom_code": "Bot",
+                "qty_original": 3,
+                "qty_remaining": 2,
+                "unit_cost": 401.785714,
+                "acquired_at": "2024-08-31 00:00:00"
+            },
+            {
+                "legacy_trno": 473633,
+                "legacy_line": 2,
+                "item_legacy_id": 5564,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": "2025-12-01",
+                "uom_code": "Bot",
+                "qty_original": 4,
+                "qty_remaining": 4,
+                "unit_cost": 252.3125,
+                "acquired_at": "2024-08-31 00:00:00"
+            },
+            {
+                "legacy_trno": 473633,
+                "legacy_line": 3,
+                "item_legacy_id": 5565,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": "2025-12-01",
+                "uom_code": "Bot",
+                "qty_original": 4,
+                "qty_remaining": 4,
+                "unit_cost": 415.955357,
+                "acquired_at": "2024-08-31 00:00:00"
+            }
+        ],
+        "cost_consumptions": [],
+        "consumed_layers_snapshot": []
+    },
+    "expectations": {
+        "has_gl_lines": true,
+        "has_stock_moves": true,
+        "line_count": 3,
+        "gl_line_count": 4,
+        "costing_row_count": 0,
+        "gl_debit_sum": 8549.43,
+        "gl_credit_sum": 8549.43,
+        "gl_balanced": true,
+        "stock_qty_sum": 11,
+        "costing_qty_sum": 0
+    }
+}

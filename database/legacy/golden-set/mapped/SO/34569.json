@@ -1,0 +1,126 @@
+{
+    "id": "SO-34569",
+    "doc": "SO",
+    "trno": 34569,
+    "mapped": {
+        "document": {
+            "document_type_code": "SO",
+            "number": "SO0000000032287",
+            "doc_date": "2024-08-31",
+            "due_date": null,
+            "status": "posted",
+            "party_snapshot": {
+                "name": "JOEL S. GONZALES  #  ",
+                "address": "Esperanza,  Poro,  Camotes , Cebu",
+                "shipto": ""
+            },
+            "remarks": "",
+            "legacy_trno": 34569,
+            "has_gl_lines": false,
+            "stock_direction": "none"
+        },
+        "document_lines": [
+            {
+                "line_no": 1,
+                "item_legacy_id": null,
+                "description": "Carvid 25mg Tab (E) w",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 19.53
+            },
+            {
+                "line_no": 2,
+                "item_legacy_id": null,
+                "description": "Vastarel MR 35mg Tab (E) w",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 31.5
+            },
+            {
+                "line_no": 3,
+                "item_legacy_id": null,
+                "description": "Diamicron MR 60mg Tab (E) w",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 31.542
+            },
+            {
+                "line_no": 4,
+                "item_legacy_id": null,
+                "description": "Godex DS Cap",
+                "uom_code": "Cap",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 75.504
+            },
+            {
+                "line_no": 5,
+                "item_legacy_id": null,
+                "description": "Generic Atorvastatin 40mg Tab (E) w",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 9.996
+            },
+            {
+                "line_no": 6,
+                "item_legacy_id": null,
+                "description": "Harnal Ocas 400mcg FCTab w",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 100.896
+            },
+            {
+                "line_no": 7,
+                "item_legacy_id": null,
+                "description": "Robust 550mg Tab 2`s w",
+                "uom_code": "Box",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 140
+            },
+            {
+                "line_no": 8,
+                "item_legacy_id": null,
+                "description": "Robust 400mg Extreme Cap 2`s w",
+                "uom_code": "Box",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 280
+            },
+            {
+                "line_no": 9,
+                "item_legacy_id": null,
+                "description": "MX3 500mg Cap",
+                "uom_code": "Cap",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 15.84
+            },
+            {
+                "line_no": 10,
+                "item_legacy_id": null,
+                "description": "Generic Metoprolol 50mg Tab (E) w",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 2.016
+            }
+        ],
+        "journal_lines": [],
+        "stock_moves": [],
+        "cost_layers": [],
+        "cost_consumptions": []
+    },
+    "expectations": {
+        "has_gl_lines": false,
+        "has_stock_moves": false,
+        "line_count": 10,
+        "gl_balanced": true,
+        "stock_qty_sum": 0
+    }
+}

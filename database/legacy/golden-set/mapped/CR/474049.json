@@ -1,0 +1,98 @@
+{
+    "id": "CR-474049",
+    "doc": "CR",
+    "trno": 474049,
+    "mapped": {
+        "document": {
+            "document_type_code": "CR",
+            "number": "CP0000000024481",
+            "doc_date": "2024-09-02",
+            "due_date": "1900-01-01",
+            "status": "posted",
+            "party_legacy_id": 19284,
+            "party_snapshot": {
+                "name": "THEOUTBACK PHARMACY",
+                "address": "Sitio Ipil-Ipil, Babag II, Cebu City",
+                "shipto": ""
+            },
+            "warehouse_legacy_id": 18214,
+            "currency_code": "PHP",
+            "fx_rate": 1,
+            "vat_type": "",
+            "remarks": "",
+            "refs": {
+                "ourref": "",
+                "yourref": "",
+                "waybill": ""
+            },
+            "legacy_trno": 474049
+        },
+        "document_lines": [],
+        "journal_lines": [
+            {
+                "line_no": 1,
+                "account_legacy_id": 4887,
+                "account_name": "A\/R - Trade",
+                "party_legacy_id": 19284,
+                "debit": 0,
+                "credit": 3474.56,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": ""
+            },
+            {
+                "line_no": 2,
+                "account_legacy_id": 4887,
+                "account_name": "A\/R - Trade",
+                "party_legacy_id": 19284,
+                "debit": 0,
+                "credit": 11415.89,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": ""
+            },
+            {
+                "line_no": 3,
+                "account_legacy_id": 4887,
+                "account_name": "A\/R - Trade",
+                "party_legacy_id": 19284,
+                "debit": 0,
+                "credit": 876.2,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": ""
+            },
+            {
+                "line_no": 4,
+                "account_legacy_id": 4901,
+                "account_name": "Check For Deposits",
+                "party_legacy_id": 19284,
+                "debit": 15766.65,
+                "credit": 0,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": ""
+            }
+        ],
+        "stock_moves": [],
+        "cost_layers": [],
+        "cost_consumptions": [],
+        "consumed_layers_snapshot": []
+    },
+    "expectations": {
+        "has_gl_lines": true,
+        "has_stock_moves": false,
+        "line_count": 0,
+        "gl_line_count": 4,
+        "costing_row_count": 0,
+        "gl_debit_sum": 15766.65,
+        "gl_credit_sum": 15766.65,
+        "gl_balanced": true,
+        "stock_qty_sum": 0,
+        "costing_qty_sum": 0
+    }
+}

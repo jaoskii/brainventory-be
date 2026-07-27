@@ -1,0 +1,126 @@
+{
+    "id": "SO-34567",
+    "doc": "SO",
+    "trno": 34567,
+    "mapped": {
+        "document": {
+            "document_type_code": "SO",
+            "number": "SO0000000032285",
+            "doc_date": "2024-08-31",
+            "due_date": null,
+            "status": "posted",
+            "party_snapshot": {
+                "name": "ENGR. ANTONIETO P. FLORES  #  ",
+                "address": "18-EL Filibusterismo St. Cebu City",
+                "shipto": ""
+            },
+            "remarks": "",
+            "legacy_trno": 34567,
+            "has_gl_lines": false,
+            "stock_direction": "none"
+        },
+        "document_lines": [
+            {
+                "line_no": 1,
+                "item_legacy_id": null,
+                "description": "Avamax 20mg Tab (E) w",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 31.122
+            },
+            {
+                "line_no": 2,
+                "item_legacy_id": null,
+                "description": "Pharex Vitamin B1+B6+B12 Tab w",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 4.96
+            },
+            {
+                "line_no": 3,
+                "item_legacy_id": null,
+                "description": "Zykast 10mg\/5mg Tab w",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 27.76
+            },
+            {
+                "line_no": 4,
+                "item_legacy_id": null,
+                "description": "Biogesic 500mg Tab (8+2 Promo) w",
+                "uom_code": "Pack",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 36
+            },
+            {
+                "line_no": 5,
+                "item_legacy_id": null,
+                "description": "Advil 200mg Softgel Cap",
+                "uom_code": "Cap",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 8.6
+            },
+            {
+                "line_no": 6,
+                "item_legacy_id": null,
+                "description": "Viacoram Initio 3.5mg\/2.5mg Tab @ (E)",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 17.388
+            },
+            {
+                "line_no": 7,
+                "item_legacy_id": null,
+                "description": "Vastarel OD 80mg PRCap (E) w",
+                "uom_code": "Cap",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 61.32
+            },
+            {
+                "line_no": 8,
+                "item_legacy_id": null,
+                "description": "Generic Clopidogrel 75mg FCTab (E) w",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 9.5004
+            },
+            {
+                "line_no": 9,
+                "item_legacy_id": null,
+                "description": "Nebil 5mg Tab (E) w",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 17.64
+            },
+            {
+                "line_no": 10,
+                "item_legacy_id": null,
+                "description": "Ismodin 60mg SRTab (E)",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 14.028
+            }
+        ],
+        "journal_lines": [],
+        "stock_moves": [],
+        "cost_layers": [],
+        "cost_consumptions": []
+    },
+    "expectations": {
+        "has_gl_lines": false,
+        "has_stock_moves": false,
+        "line_count": 10,
+        "gl_balanced": true,
+        "stock_qty_sum": 0
+    }
+}

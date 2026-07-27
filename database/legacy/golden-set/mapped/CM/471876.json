@@ -1,0 +1,141 @@
+{
+    "id": "CM-471876",
+    "doc": "CM",
+    "trno": 471876,
+    "mapped": {
+        "document": {
+            "document_type_code": "CM",
+            "number": "SR0000000001772",
+            "doc_date": "2024-08-26",
+            "due_date": null,
+            "status": "posted",
+            "party_legacy_id": 17979,
+            "party_snapshot": {
+                "name": "VIENDRE B. QUINIO  ",
+                "address": "Basak, Cabreros St., San Nicolas, Cebu City",
+                "shipto": ""
+            },
+            "warehouse_legacy_id": 8803,
+            "currency_code": "PHP",
+            "fx_rate": 0,
+            "vat_type": "",
+            "remarks": "VIENDRE B. QUINIO   Payment Type: CASH   Total: (339.80)   Payment: 0.00   Change: 0.00   Discount: 0.00",
+            "refs": {
+                "ourref": "UPPos1",
+                "yourref": "RT0000000001769",
+                "waybill": ""
+            },
+            "legacy_trno": 471876
+        },
+        "document_lines": [
+            {
+                "line_no": 1,
+                "item_legacy_id": 533,
+                "description": "Audra 300mg Cap (E)",
+                "uom_code": "Cap",
+                "qty": 10,
+                "unit_price": 0,
+                "net_amount": 33.98,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": null,
+                "source_legacy": {
+                    "refx": 0,
+                    "linex": 0
+                }
+            }
+        ],
+        "journal_lines": [
+            {
+                "line_no": 2,
+                "account_legacy_id": 4879,
+                "account_name": "Cash For Deposit",
+                "party_legacy_id": 17979,
+                "debit": 0,
+                "credit": 339.8,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": "Regular"
+            },
+            {
+                "line_no": 3,
+                "account_legacy_id": 4934,
+                "account_name": "Sales Return",
+                "party_legacy_id": 17979,
+                "debit": 404.5,
+                "credit": 0,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": "Regular"
+            },
+            {
+                "line_no": 4,
+                "account_legacy_id": 4936,
+                "account_name": "Sales Discount",
+                "party_legacy_id": 17979,
+                "debit": 0,
+                "credit": 64.7,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": "Regular"
+            },
+            {
+                "line_no": 5,
+                "account_legacy_id": 4921,
+                "account_name": "Output Value Added Tax",
+                "party_legacy_id": 17979,
+                "debit": 0,
+                "credit": 0,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": "Regular"
+            }
+        ],
+        "stock_moves": [
+            {
+                "line_no": 1,
+                "item_legacy_id": 533,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "qty_in": 10,
+                "qty_out": 0,
+                "unit_cost": 0,
+                "expiry_date": null,
+                "transfer_incomplete": false
+            }
+        ],
+        "cost_layers": [
+            {
+                "legacy_trno": 471876,
+                "legacy_line": 1,
+                "item_legacy_id": 533,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": null,
+                "uom_code": "Cap",
+                "qty_original": 10,
+                "qty_remaining": 5,
+                "unit_cost": 0,
+                "acquired_at": "2024-08-26 00:00:00"
+            }
+        ],
+        "cost_consumptions": [],
+        "consumed_layers_snapshot": []
+    },
+    "expectations": {
+        "has_gl_lines": true,
+        "has_stock_moves": true,
+        "line_count": 1,
+        "gl_line_count": 4,
+        "costing_row_count": 0,
+        "gl_debit_sum": 404.5,
+        "gl_credit_sum": 404.5,
+        "gl_balanced": true,
+        "stock_qty_sum": 10,
+        "costing_qty_sum": 0
+    }
+}

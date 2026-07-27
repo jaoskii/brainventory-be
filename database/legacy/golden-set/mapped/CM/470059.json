@@ -1,0 +1,221 @@
+{
+    "id": "CM-470059",
+    "doc": "CM",
+    "trno": 470059,
+    "mapped": {
+        "document": {
+            "document_type_code": "CM",
+            "number": "CM0000000001139",
+            "doc_date": "2024-08-20",
+            "due_date": "1900-01-01",
+            "status": "posted",
+            "party_legacy_id": 12276,
+            "party_snapshot": {
+                "name": "CAMILLE THERESE PHARMACY  @",
+                "address": "Sogod, Cebu\r\n",
+                "shipto": ""
+            },
+            "warehouse_legacy_id": 8803,
+            "currency_code": "PHP",
+            "fx_rate": 1,
+            "vat_type": "",
+            "remarks": "",
+            "refs": {
+                "ourref": "",
+                "yourref": "",
+                "waybill": ""
+            },
+            "legacy_trno": 470059
+        },
+        "document_lines": [
+            {
+                "line_no": 1,
+                "item_legacy_id": 288,
+                "description": "Amvasc BE 10mg Tab (E) w",
+                "uom_code": "Tab",
+                "qty": 7,
+                "unit_price": 32.575489,
+                "net_amount": 34.986,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": "2025-11-01",
+                "source_legacy": {
+                    "refx": 381140,
+                    "linex": 7
+                }
+            },
+            {
+                "line_no": 2,
+                "item_legacy_id": 1498,
+                "description": "Cozaar XQ 50mg\/5mg Tab (E)",
+                "uom_code": "Tab",
+                "qty": 10,
+                "unit_price": 26.51,
+                "net_amount": 28.518,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": "2024-11-01",
+                "source_legacy": {
+                    "refx": 389197,
+                    "linex": 14
+                }
+            },
+            {
+                "line_no": 3,
+                "item_legacy_id": 1498,
+                "description": "Cozaar XQ 50mg\/5mg Tab (E)",
+                "uom_code": "Tab",
+                "qty": 5,
+                "unit_price": 26.51,
+                "net_amount": 28.518,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": "2024-11-01",
+                "source_legacy": {
+                    "refx": 368139,
+                    "linex": 1
+                }
+            }
+        ],
+        "journal_lines": [
+            {
+                "line_no": 1,
+                "account_legacy_id": 4899,
+                "account_name": "Merchandise Inventory",
+                "party_legacy_id": 8803,
+                "debit": 625.68,
+                "credit": 0,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": ""
+            },
+            {
+                "line_no": 2,
+                "account_legacy_id": 4940,
+                "account_name": "Purchases - Cost Of Goods",
+                "party_legacy_id": 8803,
+                "debit": 0,
+                "credit": 625.68,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": ""
+            },
+            {
+                "line_no": 3,
+                "account_legacy_id": 4934,
+                "account_name": "Sales Return",
+                "party_legacy_id": 12276,
+                "debit": 672.73,
+                "credit": 0,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": ""
+            },
+            {
+                "line_no": 4,
+                "account_legacy_id": 4887,
+                "account_name": "A\/R - Trade",
+                "party_legacy_id": 12276,
+                "debit": 0,
+                "credit": 672.73,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": ""
+            }
+        ],
+        "stock_moves": [
+            {
+                "line_no": 1,
+                "item_legacy_id": 288,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "qty_in": 7,
+                "qty_out": 0,
+                "unit_cost": 0,
+                "expiry_date": "2025-11-01",
+                "transfer_incomplete": false
+            },
+            {
+                "line_no": 2,
+                "item_legacy_id": 1498,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "qty_in": 10,
+                "qty_out": 0,
+                "unit_cost": 0,
+                "expiry_date": "2024-11-01",
+                "transfer_incomplete": false
+            },
+            {
+                "line_no": 3,
+                "item_legacy_id": 1498,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "qty_in": 5,
+                "qty_out": 0,
+                "unit_cost": 0,
+                "expiry_date": "2024-11-01",
+                "transfer_incomplete": false
+            }
+        ],
+        "cost_layers": [
+            {
+                "legacy_trno": 470059,
+                "legacy_line": 1,
+                "item_legacy_id": 288,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": "2025-11-01",
+                "uom_code": "Tab",
+                "qty_original": 7,
+                "qty_remaining": 0,
+                "unit_cost": 32.575489,
+                "acquired_at": "2024-08-20 00:00:00"
+            },
+            {
+                "legacy_trno": 470059,
+                "legacy_line": 2,
+                "item_legacy_id": 1498,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": "2024-11-01",
+                "uom_code": "Tab",
+                "qty_original": 10,
+                "qty_remaining": 0,
+                "unit_cost": 26.51,
+                "acquired_at": "2024-08-20 00:00:00"
+            },
+            {
+                "legacy_trno": 470059,
+                "legacy_line": 3,
+                "item_legacy_id": 1498,
+                "warehouse_legacy_id": 8803,
+                "location_code": "",
+                "expiry_date": "2024-11-01",
+                "uom_code": "Tab",
+                "qty_original": 5,
+                "qty_remaining": 0,
+                "unit_cost": 26.51,
+                "acquired_at": "2024-08-20 00:00:00"
+            }
+        ],
+        "cost_consumptions": [],
+        "consumed_layers_snapshot": []
+    },
+    "expectations": {
+        "has_gl_lines": true,
+        "has_stock_moves": true,
+        "line_count": 3,
+        "gl_line_count": 4,
+        "costing_row_count": 0,
+        "gl_debit_sum": 1298.41,
+        "gl_credit_sum": 1298.41,
+        "gl_balanced": true,
+        "stock_qty_sum": 22,
+        "costing_qty_sum": 0
+    }
+}

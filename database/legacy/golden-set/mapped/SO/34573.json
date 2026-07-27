@@ -1,0 +1,81 @@
+{
+    "id": "SO-34573",
+    "doc": "SO",
+    "trno": 34573,
+    "mapped": {
+        "document": {
+            "document_type_code": "SO",
+            "number": "SO0000000032291",
+            "doc_date": "2024-08-31",
+            "due_date": null,
+            "status": "posted",
+            "party_snapshot": {
+                "name": "YONG TANCINCO  #",
+                "address": "Oprra, Cebu City",
+                "shipto": ""
+            },
+            "remarks": "PHONEORDECASHINV.",
+            "legacy_trno": 34573,
+            "has_gl_lines": false,
+            "stock_direction": "none"
+        },
+        "document_lines": [
+            {
+                "line_no": 1,
+                "item_legacy_id": null,
+                "description": "Generic Clopidogrel 75mg FCTab (E) w",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 9.5004
+            },
+            {
+                "line_no": 2,
+                "item_legacy_id": null,
+                "description": "Generic Amlodipine 10mg Tab (E) w",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 3.9984
+            },
+            {
+                "line_no": 3,
+                "item_legacy_id": null,
+                "description": "Dilabloc 6.25mg Tab (E)",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 7.056
+            },
+            {
+                "line_no": 4,
+                "item_legacy_id": null,
+                "description": "Generic Atorvastatin 40mg Tab (E) w",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 9.996
+            },
+            {
+                "line_no": 5,
+                "item_legacy_id": null,
+                "description": "Ismodin 30mg SRTab (E)",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 11.382
+            }
+        ],
+        "journal_lines": [],
+        "stock_moves": [],
+        "cost_layers": [],
+        "cost_consumptions": []
+    },
+    "expectations": {
+        "has_gl_lines": false,
+        "has_stock_moves": false,
+        "line_count": 5,
+        "gl_balanced": true,
+        "stock_qty_sum": 0
+    }
+}

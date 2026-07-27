@@ -1,0 +1,90 @@
+{
+    "id": "SO-34598",
+    "doc": "SO",
+    "trno": 34598,
+    "mapped": {
+        "document": {
+            "document_type_code": "SO",
+            "number": "SO0000000032314",
+            "doc_date": "2024-09-02",
+            "due_date": null,
+            "status": "posted",
+            "party_snapshot": {
+                "name": "EMAN VENTURA  #  ",
+                "address": "Veterans Village Bsp Camp. Lahug, Cebu City",
+                "shipto": ""
+            },
+            "remarks": "PHONEORDERCASHINV.",
+            "legacy_trno": 34598,
+            "has_gl_lines": false,
+            "stock_direction": "none"
+        },
+        "document_lines": [
+            {
+                "line_no": 1,
+                "item_legacy_id": null,
+                "description": "Therabloc 50mg Tab (E) w",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 11.382
+            },
+            {
+                "line_no": 2,
+                "item_legacy_id": null,
+                "description": "Lanoxin 0.25mg Tab w",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 5.96
+            },
+            {
+                "line_no": 3,
+                "item_legacy_id": null,
+                "description": "Aldactone 25mg Tab (E) w",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 18.69
+            },
+            {
+                "line_no": 4,
+                "item_legacy_id": null,
+                "description": "Motivest 20mg Cap (E) w",
+                "uom_code": "Cap",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 50.106
+            },
+            {
+                "line_no": 5,
+                "item_legacy_id": null,
+                "description": "Heraclene Forte 3mg Cap w",
+                "uom_code": "Cap",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 45.08
+            },
+            {
+                "line_no": 6,
+                "item_legacy_id": null,
+                "description": "Coumadin 2.5mg Tab w",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 31.04
+            }
+        ],
+        "journal_lines": [],
+        "stock_moves": [],
+        "cost_layers": [],
+        "cost_consumptions": []
+    },
+    "expectations": {
+        "has_gl_lines": false,
+        "has_stock_moves": false,
+        "line_count": 6,
+        "gl_balanced": true,
+        "stock_qty_sum": 0
+    }
+}

@@ -1,0 +1,45 @@
+{
+    "id": "SP-34464",
+    "doc": "SP",
+    "trno": 34464,
+    "mapped": {
+        "document": {
+            "document_type_code": "SP",
+            "number": "SP0000000001202",
+            "doc_date": "2024-08-27",
+            "due_date": "1900-01-01",
+            "status": "posted",
+            "party_snapshot": {
+                "name": "*",
+                "address": "",
+                "shipto": ""
+            },
+            "remarks": "",
+            "legacy_trno": 34464,
+            "has_gl_lines": false,
+            "stock_direction": "none"
+        },
+        "document_lines": [
+            {
+                "line_no": 1,
+                "item_legacy_id": null,
+                "description": "Zinacef 500mg Tab w",
+                "uom_code": "Box",
+                "qty": 50,
+                "unit_price": 53,
+                "net_amount": 0
+            }
+        ],
+        "journal_lines": [],
+        "stock_moves": [],
+        "cost_layers": [],
+        "cost_consumptions": []
+    },
+    "expectations": {
+        "has_gl_lines": false,
+        "has_stock_moves": false,
+        "line_count": 1,
+        "gl_balanced": true,
+        "stock_qty_sum": 50
+    }
+}

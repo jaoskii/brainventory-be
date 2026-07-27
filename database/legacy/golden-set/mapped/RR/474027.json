@@ -1,0 +1,153 @@
+{
+    "id": "RR-474027",
+    "doc": "RR",
+    "trno": 474027,
+    "mapped": {
+        "document": {
+            "document_type_code": "RR",
+            "number": "RR0000000020513",
+            "doc_date": "2024-08-29",
+            "due_date": "2024-09-28",
+            "status": "posted",
+            "party_legacy_id": 8282,
+            "party_snapshot": {
+                "name": "METRO DRUG, INC.",
+                "address": "MANALAC AVENUE, TAGUIG, METRO MANILA",
+                "shipto": ""
+            },
+            "warehouse_legacy_id": 8802,
+            "currency_code": "PHP",
+            "fx_rate": 1,
+            "vat_type": "VATABLE",
+            "remarks": "",
+            "refs": {
+                "ourref": "",
+                "yourref": "1005876063",
+                "waybill": ""
+            },
+            "legacy_trno": 474027
+        },
+        "document_lines": [
+            {
+                "line_no": 1,
+                "item_legacy_id": 6610,
+                "description": "Voltaren 1% Emulgel 5g # w",
+                "uom_code": "Tube",
+                "qty": 72,
+                "unit_price": 98.883929,
+                "net_amount": 0,
+                "warehouse_legacy_id": 8802,
+                "location_code": "",
+                "expiry_date": "2027-04-01",
+                "source_legacy": {
+                    "refx": 0,
+                    "linex": 0
+                }
+            }
+        ],
+        "journal_lines": [
+            {
+                "line_no": 1,
+                "account_legacy_id": 4899,
+                "account_name": "Merchandise Inventory",
+                "party_legacy_id": 8802,
+                "debit": 7974,
+                "credit": 0,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": ""
+            },
+            {
+                "line_no": 2,
+                "account_legacy_id": 4940,
+                "account_name": "Purchases - Cost Of Goods",
+                "party_legacy_id": 8802,
+                "debit": 0,
+                "credit": 7974,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": ""
+            },
+            {
+                "line_no": 3,
+                "account_legacy_id": 4939,
+                "account_name": "Purchases",
+                "party_legacy_id": 8802,
+                "debit": 7119.64,
+                "credit": 0,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": ""
+            },
+            {
+                "line_no": 4,
+                "account_legacy_id": 4900,
+                "account_name": "Input Value Added Tax",
+                "party_legacy_id": 8282,
+                "debit": 854.36,
+                "credit": 0,
+                "base_debit": 854.36,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": ""
+            },
+            {
+                "line_no": 5,
+                "account_legacy_id": 4915,
+                "account_name": "A\/P - Trade",
+                "party_legacy_id": 8282,
+                "debit": 0,
+                "credit": 7974,
+                "base_debit": 0,
+                "base_credit": 0,
+                "fx_rate": 0,
+                "memo": "1005876063"
+            }
+        ],
+        "stock_moves": [
+            {
+                "line_no": 1,
+                "item_legacy_id": 6610,
+                "warehouse_legacy_id": 8802,
+                "location_code": "",
+                "qty_in": 72,
+                "qty_out": 0,
+                "unit_cost": 110.75,
+                "expiry_date": "2027-04-01",
+                "transfer_incomplete": false
+            }
+        ],
+        "cost_layers": [
+            {
+                "legacy_trno": 474027,
+                "legacy_line": 1,
+                "item_legacy_id": 6610,
+                "warehouse_legacy_id": 8802,
+                "location_code": "",
+                "expiry_date": "2027-04-01",
+                "uom_code": "Tube",
+                "qty_original": 72,
+                "qty_remaining": 72,
+                "unit_cost": 98.883929,
+                "acquired_at": "2024-08-29 00:00:00"
+            }
+        ],
+        "cost_consumptions": [],
+        "consumed_layers_snapshot": []
+    },
+    "expectations": {
+        "has_gl_lines": true,
+        "has_stock_moves": true,
+        "line_count": 1,
+        "gl_line_count": 5,
+        "costing_row_count": 0,
+        "gl_debit_sum": 15948,
+        "gl_credit_sum": 15948,
+        "gl_balanced": true,
+        "stock_qty_sum": 72,
+        "costing_qty_sum": 0
+    }
+}

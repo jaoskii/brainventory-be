@@ -1,0 +1,234 @@
+{
+    "id": "TR-11542",
+    "doc": "TR",
+    "trno": 11542,
+    "mapped": {
+        "document": {
+            "document_type_code": "TR",
+            "number": "TR0000000000223",
+            "doc_date": "2021-06-30",
+            "due_date": null,
+            "status": "posted",
+            "party_snapshot": {
+                "name": "STORE AREA",
+                "address": "",
+                "shipto": ""
+            },
+            "remarks": "New Arrival 6\/30\/21",
+            "legacy_trno": 11542,
+            "has_gl_lines": false,
+            "stock_direction": "none"
+        },
+        "document_lines": [
+            {
+                "line_no": 1,
+                "item_legacy_id": null,
+                "description": "Bactiv 1g FCTab",
+                "uom_code": "Box",
+                "qty": 75,
+                "unit_price": 0,
+                "net_amount": 0
+            },
+            {
+                "line_no": 2,
+                "item_legacy_id": null,
+                "description": "Bactiv 625mg FCTab",
+                "uom_code": "Box",
+                "qty": 75,
+                "unit_price": 0,
+                "net_amount": 0
+            },
+            {
+                "line_no": 3,
+                "item_legacy_id": null,
+                "description": "Cefurex 500mg FCTab",
+                "uom_code": "Box",
+                "qty": 160,
+                "unit_price": 0,
+                "net_amount": 0
+            },
+            {
+                "line_no": 4,
+                "item_legacy_id": null,
+                "description": "Pulmodual 500mcg\/2.5mg Nebule 2.5ml",
+                "uom_code": "Box",
+                "qty": 60,
+                "unit_price": 0,
+                "net_amount": 0
+            },
+            {
+                "line_no": 5,
+                "item_legacy_id": null,
+                "description": "Calsan 500mg Chewable Tab",
+                "uom_code": "Bot",
+                "qty": 90,
+                "unit_price": 0,
+                "net_amount": 0
+            },
+            {
+                "line_no": 6,
+                "item_legacy_id": null,
+                "description": "Vigocid Lyophilized 4g\/500mg Vial",
+                "uom_code": "Vial",
+                "qty": 11,
+                "unit_price": 0,
+                "net_amount": 0
+            },
+            {
+                "line_no": 7,
+                "item_legacy_id": null,
+                "description": "Polynerv Forte FCTab",
+                "uom_code": "Box",
+                "qty": 200,
+                "unit_price": 0,
+                "net_amount": 0
+            },
+            {
+                "line_no": 8,
+                "item_legacy_id": null,
+                "description": "Prolix 10mg\/5ml Susp 60ml",
+                "uom_code": "Bot",
+                "qty": 10,
+                "unit_price": 0,
+                "net_amount": 0
+            },
+            {
+                "line_no": 9,
+                "item_legacy_id": null,
+                "description": "Muconase 0.65% Nasal Spray 30ml",
+                "uom_code": "Bot",
+                "qty": 6,
+                "unit_price": 0,
+                "net_amount": 0
+            },
+            {
+                "line_no": 10,
+                "item_legacy_id": null,
+                "description": "Prolix 20mg Tab",
+                "uom_code": "Box",
+                "qty": 200,
+                "unit_price": 0,
+                "net_amount": 0
+            },
+            {
+                "line_no": 11,
+                "item_legacy_id": null,
+                "description": "Polynerv 250mg FCTab",
+                "uom_code": "Box",
+                "qty": 100,
+                "unit_price": 0,
+                "net_amount": 0
+            },
+            {
+                "line_no": 12,
+                "item_legacy_id": null,
+                "description": "Doxium 500mg Cap",
+                "uom_code": "Box",
+                "qty": 30,
+                "unit_price": 0,
+                "net_amount": 0
+            },
+            {
+                "line_no": 13,
+                "item_legacy_id": null,
+                "description": "Nutricap Tab",
+                "uom_code": "Box",
+                "qty": 200,
+                "unit_price": 0,
+                "net_amount": 0
+            },
+            {
+                "line_no": 14,
+                "item_legacy_id": null,
+                "description": "Flo Sinus Care Refill Sachet",
+                "uom_code": "Box",
+                "qty": 100,
+                "unit_price": 0,
+                "net_amount": 0
+            },
+            {
+                "line_no": 15,
+                "item_legacy_id": null,
+                "description": "Meganerv 1000 Tab",
+                "uom_code": "Box",
+                "qty": 100,
+                "unit_price": 0,
+                "net_amount": 0
+            },
+            {
+                "line_no": 16,
+                "item_legacy_id": null,
+                "description": "Accu-Chek Instant Test Strips 50`s",
+                "uom_code": "Box",
+                "qty": 10,
+                "unit_price": 0,
+                "net_amount": 0
+            },
+            {
+                "line_no": 17,
+                "item_legacy_id": null,
+                "description": "Accu-Chek Active Strips 25`s",
+                "uom_code": "Box",
+                "qty": 1,
+                "unit_price": 0,
+                "net_amount": 0
+            },
+            {
+                "line_no": 19,
+                "item_legacy_id": null,
+                "description": "Foradil 12mcg DPI Cap - (ANR)",
+                "uom_code": "Box",
+                "qty": 150,
+                "unit_price": 0,
+                "net_amount": 0
+            },
+            {
+                "line_no": 20,
+                "item_legacy_id": null,
+                "description": "Glucophage 1g Tab (E)",
+                "uom_code": "Box",
+                "qty": 120,
+                "unit_price": 0,
+                "net_amount": 0
+            },
+            {
+                "line_no": 21,
+                "item_legacy_id": null,
+                "description": "Poten-cee Forte 1000mg Tab (8+1 Promo)",
+                "uom_code": "Box",
+                "qty": 3,
+                "unit_price": 0,
+                "net_amount": 0
+            },
+            {
+                "line_no": 22,
+                "item_legacy_id": null,
+                "description": "Concore 5mg Tab (E)",
+                "uom_code": "Box",
+                "qty": 200,
+                "unit_price": 0,
+                "net_amount": 0
+            },
+            {
+                "line_no": 23,
+                "item_legacy_id": null,
+                "description": "Aforbes 10mg Tab (E)",
+                "uom_code": "Box",
+                "qty": 200,
+                "unit_price": 0,
+                "net_amount": 0
+            }
+        ],
+        "journal_lines": [],
+        "stock_moves": [],
+        "cost_layers": [],
+        "cost_consumptions": []
+    },
+    "expectations": {
+        "has_gl_lines": false,
+        "has_stock_moves": false,
+        "line_count": 22,
+        "gl_balanced": true,
+        "stock_qty_sum": 2101
+    }
+}

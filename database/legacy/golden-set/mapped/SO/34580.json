@@ -1,0 +1,63 @@
+{
+    "id": "SO-34580",
+    "doc": "SO",
+    "trno": 34580,
+    "mapped": {
+        "document": {
+            "document_type_code": "SO",
+            "number": "SO0000000032297",
+            "doc_date": "2024-09-02",
+            "due_date": null,
+            "status": "posted",
+            "party_snapshot": {
+                "name": "CARS INCORPORATED  # ",
+                "address": "Don Serging Osmena Ave., North Reclamation Area, Cebu City",
+                "shipto": ""
+            },
+            "remarks": "PHONEORDERCASHINV.",
+            "legacy_trno": 34580,
+            "has_gl_lines": false,
+            "stock_direction": "none"
+        },
+        "document_lines": [
+            {
+                "line_no": 1,
+                "item_legacy_id": null,
+                "description": "Natrixam 1.5mg\/5mg MRTab (E) w",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 25.284
+            },
+            {
+                "line_no": 2,
+                "item_legacy_id": null,
+                "description": "Glumet 500mg Tab (E) w",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 10.038
+            },
+            {
+                "line_no": 3,
+                "item_legacy_id": null,
+                "description": "Lipitor 20mg Tab ^10.71 (E) ",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 39.350103
+            }
+        ],
+        "journal_lines": [],
+        "stock_moves": [],
+        "cost_layers": [],
+        "cost_consumptions": []
+    },
+    "expectations": {
+        "has_gl_lines": false,
+        "has_stock_moves": false,
+        "line_count": 3,
+        "gl_balanced": true,
+        "stock_qty_sum": 0
+    }
+}

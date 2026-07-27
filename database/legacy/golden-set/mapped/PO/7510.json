@@ -1,0 +1,54 @@
+{
+    "id": "PO-7510",
+    "doc": "PO",
+    "trno": 7510,
+    "mapped": {
+        "document": {
+            "document_type_code": "PO",
+            "number": "PO0000000000005",
+            "doc_date": "2021-03-27",
+            "due_date": "2021-03-27",
+            "status": "posted",
+            "party_snapshot": {
+                "name": "DEGA INTERNATIONAL PHARMA CORP",
+                "address": "SUITE 710 COMMON GOALTOWER  AYALA ALABANG,MUNTINLUPA CITY ",
+                "shipto": ""
+            },
+            "remarks": "",
+            "legacy_trno": 7510,
+            "has_gl_lines": false,
+            "stock_direction": "none"
+        },
+        "document_lines": [
+            {
+                "line_no": 1,
+                "item_legacy_id": null,
+                "description": "Kalimate Powder For Suspension 5g 21`s",
+                "uom_code": "Box",
+                "qty": 378,
+                "unit_price": 65,
+                "net_amount": 0
+            },
+            {
+                "line_no": 2,
+                "item_legacy_id": null,
+                "description": "Calcipar 30mg FCTab 30`s (ANR)",
+                "uom_code": "Box",
+                "qty": 2,
+                "unit_price": 4284,
+                "net_amount": 0
+            }
+        ],
+        "journal_lines": [],
+        "stock_moves": [],
+        "cost_layers": [],
+        "cost_consumptions": []
+    },
+    "expectations": {
+        "has_gl_lines": false,
+        "has_stock_moves": false,
+        "line_count": 2,
+        "gl_balanced": true,
+        "stock_qty_sum": 380
+    }
+}

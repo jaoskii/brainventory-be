@@ -1,0 +1,81 @@
+{
+    "id": "SO-34560",
+    "doc": "SO",
+    "trno": 34560,
+    "mapped": {
+        "document": {
+            "document_type_code": "SO",
+            "number": "SO0000000032279",
+            "doc_date": "2024-08-31",
+            "due_date": null,
+            "status": "posted",
+            "party_snapshot": {
+                "name": "ALLEGIANT REGIONAL CARE HOSPITAL, INC.  #",
+                "address": "Sitio Malinao, Brgy. Agus, Lapu-Lapu City, Cebu",
+                "shipto": ""
+            },
+            "remarks": "",
+            "legacy_trno": 34560,
+            "has_gl_lines": false,
+            "stock_direction": "none"
+        },
+        "document_lines": [
+            {
+                "line_no": 1,
+                "item_legacy_id": null,
+                "description": "Ural Effervescent Granules 4g Sachet w #",
+                "uom_code": "Scht",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 27.48
+            },
+            {
+                "line_no": 2,
+                "item_legacy_id": null,
+                "description": "Purifol 5mg Cap w",
+                "uom_code": "Cap",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 9.4
+            },
+            {
+                "line_no": 3,
+                "item_legacy_id": null,
+                "description": "Xelent 250mg\/5ml Susp 60ml w",
+                "uom_code": "Bot",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 656
+            },
+            {
+                "line_no": 4,
+                "item_legacy_id": null,
+                "description": "Dulcolax 5mg Infant Suppository w",
+                "uom_code": "Supp",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 61.32
+            },
+            {
+                "line_no": 5,
+                "item_legacy_id": null,
+                "description": "Augmentin 625mg Tab ^ w #",
+                "uom_code": "Tab",
+                "qty": 0,
+                "unit_price": 0,
+                "net_amount": 60
+            }
+        ],
+        "journal_lines": [],
+        "stock_moves": [],
+        "cost_layers": [],
+        "cost_consumptions": []
+    },
+    "expectations": {
+        "has_gl_lines": false,
+        "has_stock_moves": false,
+        "line_count": 5,
+        "gl_balanced": true,
+        "stock_qty_sum": 0
+    }
+}
